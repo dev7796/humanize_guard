@@ -23,12 +23,13 @@ MODELS = {"general": "desklib/ai-text-detector-v1.01", "academic": "desklib/ai-t
 
 class DesklibAIDetectionModel(PreTrainedModel):
     config_class = AutoConfig
+    _tied_weights_keys = {}  # transformers >= 5: must be a dict, and post_init() derives all_tied_weights_keys from it
     def __init__(self, config):
         super().__init__(config)
         self.model = AutoModel.from_config(config)
         self.classifier = nn.Linear(config.hidden_size, 1)
-        self.init_weights()
-    def forward(self, input_ids, attention_mask=None, labels=None):
+        self.post_init()
+    def forward(self, input_ids, attention_mask=None, labels=None, **_ignored):
         h = self.model(input_ids, attention_mask=attention_mask)[0]
         m = attention_mask.unsqueeze(-1).expand(h.size()).float()
         pooled = (h * m).sum(1) / torch.clamp(m.sum(1), min=1e-9)

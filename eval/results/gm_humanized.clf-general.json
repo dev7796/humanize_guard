@@ -1,0 +1,64 @@
+{
+ "model": "desklib/ai-text-detector-v1.01",
+ "doc_p_ai": 0.025,
+ "doc_label": "human",
+ "paragraphs": [
+  {
+   "p_ai": 0.03,
+   "words": 72,
+   "text": "Before the pandemic, General Motors (GM) generally did not buy computer chips from chipmakers. Its parts suppliers did (Bloomberg News, 2021"
+  },
+  {
+   "p_ai": 0.06,
+   "words": 95,
+   "text": "In February 2021, GM told investors the global chip shortage would cut that year's earnings by $1.5 billion to $2 billion, and CEO Mary Barr"
+  },
+  {
+   "p_ai": 0.061,
+   "words": 118,
+   "text": "GM's response shows how a routine purchase can become a dependency to be managed directly, though it stopped short of building its own chip "
+  },
+  {
+   "p_ai": 0.019,
+   "words": 79,
+   "text": "Automotive chips used to be a standard part bought in a calm market. Vehicles are becoming technology platforms, and GM expects its chip req"
+  },
+  {
+   "p_ai": 0.047,
+   "words": 90,
+   "text": "A part that sets the product apart also justifies closer control. Ownership has costs of its own, though. It lowers dependence and strengthe"
+  },
+  {
+   "p_ai": 0.008,
+   "words": 107,
+   "text": "Ghemawat (2001) argued that distance between countries still matters for strategy and broke it into four kinds, cultural, administrative or "
+  },
+  {
+   "p_ai": 0.141,
+   "words": 89,
+   "text": "The economic and cultural dimensions are harder to see in the news coverage. Economic distance covers costs, currencies, and wages, which di"
+  },
+  {
+   "p_ai": 0.043,
+   "words": 131,
+   "text": "Within 2021, GM's forecasts moved a long way. In February the company expected the shortage to be temporary and over within the year (Associ"
+  },
+  {
+   "p_ai": 0.299,
+   "words": 77,
+   "text": "Transaction cost logic is the first tool I would recommend, because it sorts the problem. Parts get ranked by how critical and how specializ"
+  },
+  {
+   "p_ai": 0.134,
+   "words": 77,
+   "text": "Where to source or build is a separate question, and comparing regions on all four kinds of distance, as Ghemawat (2001) proposes, forces a "
+  },
+  {
+   "p_ai": 0.069,
+   "words": 81,
+   "text": "Make-or-buy decisions have to be revisited as the risks around them change, and GM's chip shortage changed those risks while its forecasts s"
+  }
+ ],
+ "ai_paragraphs": 0,
+ "n_paragraphs": 11
+}

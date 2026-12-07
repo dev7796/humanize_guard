@@ -1,0 +1,154 @@
+{
+ "model": "desklib/ai-text-detector-v1.01",
+ "doc_p_ai": 0.01,
+ "doc_label": "human",
+ "paragraphs": [
+  {
+   "p_ai": 0.133,
+   "words": 87,
+   "text": "An online retailer approves card payments without ever seeing the card, and weeks after shipping the goods it may learn that the real cardho"
+  },
+  {
+   "p_ai": 0.083,
+   "words": 62,
+   "text": "Payment card fraud losses worldwide were $33.41 billion in 2024 on $51.920 trillion of card volume (The Nilson Report, 2026). They are conce"
+  },
+  {
+   "p_ai": 0.241,
+   "words": 75,
+   "text": "Identifying credit fraud in real time appears among the standard applications of what Davenport and Ronanki (2018) call cognitive insight, t"
+  },
+  {
+   "p_ai": 0.131,
+   "words": 86,
+   "text": "Card-not-present fraud is the use of stolen card details to buy goods online. When the cardholder disputes the charge, the issuing bank retu"
+  },
+  {
+   "p_ai": 0.08,
+   "words": 109,
+   "text": "Hand-written rules struggle with this problem because of three properties of the data. Fraud is rare relative to genuine orders. Fraud patte"
+  },
+  {
+   "p_ai": 0.044,
+   "words": 96,
+   "text": "Chargebacks are the direct cost: the goods are gone, the shipping is paid, and the revenue is reversed. The indirect cost is easier to miss:"
+  },
+  {
+   "p_ai": 0.028,
+   "words": 92,
+   "text": "The review team is the other cost: suspicious orders go to a small group of analysts who can inspect only a fixed number of cases per day. D"
+  },
+  {
+   "p_ai": 0.01,
+   "words": 123,
+   "text": "For this scenario the retailer is assumed to run address and card-verification checks from the payment processor, velocity limits, and hand-"
+  },
+  {
+   "p_ai": 0.011,
+   "words": 95,
+   "text": "A supervised machine learning classifier that scores every order at checkout, built on tree-based ensembles, is the core of the proposal. Tr"
+  },
+  {
+   "p_ai": 0.077,
+   "words": 88,
+   "text": "A classifier alone does not address drift or late labels. For that the plan borrows a learning strategy from the same authors. The system re"
+  },
+  {
+   "p_ai": 0.039,
+   "words": 71,
+   "text": "Fraud rings can share devices, addresses, and payment instruments across many accounts, and a transaction-level model cannot see that struct"
+  },
+  {
+   "p_ai": 0.031,
+   "words": 60,
+   "text": "Generative AI will also help the delivery team, for code completion, test generation, and documentation, the uses that Bahi et al. (2024) id"
+  },
+  {
+   "p_ai": 0.014,
+   "words": 121,
+   "text": "Machine learning fits because the task is to predict, at volume, which orders are fraudulent. A model trained on the retailer's order histor"
+  },
+  {
+   "p_ai": 0.022,
+   "words": 92,
+   "text": "The closest published analogue is the system Dal Pozzolo et al. (2018) built with the payment processor Worldline on the three-year transact"
+  },
+  {
+   "p_ai": 0.005,
+   "words": 121,
+   "text": "Scope runs from checkout scoring on the retailer's website through the analyst review queue and ends with the graph layer in production. Acc"
+  },
+  {
+   "p_ai": 0.034,
+   "words": 71,
+   "text": "Four kinds of data the retailer already holds feed the model. Order and payment records give the amount, time, items, card type, and the pro"
+  },
+  {
+   "p_ai": 0.076,
+   "words": 72,
+   "text": "Preparation means joining these on a stable order key and deriving features such as the number of orders on a card in the past 24 hours. It "
+  },
+  {
+   "p_ai": 0.017,
+   "words": 79,
+   "text": "Development starts with a gradient-boosted tree model trained on the 24-month history. Class imbalance is handled with class weights and und"
+  },
+  {
+   "p_ai": 0.108,
+   "words": 41,
+   "text": "The two-label ensemble is added once the baseline model is stable. Testing then moves to shadow mode, where the model scores live orders wit"
+  },
+  {
+   "p_ai": 0.019,
+   "words": 71,
+   "text": "Scoring sits behind the checkout service as a call that returns a risk score and the top contributing features within a fixed time budget. I"
+  },
+  {
+   "p_ai": 0.277,
+   "words": 25,
+   "text": "Retraining runs on a schedule. The job publishes a candidate model and promotes it only when it beats the current model on the holdout perio"
+  },
+  {
+   "p_ai": 0.004,
+   "words": 133,
+   "text": "Cocreation, with practitioners, managers, and developers shaping the implementation together, is the guiding principle in Nilsen et al. (202"
+  },
+  {
+   "p_ai": 0.002,
+   "words": 156,
+   "text": "Declining too many good customers is the largest risk. It is managed by shadow mode, by the pilot slice, and by making the threshold a busin"
+  },
+  {
+   "p_ai": 0.002,
+   "words": 163,
+   "text": "All targets below are relative to the phase 1 baseline and will be fixed when it is known. The project proposes a reduction of at least 25% "
+  },
+  {
+   "p_ai": 0.107,
+   "words": 89,
+   "text": "The review team moves from working a flat list to working the riskiest cases first and seeing why each case was flagged, which is a differen"
+  },
+  {
+   "p_ai": 0.013,
+   "words": 95,
+   "text": "Success is judged at checkpoints. At the end of phase 3, the model must beat the current rules on card-level alert precision in offline eval"
+  },
+  {
+   "p_ai": 0.038,
+   "words": 100,
+   "text": "This draft has defined card-not-present fraud at a mid-sized online retailer as a problem that resists hand-written rules because fraud is r"
+  },
+  {
+   "p_ai": 0.463,
+   "words": 37,
+   "text": "The case for AI here is practical: the card industry's own data show fraud losses as a share of volume falling in 2024, and the Nilson Repor"
+  },
+  {
+   "p_ai": 0.103,
+   "words": 76,
+   "text": "Before the final report, the baseline numbers must be measured so that the targets can be fixed in absolute terms. The threshold policy need"
+  }
+ ],
+ "ai_paragraphs": 0,
+ "n_paragraphs": 29
+}

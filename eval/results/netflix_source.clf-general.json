@@ -1,0 +1,114 @@
+{
+ "model": "desklib/ai-text-detector-v1.01",
+ "doc_p_ai": 0.797,
+ "doc_label": "ai",
+ "paragraphs": [
+  {
+   "p_ai": 0.999,
+   "words": 182,
+   "text": "Netflix has grown from a DVD-by-mail rental service into the world\\'s largest subscription streaming platform, and artificial intelligence ("
+  },
+  {
+   "p_ai": 0.206,
+   "words": 94,
+   "text": "Netflix\\'s AI capabilities rest on several interconnected technologies. The core is a recommendation system built on machine learning, which"
+  },
+  {
+   "p_ai": 0.988,
+   "words": 101,
+   "text": "Beyond recommendations, Netflix applies computer vision to analyze video content itself, generating scene-level metadata and selecting perso"
+  },
+  {
+   "p_ai": 0.673,
+   "words": 70,
+   "text": "Together, these technologies function less like isolated tools and more like an integrated data pipeline: viewing behavior feeds the recomme"
+  },
+  {
+   "p_ai": 0.348,
+   "words": 71,
+   "text": "Netflix\\'s AI strategy has consistently prioritized data as a strategic asset rather than a byproduct of operations. An early and important "
+  },
+  {
+   "p_ai": 0.49,
+   "words": 107,
+   "text": "As the company transitioned from DVD rental to streaming and then to original content production, its strategy expanded from a single goal o"
+  },
+  {
+   "p_ai": 0.604,
+   "words": 67,
+   "text": "Netflix\\'s global expansion strategy has also depended on AI-supported localization, allowing the company to adapt content discovery and mar"
+  },
+  {
+   "p_ai": 0.465,
+   "words": 96,
+   "text": "The impact of Netflix\\'s AI investment shows up most directly in subscriber retention and engagement. Netflix\\'s own long-standing estimate,"
+  },
+  {
+   "p_ai": 0.991,
+   "words": 93,
+   "text": "On market positioning, AI-supported personalization has functioned as a competitive differentiator in an increasingly crowded streaming mark"
+  },
+  {
+   "p_ai": 0.976,
+   "words": 121,
+   "text": "These gains have not come without setbacks. Netflix has faced public criticism over algorithmic bias and the risk that heavy personalization"
+  },
+  {
+   "p_ai": 0.998,
+   "words": 64,
+   "text": "Several lessons emerge from Netflix\\'s experience that are broadly relevant to other organizations pursuing AI-driven innovation. First, AI "
+  },
+  {
+   "p_ai": 0.395,
+   "words": 60,
+   "text": "Second, algorithmic architecture needs to be revisited as the business scales. Netflix\\'s periodic consolidation of many narrow models into "
+  },
+  {
+   "p_ai": 0.512,
+   "words": 95,
+   "text": "Third, open innovation can accelerate technical progress at lower cost than pursuing every improvement internally, as demonstrated by the Ne"
+  },
+  {
+   "p_ai": 0.765,
+   "words": 56,
+   "text": "Netflix has several avenues to extend its AI-driven innovation further. One is deeper integration of generative AI into content production i"
+  },
+  {
+   "p_ai": 0.996,
+   "words": 83,
+   "text": "A second opportunity lies in consolidating and simplifying the recommendation architecture further, moving toward more unified, foundation-s"
+  },
+  {
+   "p_ai": 0.162,
+   "words": 80,
+   "text": "Finally, Netflix has an opportunity to lead on responsible AI practices in the entertainment industry specifically, given that it has alread"
+  },
+  {
+   "p_ai": 0.948,
+   "words": 150,
+   "text": "Netflix\\'s experience demonstrates that AI-driven innovation is most powerful when it is embedded throughout an organization\\'s core operati"
+  },
+  {
+   "p_ai": 0.695,
+   "words": 26,
+   "text": "Gomez-Uribe, C. A., & Hunt, N. (2015). The Netflix recommender system: Algorithms, business value, and innovation. ACM Transactions on Manag"
+  },
+  {
+   "p_ai": 0.701,
+   "words": 38,
+   "text": "Khandelwal, K., Sharma, A., Gupta, R., & Mehta, P. (2023). A study to know-Use of AI for personalized recommendation, streaming optimization"
+  },
+  {
+   "p_ai": 0.65,
+   "words": 41,
+   "text": "Macdonald, O. N., Kelechi, A. K., Victor, A. I., & Uchechi, O. C. (2026). A review of Netflix\\'s adoption of artificial intelligence and imp"
+  },
+  {
+   "p_ai": 0.781,
+   "words": 25,
+   "text": "Zhang, J. (2024). Netflix evolution and strategy for future development. Proceedings of the 2nd International Conference on Social Psycholog"
+  }
+ ],
+ "ai_paragraphs": 15,
+ "n_paragraphs": 21
+}

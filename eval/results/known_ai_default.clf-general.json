@@ -1,0 +1,34 @@
+{
+ "model": "desklib/ai-text-detector-v1.01",
+ "doc_p_ai": 1.0,
+ "doc_label": "ai",
+ "paragraphs": [
+  {
+   "p_ai": 0.999,
+   "words": 80,
+   "text": "The global semiconductor shortage that began in 2020 fundamentally reshaped how automakers approach supply chain management. For decades, co"
+  },
+  {
+   "p_ai": 0.999,
+   "words": 81,
+   "text": "The consequences were significant. GM warned investors in early 2021 that the shortage would reduce earnings by between $1.5 billion and $2 "
+  },
+  {
+   "p_ai": 1.0,
+   "words": 83,
+   "text": "In response, GM pursued a multifaceted strategy. First, it established direct relationships with chip manufacturers rather than relying sole"
+  },
+  {
+   "p_ai": 1.0,
+   "words": 75,
+   "text": "This case illustrates several key lessons for managers. The make-or-buy decision is not a one-time choice but an ongoing assessment that mus"
+  },
+  {
+   "p_ai": 1.0,
+   "words": 52,
+   "text": "Ultimately, GM's experience highlights the importance of resilience, flexibility, and proactive risk management in global supply chains. Com"
+  }
+ ],
+ "ai_paragraphs": 5,
+ "n_paragraphs": 5
+}

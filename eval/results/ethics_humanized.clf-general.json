@@ -1,0 +1,109 @@
+{
+ "model": "desklib/ai-text-detector-v1.01",
+ "doc_p_ai": 0.118,
+ "doc_label": "human",
+ "paragraphs": [
+  {
+   "p_ai": 0.03,
+   "words": 130,
+   "text": "Recruitment is usually described as four stages, sourcing, screening, interviewing, and selection, and AI tools can now influence each of th"
+  },
+  {
+   "p_ai": 0.295,
+   "words": 114,
+   "text": "In this paper I look at the ethics of AI in HR technology, with recruitment and selection as the focus. My argument is that an employer cann"
+  },
+  {
+   "p_ai": 0.052,
+   "words": 108,
+   "text": "AI recruiting systems run on personal data, and some now evaluate candidates' speech, their facial expressions, and their online activity, w"
+  },
+  {
+   "p_ai": 0.03,
+   "words": 95,
+   "text": "Mishandled data also has a commercial cost, and the Tursunbayeva et al. (2026) findings suggest an employer would not necessarily see it, be"
+  },
+  {
+   "p_ai": 0.104,
+   "words": 77,
+   "text": "Under the General Data Protection Regulation (GDPR), individuals already have a right to an explanation of decisions made by algorithms, and"
+  },
+  {
+   "p_ai": 0.075,
+   "words": 98,
+   "text": "Algorithmic bias, as Chen (2023) defines it, consists of systematic and repeatable errors that produce unequal outcomes, frequently along li"
+  },
+  {
+   "p_ai": 0.443,
+   "words": 135,
+   "text": "The best-known example, and the one Chen (2023) relies on, is Amazon's attempt at a machine learning hiring tool, which the company develope"
+  },
+  {
+   "p_ai": 0.279,
+   "words": 73,
+   "text": "Whether AI reduces bias or adds to it seems, on my reading of these sources, to depend on how it is designed and governed. The studies revie"
+  },
+  {
+   "p_ai": 0.337,
+   "words": 114,
+   "text": "Much of the software in this market is a black box, in Chen's (2023) phrase. Even the engineers who build these models frequently cannot exp"
+  },
+  {
+   "p_ai": 0.107,
+   "words": 100,
+   "text": "Haque (2025) proposes three principles in response. Employers should disclose which data a system uses, how its criteria are weighted, and w"
+  },
+  {
+   "p_ai": 0.066,
+   "words": 80,
+   "text": "Regulators have so far moved unevenly: the EU AI Act classifies AI hiring as a high-risk technology and subjects it to explainability, accou"
+  },
+  {
+   "p_ai": 0.083,
+   "words": 146,
+   "text": "After the candidates, the people most directly exposed to these tools are the recruiters themselves. In a scoping review of 43 peer-reviewed"
+  },
+  {
+   "p_ai": 0.157,
+   "words": 97,
+   "text": "Haque (2025) locates the main societal risk in inequality. Opaque algorithmic classifications can deepen socio-economic inequities by reduci"
+  },
+  {
+   "p_ai": 0.215,
+   "words": 116,
+   "text": "Hunkenschroer and Kriebitz (2023), after working through AI recruiting from a human rights perspective, conclude that a complete ethical con"
+  },
+  {
+   "p_ai": 0.303,
+   "words": 72,
+   "text": "Before a system is switched on, the data question needs settling: collect only what the job requires, complete a data protection impact asse"
+  },
+  {
+   "p_ai": 0.07,
+   "words": 117,
+   "text": "The Amazon case is the argument for testing bias continuously, since historical data that went unexamined produced a tool that discriminated"
+  },
+  {
+   "p_ai": 0.073,
+   "words": 98,
+   "text": "Candidates should be told when AI is involved in assessing them, which data it looks at, and how its criteria are weighted (Haque, 2025). Ac"
+  },
+  {
+   "p_ai": 0.03,
+   "words": 80,
+   "text": "The sixth guideline concerns HR staff themselves. Given the retraining gap Dima et al. (2024) report for older workers, it has to work for m"
+  },
+  {
+   "p_ai": 0.09,
+   "words": 154,
+   "text": "I agree with Hunkenschroer and Kriebitz (2023) that the technology itself does not inherently conflict with human rights, so this is not a c"
+  },
+  {
+   "p_ai": 0.155,
+   "words": 79,
+   "text": "Much of the literature I relied on is recent, and some of it is still settling. Haque's article is an advance online publication, and the Tu"
+  }
+ ],
+ "ai_paragraphs": 0,
+ "n_paragraphs": 20
+}

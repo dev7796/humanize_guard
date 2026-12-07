@@ -1,0 +1,84 @@
+{
+ "model": "desklib/ai-text-detector-v1.01",
+ "doc_p_ai": 0.196,
+ "doc_label": "human",
+ "paragraphs": [
+  {
+   "p_ai": 0.329,
+   "words": 100,
+   "text": "Netflix began as a DVD-by-mail rental service and grew into the largest subscription streaming platform in the world, with artificial intell"
+  },
+  {
+   "p_ai": 0.918,
+   "words": 107,
+   "text": "I chose Netflix for this analysis because it is an unusually well-documented case. Its own engineers have published on the recommendation sy"
+  },
+  {
+   "p_ai": 0.086,
+   "words": 78,
+   "text": "At the center of Netflix's AI is a recommendation system built on machine learning. It began as a ratings-prediction problem and grew into a"
+  },
+  {
+   "p_ai": 0.244,
+   "words": 138,
+   "text": "Computer vision is applied to the video itself, producing scene-level metadata and selecting the thumbnail artwork a given viewer is likely "
+  },
+  {
+   "p_ai": 0.148,
+   "words": 78,
+   "text": "Netflix has treated data as a strategic asset for a long time. The clearest early signal was the Netflix Prize, an open competition launched"
+  },
+  {
+   "p_ai": 0.061,
+   "words": 151,
+   "text": "As the company moved from DVD rental to streaming and then into original production, the goal widened. Prediction accuracy alone gave way to"
+  },
+  {
+   "p_ai": 0.022,
+   "words": 103,
+   "text": "The company's own account of the AI investment starts with retention and engagement. Netflix has long estimated that the recommendation syst"
+  },
+  {
+   "p_ai": 0.051,
+   "words": 76,
+   "text": "On market position, personalization has become a differentiator in a streaming market that now includes Amazon Prime Video, Disney+, and Hul"
+  },
+  {
+   "p_ai": 0.39,
+   "words": 92,
+   "text": "Criticism has followed as well. Netflix has faced public objections over algorithmic bias and over the risk that heavy personalization narro"
+  },
+  {
+   "p_ai": 0.036,
+   "words": 79,
+   "text": "AI paid off for Netflix because it was built as core infrastructure. The recommendation system works because viewing data, content metadata,"
+  },
+  {
+   "p_ai": 0.305,
+   "words": 98,
+   "text": "The Netflix Prize shows that outside contributors can accelerate technical progress at lower cost than doing every improvement in-house (Mac"
+  },
+  {
+   "p_ai": 0.147,
+   "words": 95,
+   "text": "Generative AI could go further into production itself. Beyond visual effects, automated dubbing, localization, and the creation of marketing"
+  },
+  {
+   "p_ai": 0.039,
+   "words": 117,
+   "text": "A different kind of opportunity may matter more in the long run. Netflix has already absorbed public criticism over algorithmic bias and ove"
+  },
+  {
+   "p_ai": 0.214,
+   "words": 125,
+   "text": "Netflix got the most from AI by running it through its core operations (Gomez-Uribe & Hunt, 2015). The recommendation system, the content st"
+  },
+  {
+   "p_ai": 0.024,
+   "words": 95,
+   "text": "Some limits of the sources should be named. Two of the strongest, Gomez-Uribe and Hunt (2015) and Zielnicki et al. (2025), were written by N"
+  }
+ ],
+ "ai_paragraphs": 1,
+ "n_paragraphs": 15
+}

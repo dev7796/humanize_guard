@@ -1,0 +1,54 @@
+{
+ "model": "desklib/ai-text-detector-v1.01",
+ "doc_p_ai": 0.454,
+ "doc_label": "human",
+ "paragraphs": [
+  {
+   "p_ai": 0.155,
+   "words": 58,
+   "text": "General Motors (GM) shows what happens when a multinational has to rethink \"make or buy\" under pressure. Before the pandemic, GM generally d"
+  },
+  {
+   "p_ai": 0.14,
+   "words": 88,
+   "text": "In early 2021, GM warned that the global chip shortage would cut its earnings by \\$1.5 billion to \\$2 billion that year, and CEO Mary Barra "
+  },
+  {
+   "p_ai": 0.372,
+   "words": 97,
+   "text": "The lesson was that a routine purchase had become a critical dependency. GM began building direct relationships with chipmakers and planned "
+  },
+  {
+   "p_ai": 0.304,
+   "words": 137,
+   "text": "Managers should weigh several factors. First, transaction costs. Relying on outside suppliers gets riskier when a part is highly specialized"
+  },
+  {
+   "p_ai": 0.046,
+   "words": 97,
+   "text": "Differences across regions shape these choices. Ghemawat (2001) splits distance into cultural, administrative or political, geographic, and "
+  },
+  {
+   "p_ai": 0.798,
+   "words": 58,
+   "text": "Economically, costs, currencies, and wages differ by region, so moving supply closer to home can lower risk but raise cost. Culturally, dire"
+  },
+  {
+   "p_ai": 0.884,
+   "words": 94,
+   "text": "Human judgment also shaped GM's experience. In early 2021, GM expected the shortage to be temporary (Associated Press, 2021). By late 2021, "
+  },
+  {
+   "p_ai": 0.876,
+   "words": 127,
+   "text": "Four tools would help executives facing similar challenges. First, use transaction cost logic to sort parts by how critical and specialized "
+  },
+  {
+   "p_ai": 0.647,
+   "words": 47,
+   "text": "GM's story shows that \"make or buy\" is not a one-time choice. It is a set of decisions that should be revisited as risks change. Companies t"
+  }
+ ],
+ "ai_paragraphs": 4,
+ "n_paragraphs": 9
+}

@@ -1,0 +1,39 @@
+{
+ "model": "desklib/ai-text-detector-v1.01",
+ "doc_p_ai": 0.972,
+ "doc_label": "ai",
+ "paragraphs": [
+  {
+   "p_ai": 0.999,
+   "words": 66,
+   "text": "We solicited experts' views on policy options to reduce semiconductor supply chain risks and mitigate future shortages. Experts recommended "
+  },
+  {
+   "p_ai": 0.958,
+   "words": 92,
+   "text": "Experts interviewed by GAO shared their views on policy options in several areas that could reduce semiconductor supply chain risks (see fig"
+  },
+  {
+   "p_ai": 0.899,
+   "words": 163,
+   "text": "The experts GAO spoke with discussed the need for identifying federal priorities and improving interagency collaboration in implementing pol"
+  },
+  {
+   "p_ai": 0.999,
+   "words": 69,
+   "text": "A global semiconductor shortage that began in 2020 has since affected multiple U.S. industries. Beyond having an immediate economic impact, "
+  },
+  {
+   "p_ai": 0.997,
+   "words": 25,
+   "text": "This report summarizes the views of selected experts on policy options to reduce semiconductor supply chain risks and help mitigate future s"
+  },
+  {
+   "p_ai": 0.933,
+   "words": 63,
+   "text": "GAO conducted a literature review and compiled a list of potential policy options across multiple areas of federal activity. GAO then select"
+  }
+ ],
+ "ai_paragraphs": 6,
+ "n_paragraphs": 6
+}
