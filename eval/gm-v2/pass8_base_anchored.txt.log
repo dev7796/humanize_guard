@@ -1,0 +1,1018 @@
+=== round 1/2
+  reject 1: 17/14w  Before the pandemic, GM was likely less reliant on buying computer chips directl
+  reject 2 [terms missing ['GM', 'chipmakers']]: Before the pandemic, General Motors typically bought computers chips from chip m
+  reject 3: 13/14w  Prior to COVID-19, GM usually didn't purchase computer chips directly from chip 
+  reject 4: 16/14w  Prior to the pandemic, GM typically purchased microchips directly rather than th
+  reject 5: 16/14w  A few years ago, before the pandemic, General Motors bought some parts made by d
+  reject 6: 22/14w  Prior to the COVID-19 pandemic, General Motors typically purchased computer chip
+  reject 7: 12/14w  Before the COVID-19 outbreak, General Motors rarely bought computer chips from m
+  reject 8 [terms missing ['General', 'Motors']]: Before the pandemic, GM did not usually purchase computer chips directly from ch
+  reject 9: 16/14w  Before the pandemic, GM generally didn't get computers chips from chipmakers; th
+  reject 10: 15/14w  Before the pandemic, General Motors generally did not rely on external suppliers
+  reject 11 [terms missing ['chipmakers']]: Before the pandemic, General Motors (GM) generally purchased computer chips dire
+  reject 12: 9/14w  GM usually bought computer chips from chipmakers before COVID-19.
+  reject 13: 11/14w  Before the pandemic, GM usually bought computer chips from chipmakers <Ca>.
+  reject 14: 17/14w  Prior to the pandemic, General Motors (GM) did not usually purchase computer chi
+  KEPT: Before the pandemic, General Motors (GM) generally did not buy compute
+  reject 1: 12/5w  Its parts supplier fulfilled its needs; they delivered or produced as agreed.
+  reject 2: 14/5w  Its parts suppliers likely could have done better if they paid attention more cl
+  reject 3: 8/5w  It has some key parts from external suppliers.
+  reject 4: 15/5w  GM's parts suppliers agreed to provide components at higher prices than usual du
+  reject 5: 8/5w  It has or does have (part) supplier agreements.
+  reject 6: 13/5w  The parts supplier responded as follows: "It was easy" or "We were able
+  reject 7: 7/5w  It's partners may have done these things:
+  ok 5->4w: Parts suppliers did <Ca>.
+  reject 1 [meaning: adds a claim the original does not support fwd=0.16 bwd=0.97]: When supply broke, GM had little visibility into a part its vehicles depended on
+  reject 2: 31/19w  When supply broke, GM could have made all sorts of assumptions about where parts
+  reject 3: 21/19w  The car manufacturer has virtually no insight into components crucial for each v
+  reject 4: 5/19w  The vehicle parts were unknown.
+  ok 19->12w: Supply breakage left GM without knowing much about parts inside most cars.
+para 40->32w kept 1/3
+  reject 1: 21/22w  It informed investors about the impact from the worldwide chip shortage. The amo
+  reject 2: 23/22w  On Feb. 26, 2021, GM announced that COVID-19-related disruptions will impact ann
+  reject 3: 16/22w  On Feb 15th <Na>, GM announced a $<Nc>$-$<Nd>$ reduction in profit due to the ch
+  reject 4: 19/22w  On Feb. 24th, GM informed analysts that the global chip shortage would reduce ea
+  reject 5: 17/22w  At around $250 million, GM estimated it could lose between 1.7-3.4 billion dolla
+  reject 6: 26/22w  GM announced the impact of the global chip shortage on 2019 earnings on February
+  reject 7: 19/22w  At the end of March <Ne>, GM informed investors about a <Ng> billion impact from
+  reject 8: 33/22w  According to executives at General Motors (GM) on February 2018, it was expected
+  reject 9: 16/22w  On Feb 10th GM announced its earnings for FY20 fell between $<Nc>$billion-$<Nd>$
+  reject 10: 13/22w  GM warned investors that the chip scarcity could hurt their profits this year.
+  reject 11: 24/22w  On Feb 13th <Na>, GM announced that the world's semiconductor shortages could sl
+  reject 12: 22/22w  On February 20, <Na>, GM told shareholders it was expecting earnings to drop $<N
+  reject 13: 18/22w  On Feb. 27th <Na>, GM informed investors about a $15-20 billion shortfall result
+  reject 14: 19/22w  On Febuary 2017 <Nb>, GM warned investors the chip shortage was going to reduce 
+  KEPT: On February <Na> <Nb> GM told investors the global chip shortage would
+  reject 1: 23/33w  GM’s CEO told investors that truck production could withstand the shortages but 
+  reject 2: 26/33w  The next few years were important. At first it seemed like the future could incl
+  reject 3: 42/33w  CEO Mary Barra said production of full-size trucks and SUVs would be protected a
+  reject 4: 30/33w  It may have been too soon to say precisely how far off her prediction might be, 
+  reject 5: 24/33w  The problem isn't knowing if they'll solve or fix things; GM knows it will fix t
+  reject 6: 30/33w  GM CEO Mary Barra stated the company expects a shortfall at full-size truck and 
+  reject 7: 32/33w  GM's <Ma>'s CEO predicted the truck shortage could end by 2018 but acknowledged 
+  reject 8: 23/33w  GM CEO Mary Barra stated that truck and SUV production would continue as usual, 
+  reject 9: 48/33w  The end date for the global automotive shortage became more precise than origina
+  reject 10: 34/33w  Barra's statement indicates there may have been some uncertainty about how quick
+  reject 11: 31/33w  GM CEO Mary Barra predicted that its truck and SUV models would remain available
+  reject 12: 15/33w  Car Chief Mary Barra predicted a resolution by 2018 <Ca>, while acknowledging un
+  reject 13: 24/33w  As GM Chief Executive Mary Barra predicted earlier this month, shortages were qu
+  reject 14: 40/33w  On March 19, GM CEO Mary Barra said production of large cars and light-duty truc
+  KEPT: CEO Mary Barra said production of full-size trucks and SUVs would be p
+  reject 1: 24/26w  By the third quarter, GM's profits were nearly half those from the previous year
+  reject 2: 33/26w  As demand declined in the third quarter, GMs sales fell by 40% (from $7.6 billio
+  reject 3: 25/26w  By the third quarter, GM's sales fell significantly as well as profits were less
+  reject 4: 37/26w  By the first three quarters of 2018, GM's sales fell by nearly 5 percent compare
+  reject 5: 21/26w  The fourth quarter saw profits fall by more than half relative to the prior year
+  reject 6: 20/26w  As sales fell by <Ne>, GM's profit went down nearly halfway as well, due mainly 
+  reject 7: 25/26w  By the third quarter, GM's revenue fell by nearly 10% and profits were around ha
+  reject 8: 25/26w  At that time, GM's profits were at about 2/3 those from earlier years, as losses
+  reject 9: 41/26w  By the end of 2019, GM's sales had been falling <Ne>, but there were other facto
+  reject 10: 23/26w  Sales at 2019 levels fell by <Ne>, but profits were closer than usual as losses 
+  reject 11: 20/26w  The third-quarter decline in sales led to a 50% drop in profits as lost producti
+  reject 12: 23/26w  By the third quarter, GM's sales fell <Ne>, less than 50% of previous levels, du
+  reject 13: 35/26w  By the third quarter, GM experienced falling sales and profits were more than ha
+  reject 14: 23/26w  Within three months after losing market share, profits were about half of what t
+  KEPT: By the third quarter, GM's sales had fallen <Ne> and profit was close 
+  reject 1: 21/14w  In September Barra promised increased spending in the supply chain. He also stat
+  reject 2: 25/14w  In Sept., Barra stated he will improve reliance on the supply chain and vowed GM
+  reject 3: 20/14w  At the end of August, Barra promised reliability improvements. Then in September
+  reject 4: 17/14w  In September, after seeing the disruption, Barra pledged improved visibility, an
+  reject 5: 18/14w  In September 2019, he promised to improve the supply chain and stated GM was imp
+  reject 6: 17/14w  In late August, Barra announced supply-chain risks but warned that GM could stil
+  reject 7: 24/14w  GM committed in September 2019 <Qd> from 2025-30 to drive innovation throughout 
+  reject 8: 33/14w  In mid-September, Barra promised more transparency about supplier disruptions, s
+  reject 9: 17/14w  After making promises about reliability and supplier partnerships, Barra told in
+  reject 10: 20/14w  In September 2019, Barra promised better reliability in the supplier relationshi
+  reject 11: 19/14w  In Q3 2019, Barra announced improvements in supply chains. He also stated how he
+  reject 12: 22/14w  In <Qi>, Barra promised improvements in the supply chain. He also said that GM w
+  reject 13: 26/14w  In September, Barra pledged stable supply chains in the supply chain. He also de
+  reject 14: 21/14w  After <Qd>, Barra said GM has made significant improvements at all levels of the
+  KEPT: In September, Barra promised <Qa> in the supply chain and said GM <Qb>
+para 108->108w kept 4/4
+  reject 1: 8/8w  GM started building close partnerships with chipmakers Ca
+  reject 2: 9/8w  GM started building direct relationships with semiconductor companies <Ca>.
+  reject 3: 9/8w  In <Na>, GM started forging new partnerships with foundries.
+  reject 4: 8/8w  GM began building direct relationships with chipmakers <Ca>.
+  reject 5: 8/8w  GM started forging links directly with chip manufacturers
+  reject 6: 14/8w  GM began building direct relationships with chipmakers as a result of the semico
+  reject 7: 9/8w  GM started making agreements directly with chip makers Ca.
+  reject 8: 5/8w  It built those relationships directly.
+  reject 9: 8/8w  GM began building direct relationships with chipmakers <Cb>.
+  reject 10: 9/8w  GM began building direct relationships with chipmakers (in <Na>).
+  reject 11: 8/8w  GM began building direct relationships with chipmakers <Ca>.
+  reject 12: 7/8w  GM began building direct relationships with chipmakers.
+  reject 13: 11/8w  GM began building direct relationships with chipmakers, such as Global Foundries
+  reject 14: 7/8w  GM started developing partnerships with semiconductor manufacturers.
+  KEPT: GM began building direct relationships with chipmakers <Ca>.
+  reject 1: 42/29w  On November 20th-<Nb>, General Motors' (GM) president Mark Reuss announced plans
+  reject 2: 31/29w  At an investor conference held on November 20th, President Mark Reuss announced 
+  reject 3: 29/29w  On November 30th at an investor conference GM president Mark Reuss announced GM 
+  reject 4: 23/29w  Mark Reuss at GM said in <Na>, "GM will collaborate with several companies" incl
+  reject 5: 31/29w  On November 2017, GM chairman Mark Reuss told investors that GM would work with 
+  reject 6: 37/29w  GM President Mark Reusd said at an investment event held in November 2019 that t
+  reject 7: 31/29w  The following month in mid-November <Na>, GM President Mark Reuss spoke at an in
+  reject 8: 27/29w  On November 2017 GM executive Mark Reuss revealed GM was planning to develop com
+  reject 9: 37/29w  At a Nov. 2018 investors' event, GM president Mark Reuss announced that the auto
+  reject 10: 14/29w  The following day, GM announced that eight chip partners will jointly develop au
+  reject 11: 31/29w  After hearing about changes in technology or business strategy, a leader might s
+  reject 12: 35/29w  On November 14th (not Na) GM president Mark Reuss stated at an investors' confer
+  reject 13: 23/29w  GM will partner with 7 companies to develop chips by Nov. <Nc>, including Qualco
+  reject 14: 19/29w  GM president Mark Reuss spoke at an investor conference on November 2021 about G
+  KEPT: On November <Na> <Nb> GM president Mark Reuss told an investor confere
+  reject 1: 18/22w  The plan was to reduce the number of types of microcontroller parts it ordered f
+  reject 2: 33/22w  The manufacturer planned to reduce the varieties GM ordered from 3 families down
+  reject 3: 27/22w  The plan was to cut GM's number of chip types from four to three families, reduc
+  reject 4: 26/22w  To reduce reliance on outside suppliers, GM plans to cut the chips it buys from 
+  reject 5: 17/22w  It planned to reduce the varieties of chips GM ordered from 15 to just 3, cuttin
+  reject 6: 19/22w  It planned to reduce the number of chips GM buys from 3 to 2 or 1 family (<Cf>, 
+  reject 7: 30/22w  The plan was to reduce the number of microcontroller varieties from four to thre
+  reject 8: 25/22w  The goal was to reduce complexity by cutting the number of parts GM ordered from
+  reject 9: 28/22w  The plan called for cutting the types of microcontrollers GM uses from five to t
+  reject 10: 18/22w  It planned to reduce the number of microcontroller varieties from 30 down to 15 
+  reject 11: 18/22w  The goal was to reduce the number of microcontroller models GM buys from 10 down
+  reject 12: 22/22w  To reduce the number of types of parts it buys from outsiders, General Motors pl
+  reject 13: 29/22w  The plan was to reduce the number of varieties GM buys from suppliers from three
+  reject 14: 21/22w  The plan called for cutting the number of parts GM buys from 30 down to 15, repr
+  KEPT: The plan was to cut the chips GM uses to three families of microcontro
+  reject 1: 20/23w  In <Nd> GM agreed to have long-term agreements with GlobalFoundries but was rest
+  ok 23->19w: In <Nd> it signed a long-term agreement with GlobalFoundries for production capa
+para 88->84w kept 3/4
+  reject 1: 5/16w  It risks getting more expensive.
+  reject 2: 27/16w  Relying on outside suppliers gets risky when a part is highly specialized and co
+  reject 3: 21/16w  Reliant on outside suppliers gets more risky when a part is highly specialized a
+  reject 4 [meaning: adds a claim the original does not support fwd=0.00 bwd=0.99]: Relies on outsie suppliers getting risky when parts are high-specialized and unp
+  reject 5: 28/16w  Relying on outside suppliers can get risky if the parts are very specific and un
+  reject 6: 17/16w  Because relying on outside suppliers adds complexity, risks rise as parts become
+  ok 16->16w: Because relying on outside suppliers gets risky when parts are highly specialize
+  reject 1: 14/8w  Switching suppliers can lead to delays or lower quality if done without adequate
+  reject 2: 14/8w  Switching suppliers can hurt performance if done at the wrong time or without wa
+  reject 3: 19/8w  The costliness of switching suppliers may stem from their limited ability to res
+  reject 4: 9/8w  A supplier switch hurts performance and increases cost volatility.
+  reject 5: 18/8w  Switching suppliers or getting unexpected supplies can lead to high costs, but t
+  reject 6: 10/8w  Switching suppliers is difficult and unforeseen events can be disruptive.
+  reject 7: 19/8w  It is risky to rely on other companies to make essential parts. If there’s a sur
+  reject 8: 18/8w  Switching suppliers can be expensive or risky. It’s more complex than just movin
+  reject 9: 17/8w  Relying on outside suppliers get harder if they're highly specialized and condit
+  reject 10: 14/8w  It makes sense why companies rely more heavily on their own supply chains now.
+  reject 11: 16/8w  Because switching suppliers is difficult and surprise costs are high, relying on
+  reject 12: 19/8w  Switching suppliers is risky due to the difficulty of changing parts quickly and
+  reject 13: 9/8w  Switching suppliers is expensive if you need them quickly.
+  reject 14: 18/8w  Switching suppliers costs time and money. It can also lead to issues like qualit
+  KEPT: Switching suppliers is hard and surprises are costly.
+  reject 1: 13/17w  GM relied on automotive chips as standard parts, leaving their manufacture to su
+  reject 2: 16/17w  Automative chips have become increasingly customized parts, requiring more integ
+  reject 3: 16/17w  Once upon a time, automotive chips were like a basic part, GM left to its suppli
+  reject 4: 22/17w  Once automotive chips became similar to more common parts (like car tires or eng
+  reject 5: 13/17w  Until 2015 most automotive chips were similar parts like those in cars today.
+  reject 6: 18/17w  Automotive chips have become more complex than just parts, meaning GM can't rely
+  reject 7: 21/17w  Once upon a time, automotive chips were like a standard part; they made manufact
+  reject 8: 32/17w  Automotive chips have become more customized than before. Once they looked like 
+  reject 9: 21/17w  Once automotive chips became more sophisticated, they came closer to being uniqu
+  reject 10: 11/17w  Auto parts were always similar enough to make sense outsource them.
+  reject 11: 32/17w  Auto parts have become more like software. They don't fit well in a vendor model
+  reject 12: 9/17w  Chips were formerly similar to parts made by others.
+  reject 13: 14/17w  Automotive chips have never been similar enough to make them just another standa
+  reject 14: 22/17w  The automotive-chip business was until recently similar to the parts-and-assembl
+  KEPT: Automotive chips were once close to a standard part, something GM coul
+  reject 1: 26/17w  According to Parks, "we're going to have problems if we don't make sure our part
+  reject 2: 13/17w  Doug Parks, who heads up GM’s product development and procurement efforts, noted
+  reject 3: 19/17w  A quote from Doug Parks at the time says he feels like saying "this business sho
+  reject 4: 12/17w  To explain something, he said in <Na>, "In other words" (i.e. Qa).
+  reject 5: 30/17w  Doug Parks told GM staff in <Na>, "If you don't have more than two sources of su
+  reject 6: 27/17w  He added during his interview: "You're going to have unpredictable demand. You'v
+  reject 7: 19/17w  That's how he described his position as GM's head of product development and pro
+  reject 8: 29/17w  The first thing was to build trusted networks between automakers like GM, automo
+  reject 9: 13/17w  Doug Parks, GM’s head of product development and purchasing, described it like t
+  reject 10: 11/17w  In <NA>, Doug Parks stated "This type of thing happens," <Qu>.
+  reject 11: 35/17w  One day soon, we'll have less need to buy parts from other companies. That means
+  reject 12: 13/17w  Doug Parks explained how to deal with uncertainty in a letter from <Nna>.
+  reject 13: 19/17w  He added: "We're looking at our value chain. We'll go back to where we were 25 y
+  reject 14: 22/17w  Doug Parks described how GM worked closely with supplier Reliance Technologies a
+  KEPT: Doug Parks, GM's head of product development and purchasing, put it th
+para 79->79w kept 3/4
+  reject 1: 12/11w  A part that makes the vehicle stand out also requires close supervision.
+  reject 2 [meaning: drops part of the original fwd=0.80 bwd=0.52]: Part setting products aside often requires more control than other parts.
+  reject 3: 19/11w  The more critical a part, the higher the quality requirements, making it harder 
+  reject 4 [meaning: adds a claim the original does not support fwd=0.06 bwd=0.99]: Part that makes your vehicle unique requires close control.
+  reject 5: 15/11w  An important piece that makes the product distinctive usually requires more atte
+  ok 11->11w: A part that makes your product unique can justify tighter controls.
+  reject 1: 25/19w  The answer isn't clear from the passage; though owning production reduces relian
+  reject 2 [meaning: adds a claim the original does not support fwd=0.00 bwd=0.21]: Owning production lowers dependence on external parts, yet tying up capital make
+  reject 3: 24/19w  Owning production lowers dependence by reducing reliance on outsiders, but tying
+  reject 4: 25/19w  Owning production lowers dependence and ties up capital, both factors make it mo
+  reject 5: 21/19w  Owning production lowers reliance but ties up capital in a potentially unprofita
+  reject 6 [meaning: adds a claim the original does not support fwd=0.40 bwd=0.99]: Owning production reduces dependency but binds cash in a business GM does not ye
+  reject 7: 21/19w  Owning production reduces reliance but limits flexibility by tying cash flow int
+  reject 8: 32/19w  Owning production lowers dependence by reducing a vehicle’s reliance on external
+  reject 9: 20/19w  Owning production lowers dependence and frees cash from investments, because fir
+  reject 10: 21/19w  Ownership lowers dependency by tying capital up, but also makes running the busi
+  reject 11 [meaning: adds a claim the original does not support fwd=0.36 bwd=0.01]: Owning production lowers dependency yet requires time and effort to figure out h
+  reject 12: 20/19w  Owning production cuts down dependency, yet ties up cash in running a business t
+  reject 13: 26/19w  Owning production lowers dependence by reducing reliance on other firms. However
+  reject 14: 20/19w  Owning production lowers dependency, but tying up capital in a business GM may n
+  KEPT: Owning production lowers dependence but ties up capital in a business 
+  reject 1 [meaning: drops part of the original fwd=0.99 bwd=0.01]: Exposure can come from inputs being controlled by just a few suppliers.
+  reject 2: 14/12w  A small number of suppliers controlling a key resource exposes a manufacturer to
+  reject 3: 19/12w  If a few suppliers control a critical input, buyers can get stuck if they have t
+  reject 4: 21/12w  A single supplier controls a key material can leave your organization vulnerable
+  reject 5: 22/12w  The idea here might be to say "when a few suppliers control a critical output," 
+  reject 6: 21/12w  When buyers rely too much on just a couple suppliers for key inputs like chips o
+  reject 7: 17/12w  When multiple vendors supply a key ingredient or raw material, the customer can 
+  reject 8: 14/12w  A limited number of suppliers controlling a key resource can put customers at ri
+  reject 9: 24/12w  If you buy from just a handful of suppliers who make important parts, you're vul
+  reject 10 [terms missing ['suppliers']]: The supplier who controls some key ingredient makes buyers vulnerable to disrupt
+  reject 11: 13/12w  Exposure can come from relying on inputs controlled by just a few people.
+  reject 12: 17/12w  When a single supplier controls a key ingredient, buyers face risks if they rely
+  ok 12->12w: When a few suppliers control a crucial input, the purchaser is vulnerable.
+para 42->42w kept 1/3
+  reject 1: 19/23w  GM argued that country distances matter for strategy, breaking them down as cult
+  reject 2 [meaning: drops part of the original fwd=0.97 bwd=0.01]: <Ca> argued that distance still matters for strategy, breaking it down into four
+  reject 3: 16/23w  <Ka>, arguing for new strategies, divided them into four categories—cultural, ad
+  reject 4 [terms missing ['distance']]: <Ca> divided geography up by country and argument that location matters for stra
+  reject 5: 24/23w  We can think about how different cultures affect business strategies. The argume
+  reject 6: 20/23w  <Ca> divided geography by distance as a factor affecting international trade str
+  reject 7: 11/23w  <Ca> divided distances among nations by type: cultures, governments, geography, 
+  reject 8: 16/23w  Arguing that geographical distances matter, but also breaking it down by culture
+  reject 9: 15/23w  Cultural, administrative or political, geographic, and economic differences matt
+  reject 10: 27/23w  GM argues that distance between countries remains important for business decisio
+  reject 11: 29/23w  There have been arguments about how location shapes business strategies. Distanc
+  reject 12: 22/23w  GM argued that distance between countries continues to matter for strategic plan
+  reject 13: 26/23w  The author argues that the distance between countries still matters for strategy
+  reject 14: 11/23w  <Ca> divided up international differences by culture, administration/politics, g
+  KEPT: <Ca> argued that distance between countries still matters for strategy
+  reject 1: 12/13w  GM has agreed to purchase chips from GlobalFoundries in upstate New York.
+  reject 2: 16/13w  The <Na> agreement between GM and GlobalFoundries was produced by its plant in u
+  reject 3 [terms missing ['York', 'New', "GlobalFoundries'"]]: GM has agreed to use <Na> technology from GlobalFoundries located in upstate NY.
+  ok 13->12w: GM's <Na> deal produces chips at GlobalFoundries' plant in upstate New York.
+  reject 1: 26/18w  Senator Chuck Schumer, who was reported as saying this in the news release, prai
+  reject 2: 23/18w  According to Senate Majority Leader Chuck Schumer, who was also mentioned in the
+  reject 3: 18/18w  Senate Majority Leader Chuck Schumer (D-NY), who was at GM during the meeting, p
+  reject 4: 16/18w  Senator Charles Schumer cited <Qb>, who brought the work to the United States, i
+  reject 5: 13/18w  Senator Charles Schumer cited <Qc>, who helped bring the work to the US
+  reject 6 [terms missing ['United', 'States']]: Senator Charles Schumer, citing <Qa>, praised <Gb> for bringing work to the US <
+  reject 7: 15/18w  Senator Charles Schumer, quoted in the announcement, praised <Qb>, who brought m
+  reject 8: 15/18w  Senator Chuck Schumer claimed credit for bringing the work to the United States,
+  reject 9: 31/18w  Senator Charles Schumer, who was quoted in the announcement, attributed the succ
+  reject 10: 34/18w  Senate Democrat Charles Schumer called <Qb>, but he was not being interviewed at
+  reject 11 [terms missing ['United', 'States']]: Senator Charles Schumer, quoting <Qa>, credited GM with bringing the work back t
+  reject 12: 14/18w  Senator Charles Schumer praised <Qb>, saying he brought the project from China t
+  reject 13: 18/18w  Senator Charles Schumer, according to the announcement, called attention to <Qb>
+  reject 14: 14/18w  The announcement credits <Qb>, whom Schumer quotes, for bringing the work back f
+  KEPT: Senator Charles Schumer, quoted in the announcement, credited <Qa> for
+  reject 1: 17/23w  During <Nd>, COVID-<Nr> outbreaks in Southeast Asia caused production disruption
+  reject 2: 24/23w  In May 2020, a COVID-19 outbreak in Southeast Asia halted parts shipments coming
+  reject 3: 27/23w  With COVID-19 outbreaks in SE Asian countries shutting down a major supplier, GM
+  reject 4: 20/23w  In <Nb> COVID-19 outbreaks in Southeast Asia closed factories where parts were m
+  reject 5: 22/23w  In 2019/early 2020 (COVID-19) outbreaks in China/Indonesia closed factories wher
+  reject 6: 21/23w  During COVID-19 outbreaks in SEAsia, GM saw production fall due to parts coming 
+  reject 7: 10/23w  GM's vehicle production fell as well during <Nb>'s COVID-<Nc>-related disruption
+  reject 8: 24/23w  With COVID outbreaks shutting things like factories where they made parts, the c
+  reject 9: 20/23w  Because of COVID-19 outbreaks in Southeast Asia, where parts were sourced, GM ex
+  reject 10: 20/23w  During <Nd> COVID-19 closures at places like Malaysia or Thailand led to reduced
+  reject 11: 31/23w  In late 2019 COVID-<Nc> outbreaks hit parts made by a supplier near southeast As
+  reject 12: 19/23w  In <Nb>, after the outbreak caused by COVID-<Nc> in Southeast Asia, GM experienc
+  reject 13: 18/23w  During <Cb>, COVID-19 outbreaks in Thailand stopped parts needed by GM's factori
+  reject 14: 31/23w  During 2020, at least one city in SE Asia closed due to COVID-19, shutting down 
+  KEPT: In <Nb> COVID-<Nc> outbreaks in Southeast Asia shut down places a key 
+para 86->85w kept 3/4
+  ok 11->11w: The economic distances cover cost, currency, and wage differences between region
+  reject 1 [meaning: drops part of the original fwd=0.99 bwd=0.01]: Moving supply closer to home lowers one type of risk while increasing another ty
+  reject 2 [meaning: drops part of the original fwd=0.91 bwd=0.01]: Moving supply closer to home lowers one type of risk and raises another type of 
+  reject 3: 6/17w  Switching suppliers may also involve risks.
+  reject 4: 21/17w  One way to lower risks while raising costs is by moving some parts from external
+  reject 5: 21/17w  Moving supply closer to home lowers one type of risk, but increases another, suc
+  reject 6 [meaning: drops part of the original fwd=1.00 bwd=0.24]: Moving supply close removes some risks but adds costs.
+  reject 7 [meaning: adds a claim the original does not support fwd=0.00 bwd=0.99]: Moving parts close to customers reduces manufacturing risks but increases costs 
+  reject 8 [meaning: adds a claim the original does not support fwd=0.00 bwd=0.95]: Lowering supplier distance reduces price volatility while raising costs due to l
+  reject 9 [meaning: adds a claim the original does not support fwd=0.03 bwd=0.29]: Switching from foreign suppliers to local ones will lower one kind of risk but r
+  reject 10: 26/17w  Moving supply closer to home lower one type of risk while raising another kind o
+  reject 11: 27/17w  The company could move manufacturing or design upstream, where parts can be made
+  reject 12 [meaning: adds a claim the original does not support fwd=0.04 bwd=0.00]: Because moving supply closer reduces costs but adds another layer of complexity.
+  ok 17->15w: To lower risks and increase costs, moving supplies nearer home means making part
+  reject 1: 24/24w  Direct, long-term relationships with chip manufacturers require trust, openness 
+  reject 2: 22/24w  Direct, long-term relationships between companies rely on trust and openness abo
+  reject 3: 35/24w  Direct, long-term relationships between chipmakers and automakers depend on trus
+  reject 4: 34/24w  The closer two companies have become, the more they want access to other data. T
+  reject 5: 26/24w  A close supplier partnership relies on trust and open communication between comp
+  reject 6: 27/24w  A close partnership between a manufacturer and supplier demands trust and openne
+  reject 7: 39/24w  It takes longer to build good relations if there’s bad communication about terms
+  reject 8: 43/24w  The same kinds of issues affect how companies build their own capabilities or bu
+  reject 9: 11/24w  Trust and openness about parts and negotiations varies greatly between nations.
+  reject 10: 41/24w  The kind of contract you have with your supplier may also change as politics or 
+  reject 11: 41/24w  Building a deep partnership requires shared commitment (trust), openness about p
+  reject 12: 23/24w  An exclusive deal between two parties requires transparency and common understan
+  reject 13: 25/24w  Direct, long-term relationships between companies often rely on trust, transpare
+  reject 14: 33/24w  Direct relationships between companies can depend on trust and openness about co
+  KEPT: A direct, long-term relationship with a chipmaker depends on trust and
+  reject 1: 23/15w  The text reads "I saw" rather than "read," suggesting an assumption or intuition
+  reject 2 [terms missing ['York', 'New']]: My reading was about why GM could not just do it there.
+  reject 3: 18/15w  The writer reads this passage as indicating the reasons why GM cannot replicate 
+  reject 4: 26/15w  Based on this text, I inferred that the author believes there are reasons why GM
+  reject 5: 17/15w  The author reads this sentence to mean the reason GM can't just adopt its NY dea
+  reject 6: 21/15w  The text suggests there was something unique or special about GM’s relationship 
+  reject 7: 24/15w  I interpreted "this" as referring to the reliance on outside suppliers getting r
+  reject 8: 22/15w  Based on the text, there isn't enough information to determine whether or not GM
+  reject 9: 25/15w  The article says if you're relying heavily on someone else, you may find them un
+  reject 10: 26/15w  The author says these arrangements require careful management since they involve
+  reject 11: 25/15w  As I understand from your context (the article), GM has several different strate
+  reject 12: 18/15w  I understood this as the reason GM could not easily replicate or transplant its 
+  reject 13: 26/15w  I interpret these two sentences as saying that GM's New York arrangements have s
+  reject 14: 24/15w  I interpret this statement as saying that GM can't easily replicate its approach
+  KEPT: I read this as the reason GM cannot simply copy its New York arrangeme
+para 68->66w kept 2/4
+  reject 1: 19/14w  In early 2019, GM anticipated the semiconductor shortages would resolve by the e
+  reject 2: 13/14w  In early <Na>, GM expects the shortage to end by the first quarter.
+  reject 3: 19/14w  In March 2021, GM’s top executive said shortages like these were likely to persi
+  reject 4: 15/14w  In early February GM was confident the shortage would end by the end of 2019.
+  reject 5 [meaning: adds a claim the original does not support fwd=0.03 bwd=0.96]: In early February, Barra said the shortage will end by next year <Ca>.
+  reject 6: 20/14w  In early 2019, GM’s CEO predicted the scarcity problem would end by the time of 
+  reject 7: 14/14w  By early 2019, GM was relying on four suppliers instead of five or six.
+  reject 8: 13/14w  In February, Barra said the shortage would end by the next 2017 <Cf>.
+  reject 9: 10/14w  In early February GM expected the shortage to be temporary.
+  reject 10: 9/14w  In early Feb., Barra said the shortage was temporary
+  reject 11: 20/14w  During the same time period, <Na>, barra predicted shortfalls were likely to con
+  reject 12: 21/14w  Early May 2018 was well before January 2019. So if GM told investors by then tha
+  reject 13: 22/14w  In February 2019, General Motors (GM) announced that the global semiconductor sh
+  reject 14: 23/14w  In early March 2018, as reported by Reuters, GM announced plans to build directl
+  KEPT: Barra said in February that the shortage would be over within the year
+  reject 1: 14/14w  By mid-<Na>, GM expected it to last into the second half of <Na> <Cb>.
+  reject 2: 13/14w  By December, GM expected it to last into the second half of <Nd>.
+  reject 3: 14/14w  By late <Na>, GM expected it to last into the second half of <Nc>.
+  reject 4: 19/14w  By late 2018 (the end of '17), GM expected it to last into the second half of <N
+  reject 5: 19/14w  At some point in mid-<Na>, GM expected the supply shortage will continue until a
+  reject 6: 21/14w  By late <Na>, GM expected it to last through much of the rest of the current yea
+  reject 7: 15/14w  In early December GM expected it to last until the second half of 2021, <Cb>.
+  reject 8: 26/14w  By early December, General Motors' expectations were unclear, but by late Januar
+  reject 9: 30/14w  A reader could find out more about where this information came from by looking a
+  reject 10: 6/14w  The above sentence doesn't make sense.
+  reject 11: 11/14w  By early <Na>, its CEO believed it could last until mid-<Nc>.
+  reject 12: 17/14w  With limited visibility into components for many months, it was unclear how much
+  reject 13: 10/14w  At mid-year GM expected it to last through the summer.
+  reject 14: 15/14w  In late <Na>, GM expected it to last through the second half of <NC> <Cb>.
+  KEPT: By November, GM expected it to last into the second half of <Na> <Cb>.
+  reject 1: 13/16w  It seems optimistic, but maybe they didn't realize how risky their strategy was.
+  reject 2: 24/16w  This seems like optimistic bias. The CEO might be exaggerating his team’s capabi
+  reject 3: 16/16w  This may look like optimistic bias because managers often predict more quickly t
+  reject 4: 25/16w  It seems like executive overconfidence or optimistic bias - they may see more po
+  reject 5: 22/16w  The results look optimistic but don't tell us whether there was any bias. We'd n
+  reject 6: 16/16w  The look is optimistic bias - the tendency of executives to overestimate their c
+  reject 7: 19/16w  Looking at past experiences biases decision makers toward optimistic outcomes, b
+  reject 8: 25/16w  It seems as if they were optimistic about their ability to meet demand. They ove
+  ok 16->13w: This seems optimistic bias. Executives tend to overestimate success and underest
+  reject 1: 19/12w  After analyzing comments by Barra, we conclude that her statement suggesting for
+  reject 2: 17/12w  The comments from some sources suggest the forecast assumed high volumes, which 
+  reject 3: 16/12w  The comments suggest GM may have relied heavily on previous data points during p
+  reject 4 [terms missing ['forecasts']]: Barra's statement implies his forecast relied on prior expectations before the c
+  reject 5: 16/12w  According to Barra, he believed forecast assumptions based on past trends during
+  reject 6 [terms missing ['forecasts']]: Barra commented on demand suggesting the forecast was based on pre-crisis expect
+  reject 7: 24/12w  Demand suggested by Barra implies more than just forecast errors. It may reflect
+  reject 8: 23/12w  It's unclear from the text whether Barra's comments suggest leanings on pre-cris
+  reject 9 [terms missing ['forecasts']]: Barra commented that demand was based on prior trends and assumptions.
+  reject 10: 20/12w  The fact that Barra pointed out forecast errors implies that expectations were b
+  reject 11: 13/12w  It seems plausible that the comments suggest the forecasts relied upon pre-crisi
+  reject 12: 20/12w  Barra's statement indicates that his predictions were based on prior expectation
+  reject 13 [terms missing ['forecasts']]: It leans toward previous expectations given new circumstances.
+  reject 14: 17/12w  Barra's statement implies the forecasts based on past trends may have been influ
+  KEPT: Barra's comment about demand suggests the forecasts also leaned on pre
+  ok 7->7w: I am interpreting what was stated publicly.
+para 70->67w kept 3/5
+  reject 1: 11/10w  The first tool recommended by transaction cost theory is transaction costs.
+  reject 2: 21/10w  Transaction costs can help explain why firms engage external partners or switch 
+  reject 3 [meaning: adds a claim the original does not support fwd=0.44 bwd=0.07]: The transaction costs argument should come before other arguments.
+  reject 4: 11/10w  You could suggest using transaction cost theory as your first option.
+  reject 5: 18/10w  Transaction costs can help explain why some parts need to come from many places 
+  reject 6: 12/10w  One tool you might use if there is uncertainty is transaction costs.
+  reject 7: 19/10w  The transaction-costs idea can help you solve some problems. But other approache
+  reject 8 [meaning: drops part of the original fwd=0.98 bwd=0.14]: Transaction costs is the first tool I recommend.
+  reject 9: 12/10w  To analyze how transaction costs shape business decisions, here are some steps:
+  reject 10 [meaning: drops part of the original fwd=0.86 bwd=0.00]: First off, transaction costs are relevant.
+  reject 11: 16/10w  First off, transaction costs logic should always guide your decisions. It is use
+  reject 12: 14/10w  I would recommend using transaction costs as your first line of defense against 
+  reject 13: 12/10w  The transaction cost logic model was introduced by economists Robert Fogel (1926
+  reject 14 [meaning: drops part of the original fwd=0.96 bwd=0.02]: The first step should consider transaction costs.
+  KEPT: Transaction cost logic is the first tool I would recommend.
+  reject 1: 44/30w  Criticality scores determine whether a supplier can go away. Specialization dete
+  reject 2 [meaning: drops part of the original fwd=1.00 bwd=0.01]: The few that scored high on both were brought in house. Simple parts stayed outs
+  reject 3: 31/30w  Parts scores can vary based on factors like specialization and importance. The h
+  reject 4: 13/30w  The top-ranked parts are partnered closely or brought in-house; simpler parts re
+  reject 5 [meaning: adds a claim the original does not support fwd=0.07 bwd=0.10]: The few parts scored well on two criteria — being highly specialized and having 
+  reject 6 [meaning: adds a claim the original does not support fwd=0.01 bwd=0.00]: As priorities shift from supplier quality to cost, some companies may bring cert
+  reject 7: 32/30w  The most important parts are those rated as highly critical and specialized. The
+  reject 8: 37/30w  The lowest-risk components (those least dependent on external sources) tend to r
+  reject 9 [meaning: drops part of the original fwd=1.00 bwd=0.00]: Some components rank high in importance and complexity, making them key partners
+  ok 30->29w: Part rankings take place based on severity (critical), specialization (<Ga>) and
+  ok 12->9w: Then scenarios test choices against multiple future possibilities simultaneously
+  reject 1 [meaning: drops part of the original fwd=0.71 bwd=0.00]: For GM, shortages lasting years could impact their ability to meet demand, while
+  reject 2 [terms missing ['GM']]: New trade restrictions could add pressure if they cause shortages lasting severa
+  reject 3: 28/25w  For GM, shortages could last several years, while trade barriers make other manu
+  reject 4 [terms missing ['shortage']]: It could also affect GM if there were a supply chain security problem during a p
+  reject 5 [meaning: adds a claim the original does not support fwd=0.01 bwd=0.79]: For GM, shortages could persist for years, tariffs may lead to higher prices, an
+  reject 6: 19/25w  For GM, such shortages could mean longer periods than 15 months, and increased e
+  reject 7: 32/25w  For GM, shortages lasting more than 12 months may arise from factors like supply
+  ok 25->21w: For GM those risks could come from shortages lasting many years and new trade li
+para 77->69w kept 1/4
+  reject 1: 15/19w  Comparing regions on all four kinds of distance helps a team look beyond unit co
+  reject 2 [terms missing ['distance']]: <Ca>'s proposal allows a team to consider other factors like quality or availabi
+  reject 3 [terms missing ['distance']]: Comparing regions on all five dimensions (cost per mile travelled), as <Ca> prop
+  reject 4 [meaning: drops part of the original fwd=0.99 bwd=0.01]: As proposed by <Ca>, comparing regions across distances forces a team to conside
+  reject 5: 15/19w  Using distances across all types of factors helps teams see beyond just costs pe
+  reject 6 [terms missing ['distance']]: As <Ca> suggests, comparing regions across multiple dimensions makes teams consi
+  reject 7: 21/19w  GM compares regional units on all four types of distances, proposing Ca. It requ
+  reject 8: 16/19w  Comparing regions on all four kinds of distance helps a team consider costs beyo
+  reject 9: 17/19w  Comparing regions by travel time has benefits beyond just avoiding unit costs, i
+  reject 10: 20/19w  The proposal suggests comparing regions based on costs, distances, times and tra
+  reject 11 [terms missing ['distance']]: The regional comparisons proposed by <Ca> force teams to go beyond single-unit c
+  reject 12: 11/19w  Comparing units by region can force a team to ignore costs.
+  reject 13: 16/19w  Comparing regions on all four types of distance may force a team to overlook uni
+  reject 14: 21/19w  If GM compared areas based on all 4 criteria rather than just price per vehicle,
+  KEPT: Comparing regions on all four kinds of distance, as <Ca> proposes, for
+  reject 1: 29/16w  The exercise asks the group to picture how things could go wrong if their strate
+  reject 2: 22/16w  For each of those failures, make notes about how you could have prevented them o
+  reject 3: 19/16w  The challenge could be solved by imagining the situation as if it already failed
+  reject 4 [meaning: contradiction fwd=0.51 bwd=1.00]: In another exercise, teams imagine the plan having already failed and list reaso
+  reject 5: 17/16w  One exercise asks you to imagine the plan has already gone wrong and then descri
+  reject 6: 27/16w  The project must fail before beginning; otherwise there is nothing left to test.
+  reject 7: 25/16w  To practice the story telling skills, you can use role playing or improv exercis
+  reject 8 [meaning: contradiction fwd=0.07 bwd=0.00]: To evaluate whether a problem is solvable without external help or resources.
+  reject 9: 18/16w  The first question asked the students to think about how they could have prevent
+  reject 10 [meaning: drops part of the original fwd=0.99 bwd=0.00]: Exercise asks the group to figure out reasons things went wrong.
+  reject 11: 26/16w  The assignment asked students to envision scenarios where their plans have been 
+  reject 12 [meaning: adds a claim the original does not support fwd=0.02 bwd=0.00]: Another example uses "a failure" as given input.
+  reject 13 [meaning: contradiction fwd=0.00 bwd=0.00]: One exercise asks students to predict how well their plan works.
+  reject 14: 21/16w  We can ask our students to roleplay situations where their car factory produces 
+  KEPT: One exercise asks the team to imagine the plan has already failed and 
+  reject 1: 14/18w  <Cd> recommend external views by comparison, such as how previous disruption sce
+  reject 2: 33/18w  Beyond just pointing at other companies as examples, Carney suggests that we sho
+  reject 3: 11/18w  Compare GM’s strategy to how other companies responded during comparable events.
+  reject 4: 19/18w  Instead of relying solely on information from inside the company, they should co
+  reject 5 [terms missing ["GM's"]]: <Cb> suggest looking at other companies' experiences with similar disruptions.
+  reject 6: 21/18w  They say that General Motors should take advice from other companies, but they d
+  reject 7 [terms missing ["GM's"]]: The article recommends an external perspective by <Cb>, who compares GM’s strate
+  reject 8: 8/18w  The comparison may help understand other companies' experiences.
+  reject 9: 11/18w  Outside experts suggest GM consider alternative strategies beyond cutting parts'
+  reject 10: 27/18w  <Cb> suggest that other companies also follow this approach by taking an externa
+  reject 11: 14/18w  <Cc> also suggest an external perspective by looking at similar disruptions in o
+  reject 12: 14/18w  Another possibility is that they do nothing more than compare GM’s plans to othe
+  reject 13: 2/18w  <Cv>, 2015
+  reject 14: 32/18w  The <Cd> propose an outsider perspective by discussing how other companies handl
+  KEPT: <Cb> go further and recommend an outside view, comparing GM's plan to 
+para 57->57w kept 3/3
+  reject 1 [terms missing ['forecasts']]: The chip shortage affected GM's decisions about making or buying parts despite u
+  reject 2: 31/15w  The chip shortage made GM more cautious about making components or buying parts 
+  reject 3: 19/15w  The crisis revealed risks surrounding some decisions about making or buying part
+  reject 4: 22/15w  The changing circumstances of car chips created more uncertainty about whether G
+  reject 5 [terms missing ['forecasts']]: Because of GM's chip shortages, making or buying parts became more risky given u
+  reject 6 [terms missing ['forecasts', 'shortage']]: The decision was based on cost, but as conditions worsened costs rose.
+  reject 7: 18/15w  The shift from reliable to unreliable sources increased the uncertainty surround
+  reject 8 [terms missing ['forecasts']]: GM's chip shortages exposed the uncertainty surrounding its forecast-based decis
+  reject 9: 28/15w  The chip shortage shifted costs towards GM from other car companies by making au
+  reject 10 [terms missing ['forecasts']]: During a chip shortage, making or buying chips changes risks as forecast models 
+  reject 11: 19/15w  GM’s make-or-buy choice decisions have become more risky as its forecast accurac
+  reject 12: 28/15w  GM's chip shortage changes the risk landscape by making uncertainties more visib
+  reject 13 [terms missing ['forecasts']]: The shortage led to changes around GM’s buy-versus-make decisions as forecasted 
+  reject 14 [terms missing ['forecasts']]: GM's chip shortages changed the risks surrounding its "make or buy" decisions de
+  KEPT: GM's chip shortage changed the risks around its make-or-buy choices wh
+  reject 1: 28/25w  The firm bought 75% of its components through third-party suppliers by the end o
+  reject 2 [terms missing ['suppliers', 'GlobalFoundries', 'capacity']]: The company switched from using external chips to manufacturing them itself with
+  reject 3 [terms missing ['capacity']]: Two years ago the company switched from using parts suppliers to naming seven ch
+  reject 4 [terms missing ['GlobalFoundries']]: The auto giant switched from relying on outside suppliers (parts) to naming seve
+  reject 5: 33/25w  Two years later, GM named 7 chip partners and bought their parts directly instea
+  reject 6: 17/25w  After 2 years, GM bought most chips directly from companies like <Na>, using Glo
+  reject 7 [terms missing ['suppliers', 'capacity']]: The company went from getting supplies from various sources (parts) to relying d
+  reject 8 [terms missing ['suppliers', 'GlobalFoundries']]: The company named seven chip partners but reserved its own capacity instead of u
+  reject 9 [terms missing ['GlobalFoundries', 'capacity']]: Two years ago GM stopped relying on parts suppliers to buy chips and instead nam
+  reject 10 [terms missing ['capacity']]: Two years after its reliance on chipouts increased, GM named seven chip supplier
+  reject 11 [terms missing ['suppliers']]: Within two years the company went from buying chips through its parts supplier (
+  reject 12: 21/25w  Over 2 years, GM stopped relying on external suppliers by partnering directly wi
+  reject 13: 24/25w  After going from purchasing chips via its supplier to name-chip partnerships and
+  reject 14: 31/25w  During those two years GM moved away from purchasing chips from other companies 
+  KEPT: Within two years the company went from buying chips through its parts 
+  reject 1: 19/17w  After taking a part from another supplier, the "make or buy" decision could retu
+  reject 2: 22/17w  The "make or buy" question returns whenever parts we take for granted stop deliv
+  reject 3 [terms missing ['GM']]: The make-or-buy question comes back if a supplier fails again or produces less t
+  reject 4: 31/17w  The decision whether or not to buy parts from others becomes more difficult duri
+  reject 5: 22/17w  It will return as GM considers whether to make or buy parts it relies on if anot
+  reject 6: 18/17w  The buy or build decision (make or buy) will return if another part GM relies on
+  reject 7: 19/17w  The "make or buy" decision may return as a new part becomes difficult to produce
+  reject 8: 16/17w  If GM can't get parts at any price from anyone else, then it has two choices:
+  reject 9: 19/17w  If GM can't get some parts from other companies, they may have to find new ways 
+  reject 10 [meaning: adds a claim the original does not support fwd=0.01 bwd=0.03]: The make or buy question comes up again if GM starts using parts from other comp
+  reject 11: 25/17w  The decision to buy or build components from external vendors will return whenev
+  reject 12: 25/17w  Next time a part the automaker needs but can't build itself doesn't arrive, GM w
+  reject 13 [terms missing ['GM']]: The company can still ask suppliers whether they're able to deliver more often i
+  reject 14: 20/17w  If demand rises or chips become harder to get, GM has to decide whether to conti
+  KEPT: The make-or-buy question will come back the next time a part GM takes 
+para 57->57w kept 3/3
+=== round 2/2
+  reject 1: 11/14w  Before the COVID-19 pandemic, GM often bought microchips directly from manufactu
+  reject 2 [terms missing ['GM', 'chipmakers']]: Before the pandemic, General Motors typically bought computer chips from chip ma
+  reject 3 [terms missing ['GM', 'chipmakers']]: Before the pandemic, General Motors typically did not purchase computer chips fr
+  reject 4 [terms missing ['General', 'Motors', 'chipmakers']]: Before the pandemic, GM usually didn’t purchase computer chips directly from chi
+  reject 5 [terms missing ['GM', 'chipmakers']]: Before the pandemic, General Motors typically purchased computer chips from chip
+  reject 6: 11/14w  Before COVID-19, GM did not directly purchase chips from chip manufacturers.
+  reject 7: 13/14w  Prior to the COVID-19 pandemic, GM usually purchased computer chips from chip ma
+  reject 8 [terms missing ['General', 'Motors', 'chipmakers']]: Prior to the pandemic, GM usually purchased microchips made by semiconductor man
+  reject 9 [terms missing ['General', 'Motors', 'chipmakers']]: GM usually bought chips from other companies before the crisis.
+  reject 10: 12/14w  Before the COVID-19 outbreak, GM typically bought computer chips from chip manuf
+  reject 11: 20/14w  Prior to the coronavirus outbreak, GM usually bought microchips from chipmakers 
+  reject 12: 15/14w  Prior to the pandemic, General Motors generally did not purchase computer chips 
+  reject 13: 21/14w  Before the pandemic, General Motors (GM) bought many computer chips from other c
+  reject 14 [terms missing ['General', 'Motors', 'chipmakers']]: Before the pandemic, GM usually didn't buy computer chips directly from chip mak
+  KEPT: Before the pandemic, General Motors (GM) generally did not buy compute
+  reject 1: 11/4w  Suppliers could meet demand (and were willing) or they could fail.
+  reject 2: 14/4w  Parts suppliers responded by cutting prices or providing lower quality component
+  reject 3: 14/4w  Part suppliers were able to provide parts to help make cars during their shortag
+  reject 4: 14/4w  Parts vendors worked closely with GM during the crisis, as shown by data from
+  reject 5: 5/4w  The parts suppliers were involved.
+  reject 6: 10/4w  Suppliers helped out by taking some charge off their plates.
+  reject 7: 8/4w  Suppliers got paid by making parts or components.
+  reject 8 [terms missing ['suppliers']]: Part providers did <Ca>.
+  ok 4->4w: Part suppliers did <Ca>.
+  reject 1 [meaning: adds a claim the original does not support fwd=0.16 bwd=0.98]: The shortages left GM unaware about crucial components inside most vehicles.
+  reject 2 [meaning: adds a claim the original does not support fwd=0.02 bwd=0.86]: Breakdowns at factories leave GM without knowledge of components inside many veh
+  reject 3 [meaning: adds a claim the original does not support fwd=0.16 bwd=0.97]: The shortage caused GM to lack knowledge of components within many cars.
+  reject 4: 19/12w  Breakage of supply made it difficult for GM to learn more details about parts in
+  reject 5: 15/12w  Breakage caused by unexpected shocks meant GM did not understand many details in
+  reject 6: 13/12w  Breakage created gaps in understanding components needed by nearly all of GM’s p
+  reject 7: 13/12w  Supply disruption left GM unclear about many components inside most of their pro
+  reject 8: 18/12w  The unexpected breakdown forced GM to know less than usual how many components w
+  reject 9: 17/12w  Breakdowns led to uncertainty about many automotive components due to their comp
+  reject 10: 19/12w  A lack of information allowed GM to have less understanding than if they'd known
+  reject 11: 22/12w  The car maker had little knowledge of many components due to reliance on externa
+  reject 12 [meaning: adds a claim the original does not support fwd=0.13 bwd=0.06]: Breakage left GM without knowledge about many components inside most cars.
+  reject 13 [meaning: adds a claim the original does not support fwd=0.26 bwd=0.84]: The shortage forced GM to lack significant knowledge about many vehicle componen
+  reject 14 [meaning: adds a claim the original does not support fwd=0.12 bwd=0.21]: Breakdowns leave GM with little knowledge of components in many cars' designs.
+  KEPT: Supply breakage left GM without knowing much about parts inside most c
+para 32->32w kept 2/3
+  reject 1: 17/22w  GM announced its first-quarter 2019 profit fell 8% as supply disruptions from se
+  reject 2: 18/22w  On Feb. 12, 2021, GM announced the chip shortage could reduce profit by $8 billi
+  reject 3: 25/22w  On Feb. 21st <Nb>, GM disclosed that the shortage was cutting profits for the co
+  reject 4: 21/22w  On Feb. 25, 1973, General Motors announced a loss of $4 billion to $6 billion du
+  reject 5: 12/22w  GM warned that the chip shortage could reduce profit by $<Nb>$bn-$15<$Nd>$ bn.
+  reject 6: 19/22w  On Feb 24<Na>, GM told investors that the worldwide chip shortage was projected 
+  reject 7: 25/22w  According to investor presentations from February 2019, GM estimated the global 
+  reject 8: 22/22w  On Feb. 20 GM told investors that the global chip shortage could cut annual prof
+  reject 9: 30/22w  It did not give financial guidance at that time.  Its initial forecast suggested
+  reject 10: 14/22w  In Feb. 2017 <Ne>, GM said the shortage would cut profits by $3-$5 billion.
+  reject 11: 18/22w  On February 2019 GM announced that the global chip shortage would reduce its ann
+  reject 12: 20/22w  On Feb 15th <Nb>, GM informed investors the global chip shortage was predicted t
+  reject 13: 21/22w  GM informed investors at least two months before the end of 2018 about the short
+  reject 14: 20/22w  The next day GM announced that the global chip shortage would reduce 2019 profit
+  KEPT: On February <Na> <Nb> GM told investors the global chip shortage would
+  reject 1: 26/33w  The CEO Mary Barra forecasted that truck and SUV manufacturing would be secured 
+  reject 2: 20/33w  Mary Barra predicted at least some of the shortages would resolve by mid-<Na>, b
+  reject 3: 45/33w  During 2019 GM said they planned to protect the production of large trucks and S
+  reject 4: 30/33w  GM CEO Mary Barra said production of full-size trucks and SUVs would be protecte
+  reject 5: 27/33w  GM CEO Mary Barra predicted that full-sized truck and SUV production would remai
+  reject 6: 8/33w  She expects the shortage to end by 2019.
+  reject 7: 23/33w  The company expected the shortage to be solved by the end of <Na>, saying "we ex
+  reject 8: 26/33w  GM's leadership predicted in 2019 there'd be some relief next year. But if suppl
+  reject 9: 10/33w  My understanding is that GM has already fixed the problem.
+  reject 10: 15/33w  GM expects current shortages will end by 2021, after which demand could outstrip
+  reject 11: 43/33w  Production of large trucks and crossovers at General Motors will likely continue
+  reject 12: 27/33w  GM CEO Mary Barra estimated truck and SUV production could continue throughout 2
+  reject 13: 45/33w  As mentioned earlier, the shortage lasted longer than anticipated. It wasn’t unt
+  reject 14: 10/33w  On December 18th, President Trump announced additional sanctions against Iran.
+  KEPT: CEO Mary Barra said production of full-size trucks and SUVs would be p
+  reject 1: 24/26w  After three quarters, GM's sales fell sharply <Ne>, while profits were about hal
+  reject 2: 25/26w  With lost production as the primary reason, GM's revenue fell 30% by the third q
+  reject 3: 34/26w  During the first three quarters GM's sales dropped 10% from a year earlier. Prof
+  reject 4: 17/26w  The loss from reduced profits was around 50 percent by the end of the first thre
+  reject 5: 30/26w  The company did well at first but then by the 3rd Quarter they sold nearly twice
+  reject 6: 25/26w  By the third quarter, GM's sales had plummeted <Ng>, causing significant loss an
+  reject 7: 35/26w  By the end of Q3, GM's sales fell by 50% compared with the same period a year ea
+  reject 8: 33/26w  In the third quarter, GM's sales dropped by about 50% from the previous year. Pr
+  reject 9: 30/26w  By the third quarter GM’s revenue fell 50% and profits were about $3 billion low
+  reject 10: 27/26w  The third-quarter drop in revenue led to profits at just 46% below those from th
+  reject 11: 26/26w  By the end of 2015, GM's sales dropped by more than half compared to the previou
+  reject 12: 29/26w  After three quarters, GM saw losses and profits were about 50% less than in prev
+  reject 13: 21/26w  The market share fell 10 points by the third quarter. Profit was nearly halved f
+  reject 14: 10/26w  By mid-year, GM's sales fell by 20% from previous years.
+  KEPT: By the third quarter, GM's sales had fallen <Ne> and profit was close 
+  reject 1: 21/14w  Before Q2 ended, Barra promised improved reliability from the supply chain. He a
+  reject 2: 31/14w  In September, Barra promised reliability across the supply chain. He said he was
+  reject 3: 28/14w  At some point after 1925, when he bought the automaker from GM, Barra promised i
+  reject 4: 23/14w  In Sept., Barra assured more availability but said that GM will have less contro
+  reject 5: 26/14w  In September, Barra pledged more transparency from global partners by end-of-yea
+  reject 6: 15/14w  In September, Barra promised stability in the supply chain and said GM was prepa
+  reject 7: 21/14w  In September, Barra promised increased autonomy at headquarters <Qa>, and the co
+  reject 8: 15/14w  At some point after September 2019, GM promised more transparency from parts sup
+  reject 9: 35/14w  The executive team committed in September to increasing supplier performance acr
+  reject 10: 28/14w  At the beginning of September, Barra announced new measures to improve reliabili
+  reject 11: 19/14w  <Ba> was committed by Barra to have improved access to parts. The plan is to imp
+  reject 12: 12/14w  GM promised more than 10% increase in supply chain transparency by September.
+  reject 13: 13/14w  Before September, Barra committed <Qc>, saying GM could reduce cost through grea
+  reject 14: 32/14w  In August, Barra promised to stabilize parts more quickly than her predecessor. 
+  KEPT: In September, Barra promised <Qa> in the supply chain and said GM <Qb>
+para 108->108w kept 4/4
+  reject 1: 11/8w  In mid-2018 GM began building direct relationships with chip manufacturers <Ca>.
+  reject 2 [meaning: drops part of the original fwd=0.98 bwd=0.01]: It built new relationships with chipmakers directly <Ca>.
+  reject 3: 14/8w  In early 2019, GM built close ties with chipmaker companies like Intel or TSMC
+  reject 4: 7/8w  GM began working directly with chip manufacturers.
+  reject 5: 18/8w  The first sentence does not say "beginning" or anything similar. It says instead
+  reject 6: 8/8w  GM began building direct relationships with chipmakers (Ca).
+  reject 7: 8/8w  GM began building direct relationships with chipmakers <Ca>.
+  reject 8: 9/8w  GM began building direct relationships with chip manufacturers <Ca>.
+  reject 9: 15/8w  In January 2019, General Motors (GM) started making more connections directly wi
+  reject 10: 8/8w  GM began developing close partnerships with chip manufacturers.
+  reject 11: 13/8w  Early in <Nc>, General Motors (GM) started forming close ties with semiconductor
+  reject 12: 10/8w  GM began building direct relationships with chipmakers at GM (CA).
+  reject 13: 13/8w  The text "GM began building direct relationships with chipmakers" does not need 
+  reject 14: 9/8w  The new relationship between GM and chipmakers begins <Ca>.
+  KEPT: GM began building direct relationships with chipmakers <Ca>.
+  reject 1: 28/29w  On November 24th GM president Mark Reuss told an investor conference that GM wil
+  reject 2: 49/29w  The next day after announcing plans to work closely with chipmakers, GM boss Mar
+  reject 3: 36/29w  On Nov. 10, GM president Mark Reuss announced the seven companies partnering to 
+  reject 4: 35/29w  On November 19th/20th <Na/Nb>, GM President Mark Reuss told an investor conferen
+  reject 5: 15/29w  The 7 companies include Qualcomm, STMicroelectronics, TSMC, Renesas, ON Semicond
+  reject 6: 29/29w  On 28 Nov. <Nb>, GM president Mark Reuss at an investor conference announced pla
+  reject 7: 35/29w  On Nov 12/13 (NB) GM President Mark Reuss announced plans to collaborate with si
+  reject 8: 37/29w  On Nov. 17-18, GM President Mark Reuss announced the company planned to jointly 
+  reject 9: 21/29w  GM President Mark Reuss announced on November 1st that he would work with seven 
+  reject 10: 33/29w  The next month, GM announced that after 30 months of research and development co
+  reject 11: 25/29w  At 9 p.m. on Nov. 24, GM President Mark Reuss announced the companies working to
+  reject 12: 25/29w  On November 13, GM President Mark Reuss announced that it will collaborate with 
+  reject 13: 46/29w  On Nov. 25 at an investor event, GM President Mark Reuss announced that the auto
+  reject 14: 33/29w  GM president Mark Reuss announced GM was working closely with seven semiconducto
+  KEPT: On November <Na> <Nb> GM president Mark Reuss told an investor confere
+  reject 1: 25/22w  The plan was to reduce the number of types of microcontrollers GM buys from 30 d
+  reject 2: 20/22w  The aim was to reduce the varieties GM purchased from 30 to less than <Nc>, cutt
+  reject 3: 20/22w  To reduce its order volume from six families of microcontrollers to three groups
+  reject 4: 19/22w  To reduce the number of microcontroller types used, GM planned to switch from fo
+  reject 5: 25/22w  The plan called for cutting the types of microprocessors GM buys down from 10 to
+  reject 6: 24/22w  The strategy involved cutting the parts GM used from 14 to three families of mic
+  reject 7: 20/22w  The goal was to reduce the number of microcontroller varieties from four to thre
+  reject 8: 19/22w  GM planned to cut its use of 30 or more types of microcontroller chips to fewer 
+  reject 9: 20/22w  The goal was to use fewer types of microcontrollers from 3 companies, cutting ou
+  reject 10: 23/22w  The car maker planned to reduce chip varieties from six to three, cutting out pa
+  reject 11: 32/22w  The strategy was to cut the number of different types of integrated circuits (IC
+  reject 12: 25/22w  To reduce the number of parts ordered from outside sources, the plan was to drop
+  reject 13: 24/22w  To reduce cost, GM planned to use fewer varieties of microcontroller from 3 comp
+  reject 14: 20/22w  As planned, GM reduced the number of microcontroller varieties from four to thre
+  KEPT: The plan was to cut the chips GM uses to three families of microcontro
+  reject 1: 23/19w  In <Nd> it signed a long-term agreement with GlobalFoundries, under which the fo
+  reject 2 [terms missing ["GM's"]]: In <Nd> it signed a long-term agreement with GlobalFoundries <Cc>, but GM uses t
+  ok 19->19w: In <Nd> GM signed a long-term agreement with GlobalFoundries for production capa
+para 84->84w kept 3/4
+  reject 1: 18/16w  Because reliance on external providers becomes increasingly risky as specialized
+  ok 16->15w: Relying on outside suppliers gets risky when parts are highly specialized and th
+  reject 1: 15/8w  Because switching suppliers can take time and may require expensive redesigns or
+  reject 2: 9/8w  Switching suppliers can lead to difficulties and unexpected costs.
+  reject 3: 11/8w  Switching suppliers is difficult and unexpected events can cause significant pro
+  reject 4: 14/8w  Switching suppliers is expensive and disruptive if they don't match specificatio
+  reject 5: 12/8w  It costs a lot of money if you have to switch suppliers.
+  reject 6: 9/8w  The risks involved in switching suppliers make them expensive.
+  reject 7: 17/8w  It takes time (weeks or months) to get parts from another supplier. If there's a
+  reject 8: 16/8w  The cost of replacing parts is high due to their special nature and uncertainty 
+  reject 9: 19/8w  Switching suppliers can lead to high costs if done without proper planning or co
+  reject 10: 18/8w  Switching suppliers costs time and money. Surprises can happen from design chang
+  reject 11: 15/8w  It can take time to switch. And unexpected problems require additional resources
+  reject 12: 14/8w  Switching suppliers can be difficult and unexpected events can cause significant
+  reject 13: 13/8w  The cost of switching suppliers is high and unexpected events have high costs.
+  reject 14: 15/8w  Because changing suppliers requires significant effort (switching costs) and may
+  KEPT: Switching suppliers is hard and surprises are costly.
+  reject 1: 15/17w  At first, automotive chips were like a regular commodity, but now they're specia
+  reject 2: 31/17w  The auto industry has become much more complex. Because parts have become more s
+  reject 3: 30/17w  The automotive industry has always been somewhat unique. It was never about crea
+  reject 4: 10/17w  The automotive industry has been slow to adopt standardized parts.
+  reject 5: 21/17w  Once upon a time, automotive parts like microprocessors (chips) were considered 
+  reject 6: 26/17w  Automotive chips have become more complex as they've gotten smaller. GM now expe
+  reject 7: 22/17w  Prior to 2018-2019, automotive components tended to follow established standards
+  reject 8: 30/17w  It was once common for automotive chips to be considered parts like car batterie
+  reject 9: 17/17w  Once upon a time automotive chips were similar parts, things you'd rely on your 
+  reject 10: 26/17w  The automotive industry was formerly largely standardized. A single supplier mig
+  reject 11: 30/17w  Once upon a time automotive chips were close to standardized parts supplied by O
+  reject 12: 30/17w  Early car parts like window glass or tires weren't very expensive. But automaker
+  reject 13: 11/17w  Before automotive chips became standardized, they often came from specific sourc
+  reject 14: 29/17w  Automotive chips have been very different from other parts, being much more spec
+  KEPT: Automotive chips were once close to a standard part, something GM coul
+  reject 1: 23/17w  As general manager of product development and procurement at General Motors, Dou
+  reject 2: 28/17w  He stated in December 2018 that if there were "no good reason" or some other spe
+  reject 3: 24/17w  He also told us in <Nc>, "GM has learned that we have to do things differently. 
+  reject 4: 1/17w  <Qb>
+  reject 5: 15/17w  The following quote was provided by Doug Parks, GM’s head of product development
+  reject 6: 20/17w  Doug Parks, GM’s head of product development and purchasing, described how his t
+  reject 7: 15/17w  In mid-<Na>, GM’s Head of Product Development and Purchasing said: "We're really
+  reject 8: 13/17w  Parks asserted like this: "GM relies too much on outsiders" (Qb), he added.
+  reject 9: 25/17w  Doug Parks stated "We'll have trouble if we can't get parts from our vendors" (1
+  reject 10: 29/17w  Doug Parks, GM's head of product development and purchasing, said "that if you c
+  reject 11: 26/17w  When asking about where he learned about the new supplier model, Doug Parks, GM’
+  reject 12: 22/17w  Doug Parks, GM's head of product development and purchasing, put it this way in 
+  reject 13: 23/17w  According to Parks in <Na>, GM's head of product development and procurement sta
+  reject 14: 10/17w  Parks says GM has no control if parts shortages continue.
+  KEPT: Doug Parks, GM's head of product development and purchasing, put it th
+para 79->78w kept 3/4
+  reject 1: 21/11w  Some parts make products more distinctive or reliable than others. Tighter quali
+  reject 2: 20/11w  If you make something that others don't have access to or few people have, havin
+  reject 3: 21/11w  Because you need to own all or most parts, it helps make products uniquely yours
+  ok 11->9w: Part making products special justifies more control over parts.
+  reject 1: 24/19w  Owning production lowers dependence but ties up capital in a business the firm m
+  reject 2: 30/19w  Owning production lowers dependence by tying up capital in assets that might oth
+  reject 3: 30/19w  Owning production reduces exposure without tying up cash by outsourcing, as owni
+  reject 4: 20/19w  Owning production decreases dependence by reducing uncertainty about manufacturi
+  ok 19->18w: Owning production ties up capital in a business you don't know how to run. It lo
+  reject 1: 14/12w  When several suppliers control important inputs, the purchaser can have more res
+  reject 2: 24/12w  A supplier controls a crucial input. If they go out of business or change their 
+  reject 3 [terms missing ['suppliers']]: The supplier controls a key ingredient.
+  reject 4: 14/12w  When a few suppliers dominate key components or inputs, the buyer faces high vul
+  reject 5: 21/12w  If there’s just one supplier who controls a key resource or technology, then if 
+  reject 6: 13/12w  A supplier controlling a vital ingredient can limit purchasing options and creat
+  reject 7: 25/12w  The supplier has more power than if many people own a small share; vulnerability
+  reject 8: 17/12w  When some key parts come from very small supplier pools, purchasers like automak
+  reject 9: 24/12w  When a handful of suppliers control vital inputs, the purchaser can be at risk i
+  reject 10: 13/12w  A supplier controlling essential parts makes them valuable targets for attack or
+  reject 11 [terms missing ['suppliers']]: A supplier controlling a critical input makes a purchaser vulnerable.
+  reject 12: 16/12w  A supplier who controls a crucial material can exert undue influence or even dem
+  reject 13: 17/12w  It can make sense to rely on external sources as long as there isn't too much de
+  reject 14: 23/12w  When a supplier controls a critical input, the purchaser may become vulnerable i
+  KEPT: When a few suppliers control a crucial input, the purchaser is vulnera
+para 42->39w kept 1/3
+  reject 1: 18/23w  For strategy, he defined the differences as cultural (cultural), administrative 
+  reject 2 [meaning: drops part of the original fwd=1.00 bwd=0.01]: <Ca> divided distance considerations into four categories — cultural, administra
+  reject 3: 11/23w  Cultural, administrative or political, geographic, and economic distances matter
+  reject 4 [meaning: drops part of the original fwd=1.00 bwd=0.01]: <Ca> identified four types of distance as affecting strategies: Cultural, Admini
+  reject 5: 15/23w  The author argues that distances remain important today. They're divided up base
+  reject 6: 28/23w  The Economist discussed how culture, administration or politics, geography, and 
+  reject 7 [terms missing ['distance']]: <Ca> divided country differences into four groups: culture, administration/polit
+  reject 8: 26/23w  According to <Ca>, distance between countries remains significant for strategic 
+  reject 9: 23/23w  <Ca> divided distances between countries into 4 types, including cultural, admin
+  reject 10: 20/23w  The authors argue that distance among countries still impacts strategic thinking
+  reject 11: 15/23w  For strategic reasons, differences in culture, politics, geography, and economic
+  reject 12: 23/23w  GM argued that distance still mattered as a strategic factor. It was divided by 
+  reject 13: 11/23w  <Ca> categorized countries by culture, administration or politics, geography, an
+  reject 14: 24/23w  It was agreed that distance among nations continues to matter for strategic deci
+  KEPT: <Ca> argued that distance between countries still matters for strategy
+  reject 1: 16/12w  GM has a contract with GlobalFoundries to produce chips at their plant in upstat
+  reject 2: 15/12w  GM has made agreements with GlobalFoundries to make chips at their plants near R
+  ok 12->12w: GM's <Na> contract produced chips from GlobalFoundries' facility in upstate New 
+  reject 1: 7/18w  The senator who gave credit was <Cc>.<Eb>
+  reject 2: 18/18w  The president cited $40 billion of investment by <Qu> as evidence of America's a
+  reject 3: 25/18w  Senators Chuck Schumer (New York) and Richard Blumenthal (Connecticut), accordin
+  reject 4: 16/18w  According to the announcement, Senator Charles Schumer praised <Qb>, but he didn
+  reject 5: 12/18w  Senator Charles Schumer cited GM as a source in announcing the move.
+  reject 6: 15/18w  Senator Charles Schumer, quoting <Qb>, credited Gm with bringing work from China
+  reject 7: 20/18w  The Senate Democratic Leader credited General Motors for taking action to bring 
+  reject 8: 19/18w  Senator Charles Schumer credited General Motors (GM) for getting the job done in
+  reject 9: 19/18w  Senator Charles Schumer was quoted as saying <Qb>, adding that this move could p
+  reject 10: 19/18w  Senator Charles Schumer cited G-Drive as providing the necessary technology to b
+  reject 11: 12/18w  Senator Charles Schumer cited <Qb>, who brought the work to the US.
+  reject 12: 18/18w  Senator Charles Schumer, as reported by the news agency XPRIZE, credits China fo
+  reject 13: 14/18w  Formerly Senator Charles Schumer (D-NY) praised GM for moving manufacturing back
+  reject 14: 33/18w  The senator named in the statement is Sen. Chuck Schumer <Cc>, who called out GM
+  KEPT: Senator Charles Schumer, quoted in the announcement, credited <Qa> for
+  reject 1: 19/23w  During <Nd> China's lockdowns impacted automotive parts manufacturing there, and
+  reject 2: 16/23w  During pandemic disruptions in SEAsia, where parts were sourced by GM, auto prod
+  reject 3: 24/23w  Because of pandemic-related shutdowns in <Nb> Southeast Asian locations, GM's ma
+  reject 4: 20/23w  In mid-COVID-19 outbreaks in Southeast Asia shunted a critical part away, leadin
+  reject 5: 16/23w  The outbreak in <Nd> closed factories where some parts come from, causing GM's s
+  reject 6: 27/23w  In 2019 through mid-2020 COVID-19 outbreaks caused by countries in southeast Asi
+  reject 7: 23/23w  In December 2019 coronavirus outbreaks at places a key part comes from caused GM
+  reject 8: 22/23w  <Nb>, during COVID-<Nc> outbreaks in Southeast Asia, where GM relies heavily, le
+  reject 9: 24/23w  In August 2021 COVID-<NC> outbreaks in Southeast Asia shut down places a key par
+  reject 10: 27/23w  In March 2021, during the outbreak of Covid-19 in Southeast Asia, parts for GM's
+  reject 11: 23/23w  In mid-Nasdaq month during <Nb>, COVID-<Nn> outbreaks in Southeast Asia halted m
+  reject 12: 17/23w  The pandemic reduced manufacturing at GM plants and made their vehicles less pop
+  reject 13: 23/23w  In April 2021 at least some factories were closed by local authorities during ou
+  reject 14: 15/23w  In 2019 COVID-19 in Southeast Asia cut off some parts needed by GM cars. <Cb>
+  KEPT: In <Nb> COVID-<Nc> outbreaks in Southeast Asia shut down places a key 
+para 85->85w kept 3/4
+  reject 1 [meaning: contradiction fwd=0.01 bwd=0.03]: Economic distances refer to costs, currencies, and wages among countries.
+  reject 2: 17/11w  Economic distances include factors such as cost, currency exchange rates, and la
+  reject 3: 12/11w  Economic distance encompasses costs (like labor), currencies, and wages across d
+  ok 11->10w: Economic distances encompass costs, currencies, and wage disparities among locat
+  reject 1 [meaning: drops part of the original fwd=0.95 bwd=0.40]: Moving components closer to home lowers their cost but also increases their pric
+  reject 2: 16/15w  Moving supplies near home lowers risks and increases costs by requiring larger i
+  reject 3 [meaning: contradiction fwd=0.45 bwd=0.19]: To reduce risk and decrease cost, moving supply closer makes parts more expensiv
+  reject 4 [meaning: adds a claim the original does not support fwd=0.02 bwd=0.81]: Moving supplies closer at home reduces risks and increases cost by requiring hig
+  reject 5 [meaning: contradiction fwd=0.01 bwd=0.16]: Moving parts closer to the assembly makes them harder and more expensive than cu
+  reject 6 [meaning: adds a claim the original does not support fwd=0.00 bwd=0.98]: Moving supplies near home lowers risks while increasing cost by producing more e
+  reject 7 [meaning: adds a claim the original does not support fwd=0.00 bwd=0.77]: Moving supplies closer home increases cost and lowers risks by reducing distance
+  reject 8: 20/15w  Moving supplies closer home makes parts more expensive as well as less risky, si
+  reject 9: 25/15w  Moving supplies closer to home increases both costs and risks, as some parts can
+  reject 10: 16/15w  Moving supplies closer to home makes them more expensive if you want greater sec
+  reject 11: 27/15w  Moving supplies closer to customers makes parts more expensive. The higher cost 
+  reject 12 [meaning: drops part of the original fwd=0.99 bwd=0.25]: Moving supplies closer to home lowers risks by increasing costs.
+  reject 13: 18/15w  Making components more expensive makes them harder to move around easily or quic
+  reject 14: 23/15w  Moving components near home reduces the cost burden but increases safety concern
+  KEPT: To lower risks and increase costs, moving supplies nearer home means m
+  reject 1: 38/24w  A long-term contract between the company and its supplier should establish mutua
+  reject 2: 11/24w  Trust between parties plays an important role in a successful partnership.
+  reject 3: 18/24w  Direct, long-term relationships between companies often require trust and commun
+  reject 4: 43/24w  The kind of long term partnership between GM and chipmakers requires trust, open
+  reject 5: 12/24w  Direct, long-term relationships between companies often require trust and openne
+  reject 6: 25/24w  A direct, long-term relationship between chipmakers and their partners requires 
+  reject 7: 23/24w  One can expect more cooperation between chip manufacturers where companies tend 
+  reject 8: 28/24w  The close relationship between General Motors (GM) and semiconductor manufacture
+  reject 9: 13/24w  The reliability of automotive chips could benefit from greater coordination betw
+  reject 10: 29/24w  It depends on trust between companies and openness about dealings and negotiatio
+  reject 11: 34/24w  The ability to build strong, lasting relations with chip manufacturers involves 
+  reject 12: 41/24w  As discussed in more detail below, negotiating terms between automakers like GM 
+  reject 13: 21/24w  Because their relations were close, trusted and transparent, a long term deal be
+  reject 14: 37/24w  It takes two to tango. To build lasting partnerships you need both sides to trus
+  KEPT: A direct, long-term relationship with a chipmaker depends on trust and
+  reject 1: 16/15w  I interpreted "because they can't" as meaning that copying the arrangement was t
+  reject 2: 20/15w  I interpreted this to mean that GM could not easily replicate its relationship i
+  reject 3: 16/15w  My first reaction was "I disagree" but then I realized how different the two com
+  reject 4: 18/15w  I read this as why GM couldn't replicate its New York approach elsewhere, due to
+  reject 5: 26/15w  I interpret this passage as indicating that there was a unique arrangement betwe
+  reject 6: 23/15w  The reader needs more context or explanation about "this" before they can unders
+  reject 7: 16/15w  My reading is that GM finds itself unable to duplicate its arrangements across a
+  reject 8 [terms missing ['York', 'GM', 'New']]: Because there aren't many places like NYC, these days.
+  reject 9 [terms missing ['York', 'New']]: The reason GM can't easily replicate itself everywhere is due to these reasons.
+  reject 10: 18/15w  I interpreted this as why GM could not simply use New York arrangements everywhe
+  reject 11: 18/15w  To me this means GM can't duplicate the new model without facing risks from disr
+  reject 12: 19/15w  My understanding was that the company needed more time to build trust among part
+  reject 13: 26/15w  The sentence reads like there was some kind of existing system at GM before new 
+  reject 14: 23/15w  I interpret "I" here as meaning whoever wrote the text. The sentence says there 
+  KEPT: I read this as the reason GM cannot simply copy its New York arrangeme
+para 66->65w kept 3/4
+  reject 1: 25/14w  GM was expecting the shortage to end by 2019 as stated at some point between Feb
+  reject 2: 15/14w  During February, Barra predicted the shortage could resolve itself by the end of
+  reject 3: 8/14w  In Feb., Barra said the shortage was short-lived.
+  reject 4: 15/14w  In early February, GM expected the shortage to be temporary, as indicated by Bar
+  reject 5: 22/14w  It was clear from her statement in Feb. 2019 that she expected the semiconductor
+  reject 6: 12/14w  In 2015, GM estimated the shortage would end within about two years.
+  reject 7: 5/14w  The <nb> was 6 months.
+  reject 8: 10/14w  The bar was set too low; we still have shortages.
+  reject 9: 17/14w  In March 2019, GM anticipated that the semiconductor shortage could persist thro
+  reject 10: 11/14w  In early 2021, GM expected the shortage to be temporary <Ca>.
+  reject 11: 10/14w  The shortage was supposed to end by mid-year. It wasn't.
+  reject 12 [meaning: adds a claim the original does not support fwd=0.42 bwd=0.00]: In early February, GM estimated the shortage would be temporary <Ca>.
+  reject 13: 23/14w  Early 2019 was during a time of shortages. If we were at such times now (during 
+  reject 14: 19/14w  It seems logical to assume the carmaker will maintain current levels if there’s 
+  KEPT: Barra said in February that the shortage would be over within the year
+  reject 1: 17/14w  By December 2021, GM was expecting its current semiconductor shortages to persis
+  reject 2: 12/14w  The text does not say how many months; you must assume 3.
+  reject 3: 14/14w  By late <Na>, GM expected it to last into the second half of <Nb>.
+  reject 4: 8/14w  A few months later GM was still struggling.
+  reject 5: 20/14w  Within two years' time, by mid-year 2019, most major automakers were expecting s
+  reject 6: 13/14w  By late October, GM predicted it would persist through the beginning of 2023.
+  reject 7: 14/14w  By late December, GM expected it to last into the first half of 2022.
+  reject 8: 28/14w  The text doesn't mention GM expecting the situation to last through December or 
+  reject 9: 14/14w  By late December, GM expected it to last into the second half of January.
+  reject 10: 15/14w  By late October, GM expected it to last into the second half of <Nb> <Cc>.
+  reject 11: 14/14w  By mid-<Nc>, GM expected its problems to persist until at least Q4 of <Nd>.
+  reject 12: 15/14w  In November GM predicted it'd run until the end of <Na>, as shown by <Cc>.
+  reject 13: 25/14w  By early December, GM expected it to last until the end of 2021, but it didn't e
+  reject 14: 14/14w  By late <Na>, its CEO predicted it to remain until the end of <Nc>.
+  KEPT: By November, GM expected it to last into the second half of <Na> <Cb>.
+  reject 1: 14/4w  It sounds like they assume good things will happen even though there may be
+  reject 2: 8/4w  The optimism here is due to information asymmetry.
+  reject 3: 5/4w  This sounds like optimism bias.
+  reject 4: 14/4w  It may seem like optimism bias because the statement has an overly positive tone
+  reject 5: 13/4w  The study shows that companies tend to overestimate their ability to manage unce
+  reject 6: 12/4w  Optimism bias can lead people to think things will work out well,
+  reject 7: 8/4w  This may reflect optimism bias about future uncertainty.
+  reject 8: 12/4w  This may seem like confirmation bias or wishful thinking but there isn't
+  reject 9: 9/4w  It sounds like there may be some optimism here.
+  ok 4->4w: It seems overly confident.
+  ok 9->9w: Executives tend to overestimate success but underestimate delays <Cc>.
+  reject 1: 13/12w  Barra's statement implies his forecast relied heavily on previous expectations b
+  reject 2: 18/12w  What Barra said about demand doesn't suggest anything since he wasn't commenting
+  reject 3 [terms missing ['forecasts']]: Barra's comments lean more on the pre-Covid period than current reality.
+  reject 4 [meaning: drops part of the original fwd=0.97 bwd=0.00]: The comments suggest the forecasts lean on pre-crisis assumptions.
+  reject 5: 20/12w  Barra did not mention specific details or expectations from 2019-2021. He simply
+  reject 6: 15/12w  Her comments suggest the forecasts also relied heavily on outdated assumptions m
+  reject 7: 25/12w  Barra commented that demand was based on pre-crisis expectations, implying those
+  reject 8: 18/12w  Barra's comments suggest his forecast included past trends, even though they may
+  reject 9 [terms missing ['forecasts']]: The forecast suggested expectations were based on old assumptions.
+  reject 10: 13/12w  Barra was right to question whether the forecasts were reliable given new circum
+  reject 11 [terms missing ['forecasts']]: The assumption was that consumer spending will continue at current levels.
+  reject 12: 21/12w  Barra's statement about increasing sales volumes indicates that these prediction
+  reject 13: 17/12w  Barra's statement was based on pre-pandemic expectations, suggesting these forec
+  reject 14 [terms missing ['forecasts']]: Barra's comments suggest the forecast was based on pre-crisis assumptions.
+  KEPT: Barra's comment about demand suggests the forecasts also leaned on pre
+  reject 1: 16/7w  My analysis based on data from the press release, other sources, or interviews a
+  reject 2: 13/7w  The author interprets or infers from news reports about a company’s decision-mak
+  reject 3: 14/7w  What people were saying doesn’t necessarily mean they’re right. It’s like trying
+  reject 4: 9/7w  Public statements might not reflect actual thinking or planning.
+  reject 5: 10/7w  My statement here has been interpreted as evidence by others.
+  reject 6: 16/7w  That is correct. If we can't trust what senior executives say about product deve
+  reject 7: 17/7w  What was stated publicly can influence how people think about things. But we sho
+  reject 8: 17/7w  The article reports on publicly available data. But some people were skeptical a
+  reject 9: 17/7w  Since we have nothing more from him than his own words, these interpretations ma
+  reject 10: 15/7w  That’s right. It’s based on statements made by those who were asked about their 
+  reject 11: 18/7w  Public statements by corporate leaders can provide insight about their beliefs b
+  reject 12: 11/7w  I interpret those statements based on information available at the time.
+  reject 13: 15/7w  Interpreting what was stated publicly does not mean you can prove everything, bu
+  reject 14: 16/7w  You can't know exactly what leadership meant. So these are interpretations based
+  KEPT: I am interpreting what was stated publicly.
+para 67->67w kept 4/6
+  reject 1: 12/10w  The transaction cost logic model suggests using it as the starting point.
+  reject 2: 15/10w  The concept of transaction costs was explained well at [URL removed], along with
+  reject 3 [meaning: drops part of the original fwd=0.94 bwd=0.04]: You should consider transaction costs as your initial approach.
+  reject 4 [meaning: drops part of the original fwd=0.99 bwd=0.57]: The transaction costs approach is the first option I'd suggest.
+  reject 5: 19/10w  The transaction cost theory can help us understand why GM went with global semic
+  reject 6: 20/10w  The transaction cost argument says if you have high uncertainty about parts then
+  reject 7: 15/10w  The transaction costs analysis can help you understand why some strategies work 
+  reject 8: 16/10w  The transaction cost approach helps you understand why some companies make strat
+  reject 9: 13/10w  The transaction cost theory can help explain why firms rely on external supplier
+  reject 10: 20/10w  The transaction costs approach can help you navigate uncertainty by prioritizing
+  reject 11 [meaning: contradiction fwd=0.02 bwd=0.00]: What do you mean by "transaction cost"?
+  reject 12 [meaning: drops part of the original fwd=0.72 bwd=0.00]: My tools include transaction cost logic.
+  reject 13: 19/10w  The transaction cost approach (TCA) can help you figure out whether parts make s
+  reject 14: 13/10w  The transaction costs argument is the first strategy I'd like you to consider.
+  KEPT: Transaction cost logic is the first tool I would recommend.
+  reject 1 [terms missing ['Gb']]: Parts rankings happen by importance (severity), specialization(<Ga) and dependen
+  reject 2 [terms missing ['Gb', 'Ga']]: The number of parts ranked high takes advantage of their importance, rarity, and
+  reject 3: 40/24w  Rankings happen by severity (severity high = criticality), specialization (speci
+  reject 4: 25/24w  Part rankings are based on severity (criticalness), specialization, and dependen
+  reject 5: 38/24w  Part scores prioritize components by their importance (severity), how complicate
+  reject 6: 27/24w  Part rankings occur by severity level, specialization, and dependency. Those ran
+  reject 7 [terms missing ['Ga']]: The ranking criteria include severity (severeness), specializatio (specializatio
+  reject 8: 28/24w  Part rankings consider severity (crucial), specializability, and dependence. The
+  reject 9: 32/24w  Ranking parts by severity, specialty, and dependence helps choose between outsou
+  reject 10 [terms missing ['Gb', 'Ga']]: The parts ranked most critical are also most likely to break down. Then they hav
+  ok 24->23w: Part ranks take place based on severity (critical), specialization (<Ga>) and de
+  reject 1: 14/5w  Simple parts stay outsourced as they're easy to switch to other vendors if neede
+  reject 2: 8/5w  Simple parts continue to rely heavily on outsourcing.
+  reject 3: 15/5w  It remains difficult to find simple parts made by reliable companies who can del
+  ok 5->5w: Simple parts stay outsourced work.
+  reject 1: 14/9w  Then a series of experiments tests different plans against many possible futures
+  reject 2: 18/9w  The next time someone asks me about these things, then they will need to see all
+  ok 9->9w: Scenarios test choices against multiple possible outcomes at once.
+  reject 1: 10/21w  For GM those risks could lead to shortages lasting 2019.
+  reject 2: 22/21w  For GM those risks could include shortages lasting many years and new trade limi
+  reject 3 [terms missing ['EV']]: The risks are more severe for GM if parts can disappear or become harder to find
+  reject 4: 28/21w  The high costs of switching suppliers might mean that switching can't occur very
+  reject 5: 30/21w  The risks for GM include supply disruptions caused by shortages lasting multiple
+  reject 6 [terms missing ['EV']]: For GM these risks came from shortages lasting many years and new trade restrict
+  reject 7: 31/21w  The risks for GM include shortages lasting many years due to trade wars or other
+  reject 8 [terms missing ['EV']]: For GM, such risks may arise from lengthy supply disruptions along with new trad
+  reject 9 [terms missing ['GM', 'EV']]: Those risks came from unexpected parts shortages causing delays in delivery or d
+  reject 10: 25/21w  Because of possible shortfalls lasting several years, additional restrictions on
+  reject 11: 22/21w  For GM the risks could include shortages lasting many years or more, new import 
+  reject 12: 32/21w  The risk may arise if those events happen, because shortages might continue for 
+  reject 13 [terms missing ['GM', 'EV']]: From shortages lasting several decades and new tariffs imposed along with increa
+  reject 14: 22/21w  From 2017-2019 GM faced uncertainty about parts due to shortages lasting many ye
+  KEPT: For GM those risks could come from shortages lasting many years and ne
+para 69->68w kept 2/5
+  reject 1: 32/19w  If GM compares countries across these dimensions instead of just price per unit,
+  reject 2: 18/19w  Comparing regions based on how far they are from your headquarters may encourage
+  reject 3: 9/19w  Compares regions by their total costs across different factors.
+  reject 4: 15/19w  To compare regions based solely on distance creates problems by ignoring other f
+  reject 5: 23/19w  Comparing locations on all five dimensions (cost, time-to-market, quality contro
+  reject 6: 13/19w  Comparing regions using the same metric reveals how different distances can affe
+  ok 19->19w: Comparing regions on all four kinds of distances, as <Ca> suggests, prompts a te
+  reject 1: 27/16w  One exercise asks teams to imagine if they made mistakes or misjudged how well t
+  reject 2: 21/16w  One exercise asks students to consider if their strategy could have worked out e
+  reject 3: 19/16w  The team can do an exercise imagining the plan has already failed. They should t
+  reject 4: 29/16w  The exercise asks us to imagine if our plan has failed. We have two options - ei
+  reject 5: 17/16w  The exercise asks us to think about how we could have succeeded if our strategy 
+  reject 6 [meaning: contradiction fwd=0.00 bwd=0.00]: It asked us to imagine that the plan we described was successful.
+  reject 7: 24/16w  One exercise asks students to envision the scenario where they’ve already experi
+  reject 8: 28/16w  The first step is to identify all major parts that have been missed or delayed. 
+  reject 9 [meaning: drops part of the original fwd=0.99 bwd=0.01]: The question requires writing about the reasons behind the failure.
+  reject 10 [meaning: adds a claim the original does not support fwd=0.01 bwd=0.02]: A good answer should explain how and why the program was doomed from the start.
+  ok 16->15w: The exercise asks the team to imagine the plan having failed and write down why.
+  reject 1: 23/18w  <Cf> also suggest GM should take more action beyond just planning for a future d
+  reject 2: 18/18w  GM goes even further and recommends an external perspective by looking at other 
+  reject 3: 18/18w  GM goes further and recommends an external viewpoint, contrasting their approach
+  reject 4: 35/18w  The report says General Motors' approach was more cautious than other companies.
+  reject 5: 14/18w  <Cd> also consider whether the disruption was more or less severe than previous 
+  reject 6: 22/18w  The analyst group goes even further by recommending an outside perspective. It c
+  reject 7: 30/18w  The author goes further by recommending an external perspective, noting that whi
+  reject 8: 24/18w  One approach goes farther than others by suggesting an outside perspective. Comp
+  reject 9: 32/18w  Car companies don't have enough data or experience to assess their own plans. So
+  reject 10: 31/18w  One could argue that by taking another perspective, such as from outside analyst
+  reject 11: 23/18w  The Wall Street Journal goes further and recommends an external viewpoint by com
+  reject 12: 17/18w  In addition, Cb suggest others compare GM’s plans to past events involving simil
+  reject 13: 19/18w  The comparison suggests if companies have a clear vision they can minimize risks
+  reject 14: 17/18w  To strengthen his case, Carney suggests looking at other companies' experiences 
+  KEPT: <Cb> go further and recommend an outside view, comparing GM's plan to 
+para 57->56w kept 1/3
+  reject 1: 24/15w  GM's chips shortages shifted the risks involved in making vs buying parts. It al
+  reject 2: 19/15w  The GM chip shortage made choosing between making or buying parts more risky due
+  reject 3: 27/15w  The chip shortage shifted the bets around its buy or sell decisions. Even if the
+  reject 4: 16/15w  The chip shortage increased the risks associated with GM's make-or-buy decisions
+  reject 5: 18/15w  GM faced new risks as it made decisions about whether or not to buy chips from o
+  reject 6: 21/15w  The riskiness of GM’s buy decisions was increased by its reliance on external pr
+  reject 7: 17/15w  The chip shortage made GM’s forecast uncertainty even worse by making some decis
+  reject 8 [terms missing ['forecasts']]: GM's forecast-based decisions remain risky during a shortage as the market chang
+  reject 9: 17/15w  While making or buying parts remained important, shifting from inside to outside
+  reject 10: 22/15w  Because manufacturing makes parts more risky than buying them, GM faced higher r
+  reject 11: 20/15w  The chip shortage made GM less certain about how much it could buy from external
+  reject 12: 18/15w  The lack of chips increased uncertainty about future needs; therefore, GM now ha
+  reject 13 [terms missing ['forecasts']]: GM's chip shortages increased uncertainty about the future.
+  reject 14: 27/15w  GM faced higher risk about whether to buy or build chips when making decisions a
+  KEPT: GM's chip shortage changed the risks around its make-or-buy choices wh
+  reject 1 [terms missing ['suppliers', 'GlobalFoundries', 'capacity']]: Within two years the company switched to directly making chips rather than relyi
+  reject 2: 31/25w  The company bought chips through its parts suppliers within two years, named 7 c
+  reject 3: 14/25w  The company switched to buying chips directly from GlobalFoundries in less than 
+  reject 4: 18/25w  The transition took about 2 years as GM named seven chip partners while securing
+  reject 5: 33/25w  Within two years the company renamed seven chip partners and bought 70 percent o
+  reject 6: 28/25w  In 2019-2021, GM went from buying chips through its parts suppliers to naming se
+  reject 7 [terms missing ['GlobalFoundries', 'capacity']]: The company started by making all its chips through external suppliers but later
+  reject 8 [terms missing ['suppliers', 'GlobalFoundries', 'capacity']]: It took three or four years before GM decided to buy all chips directly from Gfn
+  reject 9: 36/25w  After 2017, GM moved away from relying on outside providers for chips by signing
+  reject 10 [terms missing ['capacity']]: Within two years after relying on external suppliers, GM named seven chip manufa
+  reject 11: 24/25w  The company went from relying on outsourced components to having multiple dedica
+  reject 12: 32/25w  The company purchased most components directly from global semiconductor compani
+  reject 13: 25/25w  Within 2yrs. GM transitioned from relying on other companies' supplies to having
+  reject 14: 20/25w  By 2019, after two years, the company switched to using its own chip maker inste
+  KEPT: Within two years the company went from buying chips through its parts 
+  reject 1: 22/17w  If GM relies heavily on external parts or makes them internally but they fail ag
+  reject 2: 21/17w  With high-tech parts, the "make" or "buy" decision comes up again later because 
+  reject 3 [terms missing ['GM']]: Make or buy decisions return after parts get scarce.
+  ok 17->17w: The "make or buy" decision will return once another part GM relies upon doesn't 
+para 57->57w kept 2/3

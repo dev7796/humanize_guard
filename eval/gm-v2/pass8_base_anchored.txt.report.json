@@ -1,0 +1,190 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B",
+ "meaning_gate": true,
+ "rounds": 2,
+ "samples": 14,
+ "temperature": 0.75,
+ "seconds": 933,
+ "rounds_report": [
+  [
+   {
+    "kept_original": false,
+    "words_in": 40,
+    "words_out": 32,
+    "sentences_kept": 1,
+    "sentences": 3,
+    "head": "Before the pandemic, General Motors (GM) generally did not buy compute"
+   },
+   {
+    "kept_original": true,
+    "words_in": 108,
+    "words_out": 108,
+    "sentences_kept": 4,
+    "sentences": 4,
+    "head": "On February 10, 2021, GM told investors the global chip shortage would"
+   },
+   {
+    "kept_original": false,
+    "words_in": 88,
+    "words_out": 84,
+    "sentences_kept": 3,
+    "sentences": 4,
+    "head": "GM began building direct relationships with chipmakers (Bloomberg News"
+   },
+   {
+    "kept_original": false,
+    "words_in": 79,
+    "words_out": 79,
+    "sentences_kept": 3,
+    "sentences": 4,
+    "head": "Relying on outside suppliers gets riskier when a part is highly specia"
+   },
+   {
+    "kept_original": false,
+    "words_in": 42,
+    "words_out": 42,
+    "sentences_kept": 1,
+    "sentences": 3,
+    "head": "A part that sets the product apart also justifies closer control. Owni"
+   },
+   {
+    "kept_original": false,
+    "words_in": 86,
+    "words_out": 85,
+    "sentences_kept": 3,
+    "sentences": 4,
+    "head": "Ghemawat (2001) argued that distance between countries still matters f"
+   },
+   {
+    "kept_original": false,
+    "words_in": 68,
+    "words_out": 66,
+    "sentences_kept": 2,
+    "sentences": 4,
+    "head": "Economic distance covers costs, currencies, and wages, which differ by"
+   },
+   {
+    "kept_original": false,
+    "words_in": 70,
+    "words_out": 67,
+    "sentences_kept": 3,
+    "sentences": 5,
+    "head": "Barra said in February that the shortage would be over within the year"
+   },
+   {
+    "kept_original": false,
+    "words_in": 77,
+    "words_out": 69,
+    "sentences_kept": 1,
+    "sentences": 4,
+    "head": "Transaction cost logic is the first tool I would recommend. Parts get "
+   },
+   {
+    "kept_original": true,
+    "words_in": 57,
+    "words_out": 57,
+    "sentences_kept": 3,
+    "sentences": 3,
+    "head": "Comparing regions on all four kinds of distance, as Ghemawat (2001) pr"
+   },
+   {
+    "kept_original": true,
+    "words_in": 57,
+    "words_out": 57,
+    "sentences_kept": 3,
+    "sentences": 3,
+    "head": "GM's chip shortage changed the risks around its make-or-buy choices wh"
+   }
+  ],
+  [
+   {
+    "kept_original": false,
+    "words_in": 32,
+    "words_out": 32,
+    "sentences_kept": 2,
+    "sentences": 3,
+    "head": "Before the pandemic, General Motors (GM) generally did not buy compute"
+   },
+   {
+    "kept_original": true,
+    "words_in": 108,
+    "words_out": 108,
+    "sentences_kept": 4,
+    "sentences": 4,
+    "head": "On February 10, 2021, GM told investors the global chip shortage would"
+   },
+   {
+    "kept_original": false,
+    "words_in": 84,
+    "words_out": 84,
+    "sentences_kept": 3,
+    "sentences": 4,
+    "head": "GM began building direct relationships with chipmakers (Bloomberg News"
+   },
+   {
+    "kept_original": false,
+    "words_in": 79,
+    "words_out": 78,
+    "sentences_kept": 3,
+    "sentences": 4,
+    "head": "Because relying on outside suppliers gets risky when parts are highly "
+   },
+   {
+    "kept_original": false,
+    "words_in": 42,
+    "words_out": 39,
+    "sentences_kept": 1,
+    "sentences": 3,
+    "head": "A part that makes your product unique can justify tighter controls. Ow"
+   },
+   {
+    "kept_original": false,
+    "words_in": 85,
+    "words_out": 85,
+    "sentences_kept": 3,
+    "sentences": 4,
+    "head": "Ghemawat (2001) argued that distance between countries still matters f"
+   },
+   {
+    "kept_original": false,
+    "words_in": 66,
+    "words_out": 65,
+    "sentences_kept": 3,
+    "sentences": 4,
+    "head": "The economic distances cover cost, currency, and wage differences betw"
+   },
+   {
+    "kept_original": false,
+    "words_in": 67,
+    "words_out": 67,
+    "sentences_kept": 4,
+    "sentences": 6,
+    "head": "Barra said in February that the shortage would be over within the year"
+   },
+   {
+    "kept_original": false,
+    "words_in": 69,
+    "words_out": 68,
+    "sentences_kept": 2,
+    "sentences": 5,
+    "head": "Transaction cost logic is the first tool I would recommend. Part ranki"
+   },
+   {
+    "kept_original": false,
+    "words_in": 57,
+    "words_out": 56,
+    "sentences_kept": 1,
+    "sentences": 3,
+    "head": "Comparing regions on all four kinds of distance, as Ghemawat (2001) pr"
+   },
+   {
+    "kept_original": false,
+    "words_in": 57,
+    "words_out": 57,
+    "sentences_kept": 2,
+    "sentences": 3,
+    "head": "GM's chip shortage changed the risks around its make-or-buy choices wh"
+   }
+  ]
+ ]
+}

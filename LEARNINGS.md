@@ -99,3 +99,11 @@ How to add an entry: date, what we did, what moved (numbers), what did not, the 
 **But:** judging each candidate against the PREVIOUS round's sentence lets small drifts add up. "three families of microcontrollers" became "microprocessors" (NLI reads them as near-synonyms; a grader does not). "did not buy from semiconductor companies" became "from semiconductors". The last sentence came out garbled ("as part that GM previously relied upon ceases delivery"). "Then scenario planners tested" changed tense.
 **Fix (in code now):** (1) every round judges against the ORIGINAL sentence, not the previous round's; (2) a protected-term check: capitalized words after the first, plus a `--protect` list of technical nouns, must survive verbatim. pass8 runs both from pass3 with 2 rounds.
 **Rule:** a meaning gate must be anchored to the source of record, never to the last rewrite. Near-synonym technical terms need a verbatim list; NLI will not hold them.
+
+## 2026-12-06 · Anchored two-round run (pass8): facts hold, grammar is the cost
+
+**Did:** pass8 from pass3, 2 rounds, 14 samples, gate anchored to original sentences, protected terms. 29 sentences rewritten, 55 kept, 60 meaning-rejects, 72 term-rejects. 933 s.
+**Result:** 739 words, Binoculars 1.096, Desklib 0.098, red 5/45. "microcontrollers" survived (the protected list did that; NLI alone let it drift in pass7). Numbers, cites, quotes, references intact.
+**New failure:** the model emitted tag-like tokens ("<Ga>", "<Gb") that the placeholder check did not catch because it only looked for Q/C/N tags. Fixed: any "<" outside a known placeholder rejects the candidate. Two leaks removed by hand from pass8 before rendering.
+**Quality cost:** about six sentences a grader would mark: "Part making products special justifies more control over parts", "To lower risks and increase costs, moving supplies nearer home means making parts more expensive", "GM's 2023 contract produced chips" (tense; the deal is forward-looking), "Simple parts stay outsourced work". More base-model text means more of these. The gate holds facts; it does not hold grammar or tense.
+**Rule:** the base-model path produces a draft the AUTHOR must read line by line and repair. That repair is also the human layer the detector responds to. Budget it: 30 to 45 minutes per 750 words.

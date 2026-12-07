@@ -87,6 +87,8 @@ def unmask(text, mapping):
 
 def placeholders_ok(masked_src, out):
     keys = re.findall(r"<[QCN][a-z]+>", masked_src)
+    if re.search(r"<[^>]*>", re.sub("|".join(map(re.escape, keys)) or "$^", "", out)) or "<" in re.sub("|".join(map(re.escape, keys)) or "$^", "", out):
+        return False  # the model invented a tag-like token (seen: "<Ga>", "<Gb")
     return all(out.count(k) == 1 for k in keys) and not re.search(r"<[QCN][a-z]+>", re.sub("|".join(map(re.escape, keys)) or "$^", "", out)) and not NUM.search(re.sub(r"<[QCN][a-z]+>", "", out))
 
 def split_sents(p):
@@ -192,12 +194,12 @@ def main():
     model = AutoModelForCausalLM.from_pretrained(a.model, dtype=torch.float16 if dev != "cpu" else torch.float32).to(dev).eval()
     examples = json.load(open(a.examples))
     PROTECT.update(t.strip().lower() for t in a.protect.split(",") if t.strip())
-    anchor = text
     gate = None
     if not a.no_gate:
         from meaning_gate import MeaningGate
         gate = MeaningGate(entail_min=a.entail_min)
     text = open(a.infile, encoding="utf-8").read()
+    anchor = text
     log = open(a.outfile + ".log", "w")
     t0 = time.time()
     reports = []
