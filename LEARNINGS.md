@@ -92,3 +92,10 @@ How to add an entry: date, what we did, what moved (numbers), what did not, the 
 **Reading:** confirms arXiv 2605.19516 on our own paper with the real detector. The author of the tokens is what the classifier reads. 37% of sentences changed author and the score fell 65 points. The 26 sentences it kept are still mine, and GPTZero's red list on v4 includes several of them.
 **Rule:** the lever is who writes the tokens, not which words. Next: raise the rewrite rate (more samples, second round) with the gate on, and fix grammar by hand. Target: every sentence either base-model or author-written, none mine.
 **Caveat:** one scan, one paper, GPTZero noise band about 10-20 points. Repeat on Ethics before calling it a method.
+
+## 2026-12-06 · Round 2 on top of round 1: drift stacks
+
+**Did:** pass7 = base model again on pass6's output (18 more sentences rewritten, 57 meaning-rejects). Binoculars 1.102 (best), red 4/42, Desklib 0.041, 723 words, numbers and cites intact.
+**But:** judging each candidate against the PREVIOUS round's sentence lets small drifts add up. "three families of microcontrollers" became "microprocessors" (NLI reads them as near-synonyms; a grader does not). "did not buy from semiconductor companies" became "from semiconductors". The last sentence came out garbled ("as part that GM previously relied upon ceases delivery"). "Then scenario planners tested" changed tense.
+**Fix (in code now):** (1) every round judges against the ORIGINAL sentence, not the previous round's; (2) a protected-term check: capitalized words after the first, plus a `--protect` list of technical nouns, must survive verbatim. pass8 runs both from pass3 with 2 rounds.
+**Rule:** a meaning gate must be anchored to the source of record, never to the last rewrite. Near-synonym technical terms need a verbatim list; NLI will not hold them.

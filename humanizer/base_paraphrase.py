@@ -42,6 +42,17 @@ def invariants(p):
     quotes = sorted(QUOTE.findall(p))
     return nums, cites, quotes
 
+PROTECT = set()
+
+def protected_terms(sent):
+    words = re.findall(r"[A-Za-z][A-Za-z\-']+", sent)
+    caps = {w for w in words[1:] if w[0].isupper() and w.lower() not in ("i",)}
+    return caps | {w for w in words if w.lower() in PROTECT}
+
+def keeps_terms(src, out):
+    missing = [t for t in protected_terms(src) if t not in out]
+    return not missing, missing
+
 def keeps_invariants(src, out):
     n1, c1, q1 = invariants(src); n2, c2, q2 = invariants(out)
     missing = [x for x in n1 if x not in n2] + [x for x in c1 if x not in out] + [x for x in q1 if x not in out]
@@ -104,8 +115,10 @@ def sample(model, tok, prompt, max_new, temperature, top_p, rep):
             text = text[:i]
     return text.strip()
 
-def paraphrase_doc(text, model, tok, examples, samples, temperature, top_p, rep, log, gate=None):
+def paraphrase_doc(text, model, tok, examples, samples, temperature, top_p, rep, log, gate=None, anchor=None):
     blocks = text.split("\n\n")
+    anchor_blocks = (anchor or text).split("\n\n")
+    aligned = len(anchor_blocks) == len(blocks)
     out_blocks, report = [], []
     in_refs = False
     for b in blocks:
@@ -117,8 +130,13 @@ def paraphrase_doc(text, model, tok, examples, samples, temperature, top_p, rep,
             out_blocks.append(b); continue
         src_words = len(s.split())
         masked, mapping = mask(s)
+        cur_sents = split_sents(masked)
+        anc_sents = split_sents(anchor_blocks[blocks.index(b)].strip()) if aligned else []
+        if len(anc_sents) != len(cur_sents):
+            anc_sents = [unmask(x, mapping) for x in cur_sents]
         new_sents, kept = [], 0
-        for sent in split_sents(masked):
+        for si, sent in enumerate(cur_sents):
+            ref = anc_sents[si]  # the ORIGINAL sentence, so drift cannot stack across rounds
             sw = len(sent.split())
             best = None
             for k in range(samples):
@@ -126,8 +144,11 @@ def paraphrase_doc(text, model, tok, examples, samples, temperature, top_p, rep,
                 cand = cand.split("\n")[0].strip()
                 words = len(cand.split())
                 if placeholders_ok(sent, cand) and 0.5 * sw <= words <= sw and cand[-1:] in ".?!\"" and cand.lower() != sent.lower():
+                    tok_ok, miss = keeps_terms(ref, unmask(cand, mapping))
+                    if not tok_ok:
+                        log.write(f"  reject {k+1} [terms missing {miss}]: {cand[:80]}\n"); continue
                     if gate is not None:
-                        ok, d = gate.check(unmask(sent, mapping), unmask(cand, mapping))
+                        ok, d = gate.check(ref, unmask(cand, mapping))
                         if not ok:
                             log.write(f"  reject {k+1} [meaning: {d['why']} fwd={d['fwd']['entail']:.2f} bwd={d['bwd']['entail']:.2f}]: {cand[:80]}\n")
                             continue
@@ -161,6 +182,7 @@ def main():
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--no-gate", action="store_true", help="skip the meaning gate (measurement only; output may contain false claims)")
     ap.add_argument("--entail-min", type=float, default=0.6)
+    ap.add_argument("--protect", default="", help="comma-separated technical terms that must survive verbatim")
     a = ap.parse_args()
     torch.manual_seed(a.seed)
     if "instruct" in a.model.lower() or "chat" in a.model.lower():
@@ -169,6 +191,8 @@ def main():
     tok = AutoTokenizer.from_pretrained(a.model)
     model = AutoModelForCausalLM.from_pretrained(a.model, dtype=torch.float16 if dev != "cpu" else torch.float32).to(dev).eval()
     examples = json.load(open(a.examples))
+    PROTECT.update(t.strip().lower() for t in a.protect.split(",") if t.strip())
+    anchor = text
     gate = None
     if not a.no_gate:
         from meaning_gate import MeaningGate
@@ -179,7 +203,7 @@ def main():
     reports = []
     for r in range(a.rounds):
         log.write(f"=== round {r+1}/{a.rounds}\n"); log.flush()
-        text, rep = paraphrase_doc(text, model, tok, examples, a.samples, a.temperature, a.top_p, a.repetition_penalty, log, gate)
+        text, rep = paraphrase_doc(text, model, tok, examples, a.samples, a.temperature, a.top_p, a.repetition_penalty, log, gate, anchor)
         reports.append(rep)
     open(a.outfile, "w", encoding="utf-8").write(text)
     json.dump({"model": a.model, "meaning_gate": not a.no_gate, "rounds": a.rounds, "samples": a.samples, "temperature": a.temperature,

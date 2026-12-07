@@ -1,0 +1,100 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B",
+ "meaning_gate": true,
+ "rounds": 1,
+ "samples": 16,
+ "temperature": 0.75,
+ "seconds": 523,
+ "rounds_report": [
+  [
+   {
+    "kept_original": false,
+    "words_in": 40,
+    "words_out": 37,
+    "sentences_kept": 0,
+    "sentences": 3,
+    "head": "Before the pandemic, GM tended not to purchase computer chips directly"
+   },
+   {
+    "kept_original": true,
+    "words_in": 108,
+    "words_out": 108,
+    "sentences_kept": 4,
+    "sentences": 4,
+    "head": "On February 10, 2021, GM told investors the global chip shortage would"
+   },
+   {
+    "kept_original": false,
+    "words_in": 84,
+    "words_out": 83,
+    "sentences_kept": 2,
+    "sentences": 4,
+    "head": "GM began building direct relationships with chipmakers (Bloomberg News"
+   },
+   {
+    "kept_original": false,
+    "words_in": 76,
+    "words_out": 76,
+    "sentences_kept": 2,
+    "sentences": 4,
+    "head": "Relying on external suppliers increases risk if parts are unique or co"
+   },
+   {
+    "kept_original": false,
+    "words_in": 40,
+    "words_out": 36,
+    "sentences_kept": 2,
+    "sentences": 3,
+    "head": "A part that sets the product apart also justifies closer control. Owni"
+   },
+   {
+    "kept_original": false,
+    "words_in": 86,
+    "words_out": 79,
+    "sentences_kept": 2,
+    "sentences": 4,
+    "head": "Ghemawat (2001) argued that distance between countries still matters f"
+   },
+   {
+    "kept_original": false,
+    "words_in": 68,
+    "words_out": 63,
+    "sentences_kept": 2,
+    "sentences": 4,
+    "head": "Economic distance covers costs, currencies, and wages, which differ by"
+   },
+   {
+    "kept_original": false,
+    "words_in": 70,
+    "words_out": 68,
+    "sentences_kept": 4,
+    "sentences": 5,
+    "head": "Barra said in February that the shortage would be over within the year"
+   },
+   {
+    "kept_original": false,
+    "words_in": 64,
+    "words_out": 63,
+    "sentences_kept": 3,
+    "sentences": 5,
+    "head": "The transaction-cost approach is the first logical framework I'd sugge"
+   },
+   {
+    "kept_original": true,
+    "words_in": 57,
+    "words_out": 57,
+    "sentences_kept": 3,
+    "sentences": 3,
+    "head": "Comparing regions on all four kinds of distance, as Ghemawat (2001) pr"
+   },
+   {
+    "kept_original": false,
+    "words_in": 57,
+    "words_out": 53,
+    "sentences_kept": 0,
+    "sentences": 3,
+    "head": "The lack of chips added new uncertainty about GM's plans as its foreca"
+   }
+  ]
+ ]
+}
