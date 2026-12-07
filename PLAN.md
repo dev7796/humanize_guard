@@ -59,7 +59,8 @@ Two papers scored 60% and 67% AI on a commercial detector while our regex scorer
 ## 7. After GPTZero 5.0b said 100% (2026-12-06 late)
 
 - [x] Passes 1-4 on GM (cuts, evidence, red sentences, flagged phrases): moved Binoculars and Desklib, did NOT move GPTZero 5.0b. Recorded in eval/gm-v2/trajectory.md and LEARNINGS.md.
-- [~] `humanizer/base_paraphrase.py`: base-model (Qwen2.5-1.5B, not instruct) sentence-level paraphraser, few-shot on the author's own sentences, cites/numbers/quotes masked and restored, no growth. First run: eval/gm-v2/pass5_base_r1.txt. Needs a GPTZero API scan to evaluate.
+- [~] `humanizer/base_paraphrase.py`: base-model (Qwen2.5-1.5B, not instruct) sentence-level paraphraser, few-shot on the author's own sentences, cites/numbers/quotes masked and restored, no growth. First run: eval/gm-v2/pass5_base_r1.txt. Ran: Binoculars 1.073 (best), Desklib 0.08, 714 words, but 4 fabricated claims in 23 rewritten sentences (negation flip, invented fab). Needs a per-sentence meaning gate before any human sees it; GPTZero scan still useful as a pure measurement.
+- [ ] Meaning gate for base_paraphrase.py: bidirectional entailment per sentence (small NLI model or an instruct model used only as judge, never as writer), reject on contradiction or new claim.
 - [ ] Author-drafts path: fact sheet generator (facts, quotes, cites, APA frame, no prose) for the author to write from.
 - [ ] Adversarial loop (arXiv 2506.07001) with GPTZero API as the reward, only if the base-model run moves 5.0b at all.
 - [ ] `LEARNINGS.md` is the project memory: add an entry for every real-detector result.

@@ -1,0 +1,2 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<06:23,  1.14s/it]Loading weights:  54%|█████▍    | 183/338 [00:01<00:00, 197.84it/s]Loading weights:  79%|███████▉  | 268/338 [00:01<00:00, 184.64it/s]Loading weights:  95%|█████████▌| 322/338 [00:02<00:00, 182.04it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 157.55it/s]
+wrote eval/gm-v2/pass5_base_r1.txt  paragraphs kept original: 1/11  218s

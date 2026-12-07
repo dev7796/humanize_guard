@@ -70,3 +70,10 @@ How to add an entry: date, what we did, what moved (numbers), what did not, the 
 - humanize-prose trajectory: https://github.com/celestialdust/humanize-prose/blob/main/skills/humanize-prose/references/trajectory.md
 - Pangram humanizer eval and UChicago BFI WP 2025-116, via https://github.com/amineall/human-writing-skills
 - Liang et al. 2023, non-native essays flagged 61%: via https://github.com/lakshitha-dev/ai-humanizer-skill
+
+## 2026-12-06 · Base-model paraphrase: proxies move, meaning breaks
+
+**Did:** Qwen2.5-1.5B base (no instruction tuning), sentence-level completion prompt, few-shot pairs whose human side is Aashna's own sentences, cites/numbers/quotes masked to placeholders and restored, output capped at input length, 8 samples per sentence. 218 seconds for the paper. 23 sentences rewritten, 18 kept because no sample passed.
+**Result (eval/gm-v2/pass5_base_r1.txt):** body 714 words, Binoculars 1.073 (best of all passes, 0.988 on the 67% file), Desklib 0.079, register shapes 0, all numbers, cites, quotes and references intact.
+**But:** the placeholder guard protected tokens, not meaning. The base model flipped a negation ("GM usually bought computer chips from chip manufacturers"; the fact is that it did NOT), invented a fact ("It also set up its own wafer manufacturing facility"; GM did not), invented a comparison ("relies more heavily on self-sufficiency than other car manufacturers"), and produced one nonsense clause ("comparing countries by travel time"). Four fabrications in 23 rewritten sentences. Not submittable. Scannable only as a measurement of whether base-model tokens move GPTZero 5.0b.
+**Rule:** a token-level invariant check is necessary and not sufficient. Any automated rewrite needs a meaning gate per sentence (an entailment check both ways) before it can be shown to anyone, and a 1.5B base model at temperature 0.8 fails that gate about one sentence in six. The paper fine-tuned the base model; we did not. Next: judge gate, lower temperature, more samples, and the largest base model the machine can hold.

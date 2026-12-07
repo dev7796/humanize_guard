@@ -1,0 +1,99 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B",
+ "rounds": 1,
+ "samples": 8,
+ "temperature": 0.8,
+ "seconds": 218,
+ "rounds_report": [
+  [
+   {
+    "kept_original": false,
+    "words_in": 40,
+    "words_out": 36,
+    "sentences_kept": 0,
+    "sentences": 3,
+    "head": "Before the pandemic, General Motors (GM) generally did not buy compute"
+   },
+   {
+    "kept_original": true,
+    "words_in": 108,
+    "words_out": 108,
+    "sentences_kept": 4,
+    "sentences": 4,
+    "head": "On February 10, 2021, GM told investors the global chip shortage would"
+   },
+   {
+    "kept_original": false,
+    "words_in": 88,
+    "words_out": 84,
+    "sentences_kept": 2,
+    "sentences": 4,
+    "head": "GM began building direct relationships with chipmakers (Bloomberg News"
+   },
+   {
+    "kept_original": false,
+    "words_in": 79,
+    "words_out": 76,
+    "sentences_kept": 3,
+    "sentences": 4,
+    "head": "Relying on outside suppliers gets riskier when a part is highly specia"
+   },
+   {
+    "kept_original": false,
+    "words_in": 42,
+    "words_out": 39,
+    "sentences_kept": 0,
+    "sentences": 3,
+    "head": "A part that sets the product apart also justifies closer control. Owni"
+   },
+   {
+    "kept_original": false,
+    "words_in": 86,
+    "words_out": 78,
+    "sentences_kept": 3,
+    "sentences": 4,
+    "head": "Ghemawat (2001) argued that distance between countries still matters f"
+   },
+   {
+    "kept_original": false,
+    "words_in": 68,
+    "words_out": 61,
+    "sentences_kept": 2,
+    "sentences": 4,
+    "head": "Economic distance covers costs, currencies, and wages, which differ by"
+   },
+   {
+    "kept_original": false,
+    "words_in": 70,
+    "words_out": 70,
+    "sentences_kept": 4,
+    "sentences": 5,
+    "head": "Barra said in February that the shortage would be over within the year"
+   },
+   {
+    "kept_original": false,
+    "words_in": 77,
+    "words_out": 64,
+    "sentences_kept": 0,
+    "sentences": 4,
+    "head": "Transaction cost logic is the first tool I would recommend. Parts get "
+   },
+   {
+    "kept_original": false,
+    "words_in": 57,
+    "words_out": 50,
+    "sentences_kept": 0,
+    "sentences": 3,
+    "head": "Comparing regions on all four kinds of distance, as Ghemawat (2001) pr"
+   },
+   {
+    "kept_original": false,
+    "words_in": 57,
+    "words_out": 48,
+    "sentences_kept": 0,
+    "sentences": 3,
+    "head": "GM's chip shortage changed the risks around its make-or-buy choices wh"
+   }
+  ]
+ ]
+}
