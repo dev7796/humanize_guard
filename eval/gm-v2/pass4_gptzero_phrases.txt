@@ -1,0 +1,49 @@
+@TITLE Global Supply Chain Disruptions: How General Motors Rethought "Make or Buy"
+@AUTHOR Aashna Sheth
+@AFFIL Westcliff University
+@COURSE MGT605: Managerial Decision Making
+@INSTR Tatiana Andriienko-Genin
+@DATE 22 November, 2026
+@STYLE apa
+
+Before the pandemic, General Motors (GM) generally did not buy computer chips from chipmakers. Its parts suppliers did (Bloomberg News, 2021a). When supply broke, the company had almost no view into a component every one of its vehicles depends on.
+
+@H The Disruption and Its Strategic Implications
+
+On February 10, 2021, GM told investors the global chip shortage would cut that year's earnings by $1.5 billion to $2 billion. CEO Mary Barra said production of full-size trucks and SUVs would be protected and that she expected the shortage to be resolved that year, though it was too early to predict precisely (Associated Press, 2021). By the third quarter, GM's sales had fallen 33% and profit was close to half of the year before, with lost production the main cause (Bloomberg News, 2021b). In September Barra said GM would make "substantial shifts" in how it buys and that it "didn't estimate demand right at the beginning" (Bloomberg News, 2021a).
+
+GM began building direct relationships with chipmakers (Bloomberg News, 2021a). On November 18, 2021, GM president Mark Reuss told an investor conference that GM would co-develop chips with seven producers: Qualcomm, STMicroelectronics, TSMC, Renesas, ON Semiconductor, NXP, and Infineon. The plan was to cut the chips GM uses to three families of microcontrollers, reducing the variety it orders by 95% (Bloomberg News, 2021b). In 2023 it signed a long-term agreement with GlobalFoundries, under which the foundry reserves production capacity used only for GM's chip supply (General Motors, 2023).
+
+@H Vertical Integration Versus Outsourcing
+
+Relying on outside suppliers gets riskier when a part is highly specialized and conditions are uncertain. Switching suppliers is hard and surprises are costly. Automotive chips were once close to a standard part, something GM could leave to its suppliers (Bloomberg News, 2021a). Doug Parks, GM's head of product development and purchasing, put it this way in 2023: "We see our semiconductor requirements more than doubling over the next several years as vehicles become technology platforms" (General Motors, 2023).
+
+A part that sets the product apart also justifies closer control. Owning production lowers dependence but ties up capital in a business the firm may not know how to run. When a few suppliers control a critical input, the buyer is exposed.
+
+@H Cultural, Political, and Economic Differences
+
+Ghemawat (2001) splits the distance between countries into four kinds: cultural, administrative or political, geographic, and economic. GM's 2023 agreement will produce chips at GlobalFoundries' plant in upstate New York. Senator Charles Schumer, quoted in the announcement, credited the CHIPS Act for bringing the work to the United States (General Motors, 2023). In 2021, COVID-19 outbreaks in Southeast Asia shut down places a key part came from, and GM's vehicle production fell with them (Bloomberg News, 2021a).
+
+Economic distance covers costs, currencies, and wages, which differ by region. Moving supply closer to home lowers one kind of risk and raises the cost of the part. Cultural distance is the fourth kind, and Ghemawat (2001) counts contract and negotiation habits in it. A reserved-capacity deal with a chipmaker in Taiwan or Germany would not be a copy of the New York one.
+
+@H Managerial Perceptions and Bias
+
+Barra said in February that the shortage would be over within the year (Associated Press, 2021). By November, GM expected it to last into the second half of 2022 (Bloomberg News, 2021b). Lovallo and Kahneman (2003) found that executives overestimate how well plans will go and underestimate delays. GM's two forecasts fit that pattern (Lovallo & Kahneman, 2003). This is my reading of public statements.
+
+@H Recommended Frameworks
+
+Transaction cost logic is the first tool I would recommend. Parts get ranked on two scales, criticality and specialization. The few that score high on both are partnered closely or brought in-house. Simple parts stay outsourced. Scenario planning then tests that choice against several possible futures at once. For GM those might include a shortage that lasts years or new trade limits, with a jump in electric vehicle demand on top of either.
+
+Comparing regions on all four kinds of distance, as Ghemawat (2001) proposes, forces a team to look past unit cost. One exercise has the team assume the plan has already failed and list the causes. Lovallo and Kahneman (2003) go further and recommend an outside view, comparing GM's plan to how similar disruptions played out elsewhere.
+
+@H Conclusion
+
+GM's chip shortage changed the risks around its make-or-buy choices while its forecasts stood still. Within two years the company went from buying chips through its parts suppliers to naming seven chip partners and reserving its own capacity at GlobalFoundries. The make-or-buy question will come back the next time a part GM takes for granted stops arriving.
+
+@REFS
+Associated Press. (2021, February 10). GM 2020 profit drops, but it makes $6.43B despite pandemic. *The Washington Times*. https://www.washingtontimes.com/news/2021/feb/10/gm-2020-profit-drops-but-it-makes-643b-despite-pan/
+Bloomberg News. (2021a, September 17). GM plans "substantial shifts" in supply chain as chip woes last. *Bloomberg*. https://www.bloomberg.com/news/articles/2021-09-17/gm-plans-substantial-shifts-in-supply-chain-as-chip-woes-last
+Bloomberg News. (2021b, November 18). GM will co-develop chips with several producers to secure supply. *Bloomberg*. https://www.bloomberg.com/news/articles/2021-11-18/gm-will-co-develop-chips-with-several-producers-to-secure-supply
+General Motors. (2023, February 9). *GlobalFoundries and GM sign semiconductor supply agreement* [Press release]. https://news.gm.com/home.detail.html/Pages/news/us/en/2023/feb/0209-globalfoundries.html
+Ghemawat, P. (2001). Distance still matters: The hard reality of global expansion. *Harvard Business Review, 79*(8), 137–147.
+Lovallo, D., & Kahneman, D. (2003). Delusions of success: How optimism undermines executives' decisions. *Harvard Business Review, 81*(7), 56–63.

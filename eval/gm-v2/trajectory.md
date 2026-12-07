@@ -4,3 +4,6 @@
 | pass1_cuts | 758 | 1.0222 | 10/40 | 0.031 | 7w) | shapes: antithesis=1, causal_fusion=2 |  numbers only in source : none numbers only in rewrite: none citation keys missing from rewrite: {('Lovallo & Kahneman', '2003'): 2} reference entries: 6 -> 6; identical: True  |
 | pass2_evidence | 813 | 1.0221 | 12/42 | 0.044 | 2 | shapes: antithesis=1, causal_fusion=2 |  numbers only in source : none numbers only in rewrite: ['10', '18'] citation keys missing from rewrite: none reference entries: 6 -> 6; identical: True  |
 | pass3_red | 772 | 1.0487 | 8/41 | 0.049 | 2 | shapes: none |  numbers only in source : none numbers only in rewrite: ['10', '18'] citation keys missing from rewrite: none reference entries: 6 -> 6; identical: True  |
+| pass4_gptzero_phrases | 752 | 1.0475 | 8/43 | 0.02 | 3 | shapes: none |  numbers only in source : none numbers only in rewrite: ['10', '18'] citation keys missing from rewrite: none reference entries: 6 -> 6; identical: True  |
+
+GPTZero (ground truth, read by Devarsh): pass0 = 67%, pass3 = 58.3%. GPTZero phrase flags on pass3: CHIPS and Science Act, optimism bias the tendency, on trust and open, and norms around, shifts in supply, and broke it into, and how specialized, also leaned on, and write down why, still matters for. All ten addressed in pass4.
