@@ -37,6 +37,8 @@ def main():
     ap.add_argument("--pair", default=os.environ.get("HG_PAIR", "small"))
     ap.add_argument("--no-bino", action="store_true", help="lint only (no model download)")
     ap.add_argument("--min-words", type=int, default=150)
+    ap.add_argument("--no-clf", action="store_true", help="skip the Desklib classifier")
+    ap.add_argument("--academic", action="store_true", help="use the academic Desklib variant")
     a = ap.parse_args()
 
     text = extract(a.file)
@@ -52,6 +54,13 @@ def main():
         r = binoculars.analyze(text, a.pair)
         out["binoculars"] = r
         out["verdict"] = r["doc_label"]
+        if not a.no_clf:
+            import classifier
+            c = classifier.analyze(text, "academic" if a.academic else "general")
+            out["classifier"] = c
+            # the learned classifier is the GPTZero family: it decides the verdict when it says AI
+            if c["doc_label"] == "ai":
+                out["verdict"] = "ai"
     else:
         out["verdict"] = "lint-only"
     json.dump(out, open(a.file + ".detect.json", "w"), indent=1)
@@ -63,6 +72,9 @@ def main():
         th = b["thresholds"]
         print(f"  Binoculars ({a.pair}): {b['doc_score']:.3f} -> {b['doc_label'].upper()}  "
               f"(ai < {th['ai']}, human > {th['human']})  red sentences {b['ai_sentences']}/{b['n_sentences']}")
+    if "classifier" in out:
+        c = out["classifier"]
+        print(f"  Desklib P(AI): {c['doc_p_ai']:.3f} -> {c['doc_label'].upper()}  paragraphs flagged {c['ai_paragraphs']}/{c['n_paragraphs']}")
     print(f"  Register lint: short(<=7w) {L['short_sentences_le7']}/{L['sentences']}  "
           f"unanchored paragraphs {L['paragraphs_without_anchor']}/{L['paragraphs']}  "
           f"shapes {L['shape_counts'] or 'none'}  vocab {L['vocab_cluster_hits']}")
