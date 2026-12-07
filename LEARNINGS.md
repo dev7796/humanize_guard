@@ -1,0 +1,72 @@
+# LEARNINGS
+
+What we tried, what each detector did, and the rule we took from it. One entry per finding, dated, with the evidence next to it. Read this before changing the skill or the detectors. Add an entry whenever a real detector result surprises us.
+
+How to add an entry: date, what we did, what moved (numbers), what did not, the rule. No entry without a number.
+
+---
+
+## 2026-12-06 · Regex scanners said Human, GPTZero said 67%
+
+**Did:** humanized the GM paper with the old skills (humanizer, academic-humanizer, humanize-levers). All three mechanical checks green: zero catalog tells, nine-signal score 6/27 "Likely Human", blind reader "leaning person".
+**Result:** GPTZero 67% AI. Ethics paper the same way, 60%.
+**Rule:** A regex or rule scan is a lint, never a verdict. Report it as "lint clean", never as "reads human".
+
+## 2026-12-06 · Growth is the enemy
+
+**Did:** the GM rewrite grew the body 803 -> 1,011 words (+26%) by turning "First, Second, Third" lists into connective prose.
+**Evidence:** celestialdust trajectory on a real essay (GPTZero): 69 -> 75 -> 68 -> **21** -> 56 -> 66. The 47-point drop was the one draft that CUT 500 words and added a quote and three dates. Every polish pass after it raised the score.
+**Rule:** body words must end lower than they started. If a labeled list becomes prose, the prose is shorter than the list.
+
+## 2026-12-06 · Three local detectors, three stories
+
+**Did:** scored 9 texts with Binoculars (small and medium Qwen2.5 pairs) and Desklib (DeBERTa, RAID #1).
+**Result (see eval/calibration.md):**
+- Binoculars: every humanized paper scored slightly MORE machine than its source (GM 1.016 -> 1.004). Known-human GAO 2022 text 0.94, known-AI 1.01 to 1.04. Right direction, weak separation (0.07 to 0.10 on a ratio scale).
+- Desklib: every humanized paper clearly human (0.03 to 0.20), sources 0.45 to 0.80, and the 2022 human GAO report **0.97 AI**. It rewards the moves our skills make (vocabulary, enumeration) and punishes formal register as such.
+- GPTZero 5.0b: 100% on the same text Desklib called 0.025.
+**Rule:** local detectors give direction between two versions of the same text and a target list. None of them gives the verdict. Say so in every report.
+
+## 2026-12-06 · Cuts + evidence moved the proxies and not GPTZero 5.0b
+
+**Did:** passes 1 to 4 on GM: cut 219 words, added 7 sourced specifics (Reuss, 7 chip partners, Parks quote, Schumer quote, two dates), removed every register shape (antithesis, causal fusion, closers, hedge, announced structure), then removed GPTZero's 10 flagged phrases.
+**Result:** Binoculars 0.988 -> 1.049, Desklib flat, register shapes 11 -> 0, GPTZero basic 67 -> 58.3, **GPTZero 5.0b Advanced: 100% AI, high confidence.**
+**Rule:** rewriting by an instruction-tuned model does not pass GPTZero 5.0b, under any rule set, in any number of passes. Stop trying that lever.
+
+## 2026-12-06 · GPTZero's per-sentence labels are attribution, not probabilities
+
+**Evidence:** on pass 3 the TITLE and a section heading were "High AI impact". A title cannot be AI on its own. The most "human" lines were the title-page fields and the four short sentences that survived from Aashna's own source text ("Its parts suppliers did").
+**Rule:** do not patch GPTZero's red sentences one by one; the document-level classifier decided, then spread the blame. Use the list only to see whose sentences survive (hers did, mine did not).
+
+## 2026-12-06 · The author's own sentences pass; mine do not
+
+**Evidence:** same scan. Every sentence GPTZero called most human was written by Aashna in the original draft. Every sentence it called most AI was composed by me, including dense factual ones with cites and dates.
+**Rule:** the strongest humanizing move available is for the author to write the sentences. The tool's job is the fact sheet, the structure check, the APA check, and the score. Not the prose.
+
+## 2026-12-06 · Shape beats vocabulary
+
+**Evidence:** GAO 2022 human text: zero register shapes, 1 short sentence, but 0.97 on Desklib. GM pass 3: zero shapes, still 100% on GPTZero. The old humanizer catalog (26 word-and-phrase patterns) was already clean on the 67% file.
+**Rule:** vocabulary lists are the 2023 layer. Keep rules.py as a lint for shapes, and never expect a vocabulary fix to move a 2026 classifier.
+
+## 2026-12-06 · The "same author twice" problem, stated
+
+**Chain:** instruct model writes -> instruct model "humanizes" -> words change -> per-token predictability under an LLM does not -> classifier trained on instruct output fires.
+**Backing:** arXiv 2605.19516 (base-model text passes GPTZero and Pangram; instruct-model text from the same weights does not). Pangram Aug 2025 eval: all 19 commercial humanizers caught at 90 to 100%.
+**Rule:** any future automated rewrite path must change the AUTHOR of the tokens, not the words. That is the base-model paraphraser experiment (humanizer/base_paraphrase.py), evaluated only with real GPTZero scans.
+
+## Open questions (add an entry when one closes)
+
+1. Does base-model paraphrase (Qwen2.5-1.5B base, few-shot on the author's own paragraphs) move GPTZero 5.0b at all? Needs API scans. First run: pass5_base_r1.
+2. Does the academic Desklib variant track GPTZero 5.0b better than the general one? Untested.
+3. Is there a local proxy that agrees with 5.0b on our corpus? Candidates: Pangram (no API tier found), a RoBERTa detector trained on 2025+ humanized data (tabularisai/ai-text-detection), GPTZero's own API as the only honest answer.
+4. What does a GPTZero scan say about Aashna's untouched original (gm_source)? Never measured. It would tell us the floor for her own writing.
+
+## Sources
+
+- GPTZero, "Perplexity and burstiness" (dropped in 2023): https://gptzero.me/news/perplexity-and-burstiness-what-is-it
+- GPTZero 5.0 paper: https://arxiv.org/abs/2602.13042
+- Base Models Look Human To AI Detectors: https://arxiv.org/abs/2605.19516
+- Binoculars: https://arxiv.org/abs/2401.12070
+- humanize-prose trajectory: https://github.com/celestialdust/humanize-prose/blob/main/skills/humanize-prose/references/trajectory.md
+- Pangram humanizer eval and UChicago BFI WP 2025-116, via https://github.com/amineall/human-writing-skills
+- Liang et al. 2023, non-native essays flagged 61%: via https://github.com/lakshitha-dev/ai-humanizer-skill

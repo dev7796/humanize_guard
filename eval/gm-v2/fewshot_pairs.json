@@ -1,0 +1,10 @@
+[
+  {
+    "formal": "GM began building direct relationships with chipmakers (Bloomberg News, 2021a). On November 18, 2021, GM president Mark Reuss told an investor conference that GM would co-develop chips with seven producers: Qualcomm, STMicroelectronics, TSMC, Renesas, ON Semiconductor, NXP, and Infineon. The plan was to cut the chips GM uses to three families of microcontrollers, reducing the variety it orders by 95% (Bloomberg News, 2021b). In 2023 it signed a long-term agreement with GlobalFoundries, under which the foundry reserves production capacity used only for GM's chip supply (General Motors, 2023).",
+    "student": "GM began building direct relationships with chipmakers and planned to co-develop chips with up to seven producers, including Qualcomm and TSMC. It also set a goal of cutting its chip types to three families, which would reduce the variety it orders by 95% (Bloomberg News, 2021a, 2021b). In 2023, it signed a long-term agreement with GlobalFoundries for production capacity reserved only for GM's chip supply (General Motors, 2023). GM did not build its own chip factories."
+  },
+  {
+    "formal": "Barra said in February that the shortage would be over within the year (Associated Press, 2021). By November, GM expected it to last into the second half of 2022 (Bloomberg News, 2021b). This looks like optimism bias, the tendency of executives to overestimate success and underestimate delays (Lovallo & Kahneman, 2003). Barra's comment about demand suggests the forecasts also leaned on pre-crisis assumptions. This is my reading of public statements.",
+    "student": "Human judgment also shaped GM's experience. In early 2021, GM expected the shortage to be temporary (Associated Press, 2021). By late 2021, its CEO expected it to last into the second half of 2022 (Bloomberg News, 2021b). This pattern can be read as optimism bias (Lovallo & Kahneman, 2003). I cannot know what leaders actually thought, so this is an interpretation, not proof."
+  }
+]
