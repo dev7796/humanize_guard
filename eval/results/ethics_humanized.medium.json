@@ -1,0 +1,647 @@
+{
+ "pair": "medium",
+ "device": "mps",
+ "tokens": 2771,
+ "doc_score": 1.023,
+ "doc_label": "human",
+ "thresholds": {
+  "ai": 0.85,
+  "human": 0.92
+ },
+ "mean_nll": 2.7,
+ "mean_xent": 2.6391,
+ "sentences": [
+  {
+   "score": 1.252,
+   "label": "human",
+   "nll": 2.956,
+   "words": 23,
+   "text": "Recruitment is usually described as four stages, sourcing, screening, interviewing, and selection, and AI tools can now influence each of them (Chen, 2023)."
+  },
+  {
+   "score": 1.448,
+   "label": "human",
+   "nll": 3.472,
+   "words": 27,
+   "text": "The tools are sold to employers on speed, lower cost, and consistency (Chen, 2023), and part of that holds up, since both Chen and Dima et al."
+  },
+  {
+   "score": 1.217,
+   "label": "human",
+   "nll": 2.408,
+   "words": 14,
+   "text": "(2024) find that automating routine recruiting work frees HR staff for more strategic tasks."
+  },
+  {
+   "score": 1.006,
+   "label": "human",
+   "nll": 2.691,
+   "words": 29,
+   "text": "What makes me uneasy about treating hiring like any other process to be optimized is what a hiring decision does to the person on the other side of it."
+  },
+  {
+   "score": 0.855,
+   "label": "uncertain",
+   "nll": 2.374,
+   "words": 13,
+   "text": "A job offer, or the absence of one, determines someone's income and security."
+  },
+  {
+   "score": 1.406,
+   "label": "human",
+   "nll": 3.589,
+   "words": 24,
+   "text": "An error inside a screening model therefore lands on a specific applicant, who, as Chen (2023) notes of black-box systems, may never learn why."
+  },
+  {
+   "score": 0.844,
+   "label": "ai",
+   "nll": 2.504,
+   "words": 20,
+   "text": "In this paper I look at the ethics of AI in HR technology, with recruitment and selection as the focus."
+  },
+  {
+   "score": 0.749,
+   "label": "ai",
+   "nll": 2.633,
+   "words": 15,
+   "text": "My argument is that an employer cannot separate the ethical questions from the business ones."
+  },
+  {
+   "score": 1.172,
+   "label": "human",
+   "nll": 2.54,
+   "words": 36,
+   "text": "Candidates who distrust how an AI hiring system handles their data may decide not to apply at all (Tursunbayeva et al., 2026), and employers, particularly within the European Union, are under mounting regulatory pressure (Haque, 2025)."
+  },
+  {
+   "score": 1.022,
+   "label": "human",
+   "nll": 3.076,
+   "words": 21,
+   "text": "Privacy comes first, then bias, then who is accountable when a model is wrong, then what this does to recruiters' jobs."
+  },
+  {
+   "score": 1.043,
+   "label": "human",
+   "nll": 2.96,
+   "words": 22,
+   "text": "The guidelines at the end come out of those four problems and rest on fairness, accountability, transparency, and respect for human rights."
+  },
+  {
+   "score": 0.74,
+   "label": "ai",
+   "nll": 2.166,
+   "words": 36,
+   "text": "AI recruiting systems run on personal data, and some now evaluate candidates' speech, their facial expressions, and their online activity, which raises questions about consent and about the power imbalance between employer and applicant (Haque, 2025)."
+  },
+  {
+   "score": 1.273,
+   "label": "human",
+   "nll": 2.977,
+   "words": 13,
+   "text": "Hunkenschroer and Kriebitz (2023) approach the same issue from a human rights perspective."
+  },
+  {
+   "score": 1.246,
+   "label": "human",
+   "nll": 3.131,
+   "words": 27,
+   "text": "They identify the access to and storage of private data as one of the points where AI recruiting can come into conflict with rights, dignity among them."
+  },
+  {
+   "score": 0.908,
+   "label": "uncertain",
+   "nll": 3.038,
+   "words": 32,
+   "text": "Reading these two sources together, the practical risk I see is an employer gathering far more than a given role requires and then holding on to it with no clear end date."
+  },
+  {
+   "score": 0.971,
+   "label": "human",
+   "nll": 2.329,
+   "words": 12,
+   "text": "Mishandled data also has a commercial cost, and the Tursunbayeva et al."
+  },
+  {
+   "score": 0.811,
+   "label": "ai",
+   "nll": 2.458,
+   "words": 21,
+   "text": "(2026) findings suggest an employer would not necessarily see it, because the people it loses are the ones who never apply."
+  },
+  {
+   "score": 0.677,
+   "label": "ai",
+   "nll": 1.238,
+   "words": 3,
+   "text": "Tursunbayeva et al."
+  },
+  {
+   "score": 1.289,
+   "label": "human",
+   "nll": 2.814,
+   "words": 15,
+   "text": "(2026) ran a vignette-based survey experiment with business and engineering candidates across two EU countries."
+  },
+  {
+   "score": 1.475,
+   "label": "human",
+   "nll": 4.444,
+   "words": 7,
+   "text": "On its own, AI drew positive views."
+  },
+  {
+   "score": 0.791,
+   "label": "ai",
+   "nll": 2.31,
+   "words": 37,
+   "text": "The picture changed when the AI was described as drawing on the candidates' professional and personal digital data, at which point respondents became more cautious and some said they would not apply to that employer at all."
+  },
+  {
+   "score": 0.953,
+   "label": "human",
+   "nll": 1.591,
+   "words": 33,
+   "text": "Under the General Data Protection Regulation (GDPR), individuals already have a right to an explanation of decisions made by algorithms, and organizations are obliged to carry out data protection impact assessments (Chen, 2023)."
+  },
+  {
+   "score": 0.973,
+   "label": "human",
+   "nll": 1.971,
+   "words": 25,
+   "text": "With the EU AI Act, the GDPR is described as the leading effort anywhere to regulate the responsible use of AI (Tursunbayeva et al., 2026)."
+  },
+  {
+   "score": 1.08,
+   "label": "human",
+   "nll": 3.239,
+   "words": 19,
+   "text": "So an EU employer is not choosing whether to take this seriously, because it already owes that to applicants."
+  },
+  {
+   "score": 0.939,
+   "label": "human",
+   "nll": 2.145,
+   "words": 29,
+   "text": "Algorithmic bias, as Chen (2023) defines it, consists of systematic and repeatable errors that produce unequal outcomes, frequently along lines the law already protects, such as gender and race."
+  },
+  {
+   "score": 0.969,
+   "label": "human",
+   "nll": 2.967,
+   "words": 35,
+   "text": "Chen's review documents bias in recruitment algorithms related to gender, race, color, and even personality, and attributes most of it to partial historical data, compounded by the preferences of the engineers who build the models."
+  },
+  {
+   "score": 0.983,
+   "label": "human",
+   "nll": 3.044,
+   "words": 34,
+   "text": "On Chen's account, a model trained on past hiring decisions treats the profile of the people already hired as the definition of a strong candidate and keeps preferring applicants who resemble the existing workforce."
+  },
+  {
+   "score": 0.88,
+   "label": "uncertain",
+   "nll": 2.116,
+   "words": 35,
+   "text": "The best-known example, and the one Chen (2023) relies on, is Amazon's attempt at a machine learning hiring tool, which the company developed around 2014 and trained largely on r\u00e9sum\u00e9s from its own male employees."
+  },
+  {
+   "score": 0.913,
+   "label": "uncertain",
+   "nll": 2.907,
+   "words": 4,
+   "text": "The tool penalized women."
+  },
+  {
+   "score": 0.731,
+   "label": "ai",
+   "nll": 1.576,
+   "words": 19,
+   "text": "Among other things it downgraded applicants whose r\u00e9sum\u00e9s included the word \"female,\" and Amazon eventually withdrew it (Chen, 2023)."
+  },
+  {
+   "score": 0.944,
+   "label": "human",
+   "nll": 3.058,
+   "words": 31,
+   "text": "Chen is careful to describe the discrimination as inadvertent, and I think that is the most important detail in the case, because an outcome nobody intended still reproduced an existing inequality."
+  },
+  {
+   "score": 0.953,
+   "label": "human",
+   "nll": 2.756,
+   "words": 13,
+   "text": "The costs of this kind of bias fall on several parties at once."
+  },
+  {
+   "score": 1.213,
+   "label": "human",
+   "nll": 3.604,
+   "words": 33,
+   "text": "Candidates from underrepresented groups lose opportunities without learning why, employers lose qualified people and take on legal and reputational risk, and society loses as well, since discrimination lowers overall economic output (Chen, 2023)."
+  },
+  {
+   "score": 1.159,
+   "label": "human",
+   "nll": 2.889,
+   "words": 24,
+   "text": "Whether AI reduces bias or adds to it seems, on my reading of these sources, to depend on how it is designed and governed."
+  },
+  {
+   "score": 1.054,
+   "label": "human",
+   "nll": 3.612,
+   "words": 7,
+   "text": "The studies reviewed by Dima et al."
+  },
+  {
+   "score": 1.053,
+   "label": "human",
+   "nll": 2.542,
+   "words": 42,
+   "text": "(2024) regard AI as a possible way to reduce bias as much as a cause of it, and Haque (2025) argues that measures such as bias detection tools and more diverse training data could make AI reduce the bias in existing patterns."
+  },
+  {
+   "score": 1.137,
+   "label": "human",
+   "nll": 2.504,
+   "words": 15,
+   "text": "Much of the software in this market is a black box, in Chen's (2023) phrase."
+  },
+  {
+   "score": 0.955,
+   "label": "human",
+   "nll": 2.319,
+   "words": 31,
+   "text": "Even the engineers who build these models frequently cannot explain in full how a particular result was reached, so a candidate who is rejected may never be told why (Chen, 2023)."
+  },
+  {
+   "score": 0.935,
+   "label": "human",
+   "nll": 2.455,
+   "words": 38,
+   "text": "Haque (2025) adds that the market is shaped by firms such as LinkedIn, HireVue, and Pymetrics, whose proprietary systems tend not to be transparent, which creates accountability problems for HR professionals and leaves candidates unable to challenge decisions."
+  },
+  {
+   "score": 0.867,
+   "label": "uncertain",
+   "nll": 2.27,
+   "words": 30,
+   "text": "Responsibility is also divided between the vendor who built the model and the employer who uses it, so each can point to the other, which Haque calls a governance deficit."
+  },
+  {
+   "score": 1.171,
+   "label": "human",
+   "nll": 1.872,
+   "words": 7,
+   "text": "Haque (2025) proposes three principles in response."
+  },
+  {
+   "score": 1.057,
+   "label": "human",
+   "nll": 2.678,
+   "words": 22,
+   "text": "Employers should disclose which data a system uses, how its criteria are weighted, and whether a human can override what it recommends."
+  },
+  {
+   "score": 1.061,
+   "label": "human",
+   "nll": 2.121,
+   "words": 10,
+   "text": "Bias audits should be independent of the company being audited."
+  },
+  {
+   "score": 1.489,
+   "label": "human",
+   "nll": 3.153,
+   "words": 14,
+   "text": "Candidates should hold an enforceable right both to an explanation and to an appeal."
+  },
+  {
+   "score": 1.085,
+   "label": "human",
+   "nll": 2.774,
+   "words": 47,
+   "text": "Chen (2023) covers the internal measures some firms have adopted, including ethics committees and Google's model cards, which document an algorithm's strengths and weaknesses, but cautions that self-regulation of this kind carries no binding force and has to be backed by outside oversight such as third-party testing."
+  },
+  {
+   "score": 1.259,
+   "label": "human",
+   "nll": 2.632,
+   "words": 44,
+   "text": "Regulators have so far moved unevenly: the EU AI Act classifies AI hiring as a high-risk technology and subjects it to explainability, accountability, and external auditing requirements, whereas the United States and Australia still have no AI-specific hiring rules of comparable scope (Haque, 2025)."
+  },
+  {
+   "score": 0.703,
+   "label": "ai",
+   "nll": 0.598,
+   "words": 3,
+   "text": "Dima et al."
+  },
+  {
+   "score": 1.085,
+   "label": "human",
+   "nll": 2.634,
+   "words": 33,
+   "text": "(2024) give a further reason to keep a person in the decision-making loop that has nothing to do with regulation: distrust of AI in sensitive areas such as HR has not gone away."
+  },
+  {
+   "score": 1.005,
+   "label": "human",
+   "nll": 3.505,
+   "words": 15,
+   "text": "After the candidates, the people most directly exposed to these tools are the recruiters themselves."
+  },
+  {
+   "score": 0.795,
+   "label": "ai",
+   "nll": 1.733,
+   "words": 11,
+   "text": "In a scoping review of 43 peer-reviewed studies, Dima et al."
+  },
+  {
+   "score": 0.862,
+   "label": "uncertain",
+   "nll": 1.849,
+   "words": 20,
+   "text": "(2024) found that AI is able to take over repetitive work such as filtering r\u00e9sum\u00e9s, ranking candidates, and scheduling interviews."
+  },
+  {
+   "score": 0.907,
+   "label": "uncertain",
+   "nll": 3.069,
+   "words": 25,
+   "text": "They list the possible replacement of recruiters among the challenges and note that HR professionals who fear for their jobs may resist adopting the technology."
+  },
+  {
+   "score": 0.969,
+   "label": "human",
+   "nll": 2.863,
+   "words": 34,
+   "text": "The studies they reviewed also describe intelligent machines as competitors for jobs, treat retraining as a condition of staying employable, and report that retraining is harder for older workers than for those under 30."
+  },
+  {
+   "score": 1.26,
+   "label": "human",
+   "nll": 4.085,
+   "words": 22,
+   "text": "That detail worried me more than the headline about displacement, since it means the adjustment will fall unevenly within an HR department."
+  },
+  {
+   "score": 1.104,
+   "label": "human",
+   "nll": 2.299,
+   "words": 19,
+   "text": "Dima et al. nonetheless conclude that AI, balanced with human involvement, can complement HR work instead of replacing it."
+  },
+  {
+   "score": 1.022,
+   "label": "human",
+   "nll": 2.05,
+   "words": 9,
+   "text": "Haque (2025) locates the main societal risk in inequality."
+  },
+  {
+   "score": 1.189,
+   "label": "human",
+   "nll": 3.198,
+   "words": 13,
+   "text": "Opaque algorithmic classifications can deepen socio-economic inequities by reducing candidates to data points."
+  },
+  {
+   "score": 1.105,
+   "label": "human",
+   "nll": 2.473,
+   "words": 50,
+   "text": "Predictive hiring in particular may screen people out for reasons such as an unstable employment record or a career that did not follow a straight line, neither of which necessarily says anything about how they would perform in the job, and marginalized groups carry most of that cost (Haque, 2025)."
+  },
+  {
+   "score": 0.973,
+   "label": "human",
+   "nll": 3.011,
+   "words": 25,
+   "text": "Haque's most extreme scenario has algorithmic control extending from hiring into monitoring, promotion, and termination, with power concentrated in a small number of proprietary systems."
+  },
+  {
+   "score": 1.035,
+   "label": "human",
+   "nll": 3.032,
+   "words": 35,
+   "text": "Hunkenschroer and Kriebitz (2023), after working through AI recruiting from a human rights perspective, conclude that a complete ethical condemnation of it is not justified, because the technology does not inherently conflict with human rights."
+  },
+  {
+   "score": 1.108,
+   "label": "human",
+   "nll": 3.776,
+   "words": 15,
+   "text": "I find that persuasive, so the guidelines below concern how an organization uses these systems."
+  },
+  {
+   "score": 1.19,
+   "label": "human",
+   "nll": 3.013,
+   "words": 17,
+   "text": "In drafting them I have tried to hold three ethical lenses in view at the same time."
+  },
+  {
+   "score": 1.227,
+   "label": "human",
+   "nll": 2.671,
+   "words": 20,
+   "text": "The duty-based view treats candidates as people with dignity, which answers Haque's (2025) warning about reducing them to data points."
+  },
+  {
+   "score": 1.164,
+   "label": "human",
+   "nll": 3.64,
+   "words": 29,
+   "text": "The utilitarian view weighs the efficiency gains against the harm to the groups that bear the cost, and the justice-based view asks whether the least advantaged applicants are protected."
+  },
+  {
+   "score": 1.107,
+   "label": "human",
+   "nll": 3.387,
+   "words": 39,
+   "text": "Before a system is switched on, the data question needs settling: collect only what the job requires, complete a data protection impact assessment before launch, and tell candidates what is being gathered and how long it will be kept."
+  },
+  {
+   "score": 0.976,
+   "label": "human",
+   "nll": 2.346,
+   "words": 33,
+   "text": "Inferences based on facial analysis, voice, or social media should be avoided unless there is a clear justification for them and the candidate has consented (Chen, 2023; Haque, 2025; Tursunbayeva et al., 2026)."
+  },
+  {
+   "score": 1.076,
+   "label": "human",
+   "nll": 3.289,
+   "words": 23,
+   "text": "The Amazon case is the argument for testing bias continuously, since historical data that went unexamined produced a tool that discriminated (Chen, 2023)."
+  },
+  {
+   "score": 0.93,
+   "label": "human",
+   "nll": 1.999,
+   "words": 34,
+   "text": "Outcomes should be compared across gender, race, and other groups both before and after deployment, training data should be made more representative, and the teams building the models should themselves be diverse (Chen, 2023)."
+  },
+  {
+   "score": 0.867,
+   "label": "uncertain",
+   "nll": 2.06,
+   "words": 32,
+   "text": "Alongside the audits, a person should hold final authority over every hiring decision, and candidates should be able to request an explanation and a human review (Dima et al., 2024; Haque, 2025)."
+  },
+  {
+   "score": 1.023,
+   "label": "human",
+   "nll": 3.265,
+   "words": 28,
+   "text": "Of all the guidelines here, this is the one I would least want treated as optional, since it is what lets a rejected applicant invoke the justice-based standard."
+  },
+  {
+   "score": 1.003,
+   "label": "human",
+   "nll": 2.03,
+   "words": 24,
+   "text": "Candidates should be told when AI is involved in assessing them, which data it looks at, and how its criteria are weighted (Haque, 2025)."
+  },
+  {
+   "score": 1.026,
+   "label": "human",
+   "nll": 3.556,
+   "words": 17,
+   "text": "Accountability then needs more than one layer, because of the split between vendor and employer described earlier."
+  },
+  {
+   "score": 1.063,
+   "label": "human",
+   "nll": 2.324,
+   "words": 34,
+   "text": "An internal ethics committee, documentation such as model cards, independent third-party audits, and vendor contracts that make the supplier answerable for discriminatory outcomes each cover a gap the others leave (Chen, 2023; Haque, 2025)."
+  },
+  {
+   "score": 0.903,
+   "label": "uncertain",
+   "nll": 2.35,
+   "words": 23,
+   "text": "Where no AI-specific hiring rules exist, as in the United States and Australia (Haque, 2025), these measures depend on the employer choosing them."
+  },
+  {
+   "score": 1.058,
+   "label": "human",
+   "nll": 4.031,
+   "words": 7,
+   "text": "The sixth guideline concerns HR staff themselves."
+  },
+  {
+   "score": 1.358,
+   "label": "human",
+   "nll": 3.515,
+   "words": 7,
+   "text": "Given the retraining gap Dima et al."
+  },
+  {
+   "score": 1.03,
+   "label": "human",
+   "nll": 2.548,
+   "words": 15,
+   "text": "(2024) report for older workers, it has to work for more than the youngest staff."
+  },
+  {
+   "score": 1.14,
+   "label": "human",
+   "nll": 2.94,
+   "words": 51,
+   "text": "That means reskilling toward the more strategic work that automation is supposed to free up, communicating early enough that the fear of replacement does not harden into resistance, and assessing the human rights impact before AI is extended into any new HR decision (Dima et al., 2024; Hunkenschroer & Kriebitz, 2023)."
+  },
+  {
+   "score": 0.771,
+   "label": "ai",
+   "nll": 1.586,
+   "words": 30,
+   "text": "I agree with Hunkenschroer and Kriebitz (2023) that the technology itself does not inherently conflict with human rights, so this is not a case against AI in hiring as such."
+  },
+  {
+   "score": 0.89,
+   "label": "uncertain",
+   "nll": 1.629,
+   "words": 30,
+   "text": "Automation does give HR staff more time for the parts of the job that need judgment (Chen, 2023; Dima et al., 2024), and that part is hard to argue with."
+  },
+  {
+   "score": 1.447,
+   "label": "human",
+   "nll": 3.944,
+   "words": 11,
+   "text": "None of the sources suggest these benefits arrive on their own."
+  },
+  {
+   "score": 0.886,
+   "label": "uncertain",
+   "nll": 2.501,
+   "words": 17,
+   "text": "The Amazon tool discriminated without anyone intending it to, and the candidates in the Tursunbayeva et al."
+  },
+  {
+   "score": 1.194,
+   "label": "human",
+   "nll": 2.129,
+   "words": 13,
+   "text": "(2026) experiment pulled back as soon as their personal data entered the picture."
+  },
+  {
+   "score": 0.933,
+   "label": "human",
+   "nll": 2.435,
+   "words": 18,
+   "text": "The arrangement between vendors and employers that Haque (2025) describes leaves nobody answerable when a system is wrong."
+  },
+  {
+   "score": 0.808,
+   "label": "ai",
+   "nll": 2.716,
+   "words": 35,
+   "text": "The guidelines in the previous section answer those failures by keeping a person responsible for the decision, letting the candidate see and contest its basis, and limiting the data collected to what the job requires."
+  },
+  {
+   "score": 0.813,
+   "label": "ai",
+   "nll": 2.744,
+   "words": 16,
+   "text": "Much of the literature I relied on is recent, and some of it is still settling."
+  },
+  {
+   "score": 1.242,
+   "label": "human",
+   "nll": 2.68,
+   "words": 19,
+   "text": "Haque's article is an advance online publication, and the Tursunbayeva et al. study covers candidates in two EU countries."
+  },
+  {
+   "score": 0.715,
+   "label": "ai",
+   "nll": 2.961,
+   "words": 16,
+   "text": "What I expect to hold is the connection between the ethical argument and the practical one."
+  },
+  {
+   "score": 1.3,
+   "label": "human",
+   "nll": 1.132,
+   "words": 5,
+   "text": "On the Tursunbayeva et al."
+  },
+  {
+   "score": 0.876,
+   "label": "uncertain",
+   "nll": 2.4,
+   "words": 23,
+   "text": "(2026) evidence, an employer that collects less data and keeps a person responsible for the decision keeps more of its applicants as well."
+  }
+ ],
+ "ai_sentences": 13,
+ "n_sentences": 90
+}

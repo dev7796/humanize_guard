@@ -1,0 +1,465 @@
+{
+ "pair": "small",
+ "device": "mps",
+ "tokens": 1573,
+ "doc_score": 1.0156,
+ "doc_label": "human",
+ "thresholds": {
+  "ai": 0.85,
+  "human": 0.95
+ },
+ "mean_nll": 2.6181,
+ "mean_xent": 2.5778,
+ "sentences": [
+  {
+   "score": 1.161,
+   "label": "human",
+   "nll": 3.115,
+   "words": 52,
+   "text": "**Global Supply Chain Disruptions: How General Motors Rethought \"Make or Buy\"** Aashna Sheth Westcliff University MGT605: Managerial Decision Making Tatiana Andriienko-Genin 22 November, 2026 **Global Supply Chain Disruptions: How General Motors Rethought \"Make or Buy\"** General Motors (GM) shows what happens when a multinational has to rethink \"make or buy\" under pressure."
+  },
+  {
+   "score": 0.961,
+   "label": "human",
+   "nll": 2.696,
+   "words": 20,
+   "text": "Before the pandemic, GM generally did not buy computer chips directly from chipmakers, because its suppliers did (Bloomberg News, 2021a)."
+  },
+  {
+   "score": 1.322,
+   "label": "human",
+   "nll": 3.072,
+   "words": 7,
+   "text": "That setup worked while supply was steady."
+  },
+  {
+   "score": 1.41,
+   "label": "human",
+   "nll": 3.917,
+   "words": 14,
+   "text": "When supply broke, GM had little visibility into a part its vehicles depend on."
+  },
+  {
+   "score": 0.814,
+   "label": "ai",
+   "nll": 2.015,
+   "words": 42,
+   "text": "In early 2021, GM warned that the global chip shortage would cut its earnings by \\$1.5 billion to \\$2 billion that year, and CEO Mary Barra said the company would not lose production of its full-size trucks and SUVs (Associated Press, 2021)."
+  },
+  {
+   "score": 0.956,
+   "label": "human",
+   "nll": 1.935,
+   "words": 7,
+   "text": "The shortage lasted much longer than that."
+  },
+  {
+   "score": 0.992,
+   "label": "human",
+   "nll": 1.943,
+   "words": 25,
+   "text": "By the third quarter, GM's sales had fallen 33%, and profits were almost half of the year before because of lost production (Bloomberg News, 2021b)."
+  },
+  {
+   "score": 0.977,
+   "label": "human",
+   "nll": 1.826,
+   "words": 14,
+   "text": "Barra later said GM \"didn't estimate demand right at the beginning\" (Bloomberg News, 2021a)."
+  },
+  {
+   "score": 1.042,
+   "label": "human",
+   "nll": 4.372,
+   "words": 12,
+   "text": "The lesson was that a routine purchase had become a critical dependency."
+  },
+  {
+   "score": 0.987,
+   "label": "human",
+   "nll": 3.037,
+   "words": 21,
+   "text": "GM began building direct relationships with chipmakers and planned to co-develop chips with up to seven producers, including Qualcomm and TSMC."
+  },
+  {
+   "score": 0.951,
+   "label": "human",
+   "nll": 2.06,
+   "words": 26,
+   "text": "It also set a goal of cutting its chip types to three families, which would reduce the variety it orders by 95% (Bloomberg News, 2021a, 2021b)."
+  },
+  {
+   "score": 1.184,
+   "label": "human",
+   "nll": 2.103,
+   "words": 21,
+   "text": "In 2023, it signed a long-term agreement with GlobalFoundries for production capacity reserved only for GM's chip supply (General Motors, 2023)."
+  },
+  {
+   "score": 0.58,
+   "label": "ai",
+   "nll": 1.965,
+   "words": 8,
+   "text": "GM did not build its own chip factories."
+  },
+  {
+   "score": 0.793,
+   "label": "ai",
+   "nll": 2.493,
+   "words": 9,
+   "text": "It chose a middle path between making and buying."
+  },
+  {
+   "score": 0.963,
+   "label": "human",
+   "nll": 2.992,
+   "words": 5,
+   "text": "Managers should weigh several factors."
+  },
+  {
+   "score": 1.107,
+   "label": "human",
+   "nll": 3.494,
+   "words": 3,
+   "text": "First, transaction costs."
+  },
+  {
+   "score": 1.053,
+   "label": "human",
+   "nll": 3.305,
+   "words": 25,
+   "text": "Relying on outside suppliers gets riskier when a part is highly specialized and conditions are uncertain, because switching suppliers is hard and surprises are costly."
+  },
+  {
+   "score": 1.21,
+   "label": "human",
+   "nll": 4.336,
+   "words": 4,
+   "text": "Chips now fit both."
+  },
+  {
+   "score": 0.993,
+   "label": "human",
+   "nll": 2.297,
+   "words": 21,
+   "text": "Vehicles are becoming technology platforms, and GM expects its chip needs to more than double over several years (General Motors, 2023)."
+  },
+  {
+   "score": 0.941,
+   "label": "uncertain",
+   "nll": 2.101,
+   "words": 3,
+   "text": "Second, strategic importance."
+  },
+  {
+   "score": 0.964,
+   "label": "human",
+   "nll": 3.171,
+   "words": 13,
+   "text": "A part that sets a product apart deserves more control than a commodity."
+  },
+  {
+   "score": 1.033,
+   "label": "human",
+   "nll": 3.414,
+   "words": 4,
+   "text": "Third, cost and capability."
+  },
+  {
+   "score": 0.946,
+   "label": "uncertain",
+   "nll": 3.046,
+   "words": 27,
+   "text": "Owning more can lower dependence and give a firm more power in its market, but it takes heavy investment and specialized skills, and it gives up flexibility."
+  },
+  {
+   "score": 1.17,
+   "label": "human",
+   "nll": 3.588,
+   "words": 17,
+   "text": "An automaker is not built to run chip factories, so partnership made more sense than full integration."
+  },
+  {
+   "score": 0.948,
+   "label": "uncertain",
+   "nll": 2.861,
+   "words": 3,
+   "text": "Fourth, supplier power."
+  },
+  {
+   "score": 0.855,
+   "label": "uncertain",
+   "nll": 2.666,
+   "words": 12,
+   "text": "When a few suppliers control a critical input, the buyer is exposed."
+  },
+  {
+   "score": 1.373,
+   "label": "human",
+   "nll": 4.348,
+   "words": 6,
+   "text": "Differences across regions shape these choices."
+  },
+  {
+   "score": 1.167,
+   "label": "human",
+   "nll": 4.006,
+   "words": 19,
+   "text": "Ghemawat (2001) splits distance into cultural, administrative or political, geographic, and economic parts, and each one showed up here."
+  },
+  {
+   "score": 0.915,
+   "label": "uncertain",
+   "nll": 3.607,
+   "words": 8,
+   "text": "Politically, governments can change where supply gets built."
+  },
+  {
+   "score": 0.779,
+   "label": "ai",
+   "nll": 2.422,
+   "words": 18,
+   "text": "GM's 2023 agreement will produce chips in upstate New York, and the announcement was tied to the U.S."
+  },
+  {
+   "score": 0.742,
+   "label": "ai",
+   "nll": 1.664,
+   "words": 13,
+   "text": "CHIPS and Science Act, which encourages chip production at home (General Motors, 2023)."
+  },
+  {
+   "score": 0.91,
+   "label": "uncertain",
+   "nll": 2.183,
+   "words": 33,
+   "text": "Geographically, COVID-19 outbreaks in Southeast Asia limited vehicle production in 2021 (Bloomberg News, 2021a), which shows how a local shutdown becomes a global problem when a key part depends on a few regions."
+  },
+  {
+   "score": 0.931,
+   "label": "uncertain",
+   "nll": 2.789,
+   "words": 20,
+   "text": "Economically, costs, currencies, and wages differ by region, so moving supply closer to home can lower risk but raise cost."
+  },
+  {
+   "score": 1.078,
+   "label": "human",
+   "nll": 3.49,
+   "words": 19,
+   "text": "Culturally, direct long-term partnerships need trust and open information sharing, and norms around contracts and negotiation differ across countries."
+  },
+  {
+   "score": 0.897,
+   "label": "uncertain",
+   "nll": 2.392,
+   "words": 19,
+   "text": "Because these differences vary from place to place, GM cannot assume one approach will work the same way everywhere."
+  },
+  {
+   "score": 1.16,
+   "label": "human",
+   "nll": 2.425,
+   "words": 6,
+   "text": "Human judgment also shaped GM's experience."
+  },
+  {
+   "score": 0.733,
+   "label": "ai",
+   "nll": 1.018,
+   "words": 13,
+   "text": "In early 2021, GM expected the shortage to be temporary (Associated Press, 2021)."
+  },
+  {
+   "score": 0.83,
+   "label": "ai",
+   "nll": 0.981,
+   "words": 18,
+   "text": "By late 2021, its CEO expected it to last into the second half of 2022 (Bloomberg News, 2021b)."
+  },
+  {
+   "score": 1.117,
+   "label": "human",
+   "nll": 2.887,
+   "words": 22,
+   "text": "This pattern can be read as optimism bias, the tendency of executives to overestimate success and underestimate delays (Lovallo & Kahneman, 2003)."
+  },
+  {
+   "score": 1.201,
+   "label": "human",
+   "nll": 4.072,
+   "words": 11,
+   "text": "Barra's comment about demand suggests forecasts also leaned on pre-crisis assumptions."
+  },
+  {
+   "score": 0.928,
+   "label": "uncertain",
+   "nll": 3.093,
+   "words": 14,
+   "text": "I cannot know what leaders actually thought, so this is an interpretation, not proof."
+  },
+  {
+   "score": 1.277,
+   "label": "human",
+   "nll": 5.944,
+   "words": 10,
+   "text": "Still, it shows why decision models need checks against bias."
+  },
+  {
+   "score": 1.18,
+   "label": "human",
+   "nll": 5.385,
+   "words": 8,
+   "text": "Four tools would help executives facing similar challenges."
+  },
+  {
+   "score": 1.389,
+   "label": "human",
+   "nll": 4.488,
+   "words": 30,
+   "text": "First, use transaction cost logic to sort parts by how critical and specialized they are, then partner closely or bring in-house the few that matter most and outsource simple parts."
+  },
+  {
+   "score": 0.858,
+   "label": "uncertain",
+   "nll": 2.954,
+   "words": 18,
+   "text": "Second, use scenario planning, a method that tests a decision against several possible futures instead of one forecast."
+  },
+  {
+   "score": 1.243,
+   "label": "human",
+   "nll": 4.253,
+   "words": 15,
+   "text": "Examples include a long shortage, a jump in electric vehicle demand, or new trade limits."
+  },
+  {
+   "score": 1.038,
+   "label": "human",
+   "nll": 3.363,
+   "words": 17,
+   "text": "Third, apply the CAGE framework to compare regions before choosing where to source or build (Ghemawat, 2001)."
+  },
+  {
+   "score": 0.755,
+   "label": "ai",
+   "nll": 2.471,
+   "words": 6,
+   "text": "Fourth, build in checks against bias."
+  },
+  {
+   "score": 0.961,
+   "label": "human",
+   "nll": 3.194,
+   "words": 33,
+   "text": "Ask for an outside view by comparing the plan to how similar disruptions played out elsewhere (Lovallo & Kahneman, 2003), and ask the team to imagine the plan has failed and explain why."
+  },
+  {
+   "score": 0.762,
+   "label": "ai",
+   "nll": 2.802,
+   "words": 12,
+   "text": "GM's story shows that \"make or buy\" is not a one-time choice."
+  },
+  {
+   "score": 0.701,
+   "label": "ai",
+   "nll": 2.152,
+   "words": 13,
+   "text": "It is a set of decisions that should be revisited as risks change."
+  },
+  {
+   "score": 0.792,
+   "label": "ai",
+   "nll": 2.862,
+   "words": 25,
+   "text": "Companies that sort parts by importance, plan for several futures, and guard against overconfidence will be better prepared for the next disruption. **References** Associated Press."
+  },
+  {
+   "score": 0.959,
+   "label": "human",
+   "nll": 0.973,
+   "words": 3,
+   "text": "(2021, February 10)."
+  },
+  {
+   "score": 0.898,
+   "label": "uncertain",
+   "nll": 1.762,
+   "words": 16,
+   "text": "GM 2020 profit drops, but it makes \\$6.43B despite pandemic. *The Washington Times*. https://www.washingtontimes.com/news/2021/feb/10/gm-2020-profit-drops-but-it-makes-643b-despite-pan/ Bloomberg News."
+  },
+  {
+   "score": 1.634,
+   "label": "human",
+   "nll": 1.393,
+   "words": 3,
+   "text": "(2021a, September 17)."
+  },
+  {
+   "score": 0.911,
+   "label": "uncertain",
+   "nll": 1.166,
+   "words": 15,
+   "text": "GM plans \"substantial shifts\" in supply chain as chip woes last. *Bloomberg*. https://www.bloomberg.com/news/articles/2021-09-17/gm-plans-substantial-shifts-in-supply-chain-as-chip-woes-last Bloomberg News."
+  },
+  {
+   "score": 0.873,
+   "label": "uncertain",
+   "nll": 0.589,
+   "words": 3,
+   "text": "(2021b, November 18)."
+  },
+  {
+   "score": 0.941,
+   "label": "uncertain",
+   "nll": 1.063,
+   "words": 14,
+   "text": "GM will co-develop chips with several producers to secure supply. *Bloomberg*. https://www.bloomberg.com/news/articles/2021-11-18/gm-will-co-develop-chips-with-several-producers-to-secure-supply General Motors."
+  },
+  {
+   "score": 1.165,
+   "label": "human",
+   "nll": 2.678,
+   "words": 15,
+   "text": "(2023, February 9). *GlobalFoundries and GM sign semiconductor supply agreement* \\[Press release\\]. https://news.gm.com/home.detail.html/Pages/news/us/en/2023/feb/0209-globalfoundries.html Ghemawat, P."
+  },
+  {
+   "score": 1.164,
+   "label": "human",
+   "nll": 2.332,
+   "words": 1,
+   "text": "(2001)."
+  },
+  {
+   "score": 1.068,
+   "label": "human",
+   "nll": 2.245,
+   "words": 14,
+   "text": "Distance still matters: The hard reality of global expansion. *Harvard Business Review, 79*(8), 137--147."
+  },
+  {
+   "score": 0.744,
+   "label": "ai",
+   "nll": 0.307,
+   "words": 5,
+   "text": "Lovallo, D., & Kahneman, D."
+  },
+  {
+   "score": 1.005,
+   "label": "human",
+   "nll": 1.404,
+   "words": 1,
+   "text": "(2003)."
+  },
+  {
+   "score": 0.838,
+   "label": "ai",
+   "nll": 1.428,
+   "words": 13,
+   "text": "Delusions of success: How optimism undermines executives' decisions. *Harvard Business Review, 81*(7), 56--63."
+  }
+ ],
+ "ai_sentences": 13,
+ "n_sentences": 64
+}

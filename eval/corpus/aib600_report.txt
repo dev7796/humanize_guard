@@ -1,0 +1,81 @@
+
+
+An online retailer approves card payments without ever seeing the card, and weeks after shipping the goods it may learn that the real cardholder never placed the order. This report plans an artificial intelligence project for a mid-sized U.S. online retailer that accepts card payments on its own website and absorbs those reversals as a cost of doing business. The retailer is a planning scenario: the figures that describe the problem come from industry and research sources, and the retailer's own baseline is the plan's first deliverable.
+
+Payment card fraud losses worldwide were $33.41 billion in 2024 on $51.920 trillion of card volume (The Nilson Report, 2026). They are concentrated where this retailer operates: the United States, with 26.31% of global card volume, accounted for 41.87% of global fraud losses, a gap the same report attributes largely to online purchases. Losses are projected to reach $41.06 billion by 2030.
+
+Identifying credit fraud in real time appears among the standard applications of what Davenport and Ronanki (2018) call cognitive insight, the use of algorithms to find patterns in large volumes of data. Their study of 152 projects found that this kind of incremental, process-level work succeeds more often than ambitious transformation programs. This report lays out such a project: the problem, the AI methods that fit it, an implementation plan, and the measures of success.
+
+
+
+Card-not-present fraud is the use of stolen card details to buy goods online. When the cardholder disputes the charge, the issuing bank returns the money to the cardholder and charges it back to the merchant, who has already lost the inventory and paid the shipping. The industry-wide loss rate was 6.43 cents for every $100 of card volume in 2024, down from 6.58 cents the year before, an improvement the Nilson Report credits to AI-based models alongside chips, PINs, tokenization, and encryption (The Nilson Report, 2026).
+
+Hand-written rules struggle with this problem because of three properties of the data. Fraud is rare relative to genuine orders. Fraud patterns change, because customer habits drift and fraudsters adapt as soon as a defense works. And the truth arrives late: only a small share of orders can be checked by an investigator the day they occur, and the rest stay unlabeled until a customer complains or enough time passes that the order is assumed genuine. These three conditions, class imbalance, concept drift, and verification latency, are documented in a real stream of more than 75 million e-commerce card transactions collected over three years (Dal Pozzolo et al., 2018).
+
+
+Chargebacks are the direct cost: the goods are gone, the shipping is paid, and the revenue is reversed. The indirect cost is easier to miss: every defense against fraud also blocks some real customers. A rule that declines orders shipping to an address other than the billing address stops some thieves and also stops a parent sending a gift to a student, who may then buy from a competitor. So the retailer manages two error rates at once, fraud that gets through and good orders turned away, and tightening rules to reduce one raises the other.
+
+The review team is the other cost: suspicious orders go to a small group of analysts who can inspect only a fixed number of cases per day. Dal Pozzolo et al. (2018) describe this as the central operating constraint of a real fraud detection system: investigators work through a limited daily budget of alerts, so the value of a model is how many of the alerts it raises turn out to be fraud. That count is per card, because several fraudulent transactions on one card are a single case for the analyst.
+
+
+For this scenario the retailer is assumed to run address and card-verification checks from the payment processor, velocity limits, and hand-written rules maintained by the review team. Rules do not learn, so the share of fraud that gets through rises between updates as patterns shift. Rules do not rank, so the review queue is a flat list and the team cannot work the riskiest cases first. And each new rule added after an incident declines a little more legitimate business. In traditional finance, where data is harder to obtain, fraud detection has relied on statistical models and classical machine learning such as random forests, and the field is moving toward unsupervised and semi-supervised methods because labeled fraud is scarce (Luo et al., 2024).
+
+
+
+A supervised machine learning classifier that scores every order at checkout, built on tree-based ensembles, is the core of the proposal. Tree-based models performed well across the fraud detection tasks surveyed by Luo et al. (2024), especially when data is limited, and several of the strongest results they report use gradient-boosted trees: a LightGBM model detecting honeypot contracts at 0.993 precision and 0.890 recall, and an XGBoost model detecting rug pulls at 0.990 F1. Dal Pozzolo et al. (2018) chose random forests because several prior studies had found them the best performer on card transactions.
+
+A classifier alone does not address drift or late labels. For that the plan borrows a learning strategy from the same authors. The system receives two kinds of labels, the small set of recent cases that analysts verified today and the large set of older transactions whose labels arrived weeks later through disputes; separate models are trained on each and their predictions combined. In their experiments on the real transaction stream the split was effective because the two label sources carry different information (Dal Pozzolo et al., 2018).
+
+Fraud rings can share devices, addresses, and payment instruments across many accounts, and a transaction-level model cannot see that structure. A graph-based layer is therefore proposed for the final phase. Graph methods gain prominence in mature, data-rich settings where relationships among many entities carry the signal, with graph neural network embeddings reaching 0.916 AUC on a money laundering dataset (Luo et al., 2024). This component waits until the classifier is stable.
+
+Generative AI will also help the delivery team, for code completion, test generation, and documentation, the uses that Bahi et al. (2024) identify as productivity gains for agile teams. The same review warns that outputs from one prompt vary from run to run and that teams must evaluate generated material rigorously, so generated code is reviewed like any other code.
+
+
+Machine learning fits because the task is to predict, at volume, which orders are fraudulent. A model trained on the retailer's order history weights many weak patterns at once. It ranks, which turns a flat review queue into a prioritized one, and it retrains. Because the output is a score, the business sets the threshold and can trade fraud caught against good orders declined with a dial instead of a rule rewrite. The approach matches the advice that came out of a survey of 250 executives and 152 projects: take the incremental path, augment the people already doing the work, and start with a process that has clear data and a clear outcome (Davenport & Ronanki, 2018), which fraud review has.
+
+
+The closest published analogue is the system Dal Pozzolo et al. (2018) built with the payment processor Worldline on the three-year transaction stream already mentioned. Their contribution was a realistic description of the operating conditions, the daily alert budget, the delayed labels, and the analyst feedback loop, with a learning strategy shaped to them; that is the design this plan follows. The decentralized finance work surveyed by Luo et al. (2024) is a different domain, but it offers evidence on which model families perform best at which stage of a project's life.
+
+
+
+Scope runs from checkout scoring on the retailer's website through the analyst review queue and ends with the graph layer in production. Account takeover and return abuse are out of scope and would be follow-on projects on the same data platform. The plan runs 36 weeks in six phases, shown in Table 1, and follows the four-phase shape of the Quality Implementation Framework that Nilsen et al. (2023) adapted for AI in health care: consider the setting first, build the structure to implement, support the people once it is live, and learn from the result. Ten of that framework's fourteen steps come before anything is deployed, and this plan likewise puts most of its weeks before any order is acted on.
+
+
+
+Four kinds of data the retailer already holds feed the model. Order and payment records give the amount, time, items, card type, and the processor's verification results. Customer and session records give account age, device signals, addresses, and order history. Dispute records from the processor supply the delayed fraud labels, and review-team decisions supply the fast ones. Personal data stays inside the retailer's environment, limited to the fields the model needs.
+
+Preparation means joining these on a stable order key and deriving features such as the number of orders on a card in the past 24 hours. It also means attaching to each order the label as it was known at the time, so that training never uses a label that was not yet available when the order was scored. Most of the published literature ignores this timing (Dal Pozzolo et al., 2018).
+
+
+Development starts with a gradient-boosted tree model trained on the 24-month history. Class imbalance is handled with class weights and undersampling of genuine orders, and every candidate is tested on months it was not trained on so that drift shows up during evaluation, before production. Evaluation follows the way the review team works: the primary offline metric is the precision of the top alerts per day at the team's real capacity, counted per card (Dal Pozzolo et al., 2018).
+
+The two-label ensemble is added once the baseline model is stable. Testing then moves to shadow mode, where the model scores live orders without acting, so its alerts can be compared against what the rules caught and what disputes later revealed.
+
+
+Scoring sits behind the checkout service as a call that returns a risk score and the top contributing features within a fixed time budget. If the call fails or times out, checkout falls back to the current rules, so a model outage never blocks sales. Scores above the hold threshold route the order to the review queue, now sorted by score, and the analyst's decision writes back as a fresh label.
+
+Retraining runs on a schedule. The job publishes a candidate model and promotes it only when it beats the current model on the holdout period.
+
+
+Cocreation, with practitioners, managers, and developers shaping the implementation together, is the guiding principle in Nilsen et al. (2023), and this plan follows it. The executive sponsor is the head of e-commerce, who owns the trade-off between fraud losses and declined sales. The fraud review team lead is the product owner; the analysts are the model's first users and its label source, and they join the design workshops from week one. A data engineer and two machine learning engineers build the platform and the models, and a software engineer integrates scoring into checkout. Finance validates the baseline, and customer service is consulted on how held orders are communicated. The project manager runs two-week agile sprints, with generative AI used for estimation drafts and documentation and checked by the team (Bahi et al., 2024).
+
+
+Declining too many good customers is the largest risk. It is managed by shadow mode, by the pilot slice, and by making the threshold a business decision owned by the sponsor and reviewed monthly against both error rates. Drift is managed by scheduled retraining, a monitor on the live score distribution, and the two-label strategy that keeps recent analyst feedback in the model. Privacy risk is managed by field minimization and by keeping all training inside the retailer's secured environment. Resistance from the review team is addressed through cocreation (Nilsen et al., 2023), by giving the analysts visible influence over the design and positioning the model as a queue sorter that saves their time. A model outage is handled by the fallback to rules. The remaining risk is scope; the ambitious projects in the Davenport and Ronanki (2018) sample failed more often than the modest ones, which is why the graph layer waits until phase 6.
+
+
+
+All targets below are relative to the phase 1 baseline and will be fixed when it is known. The project proposes a reduction of at least 25% in fraud chargeback dollars in the six months after full rollout compared with the six months before the pilot, with the decline rate for orders later shown to be genuine held at or below its current level. On the operational side, the target is that at least half of the orders in the daily review queue turn out to be fraud, measured as card-level precision at the team's actual daily capacity (Dal Pozzolo et al., 2018). The review team's handling time per case is expected to fall once the queue is ranked. Finance will track net benefit as avoided fraud losses plus recovered sales minus the project's run cost, reported quarterly. The industry rate of 6.43 cents per $100 (The Nilson Report, 2026) is the external reference point for the retailer's own rate before and after.
+
+
+The review team moves from working a flat list to working the riskiest cases first and seeing why each case was flagged, which is a different job. Risk tolerance becomes explicit, because a threshold is a number the sponsor sets and can defend. And the retailer gains a data platform, a labeled history, and a trained team that can be pointed at the next problem, whether that is account takeover or return abuse. These benefits will be captured through analyst interviews and customer-contact logs during phases 4 through 6.
+
+
+Success is judged at checkpoints. At the end of phase 3, the model must beat the current rules on card-level alert precision in offline evaluation on held-out months. At the end of phase 4, shadow and pilot results must match the offline estimate within an agreed margin and the pilot slice must show no rise in genuine-order declines. At the end of phase 6, the quantitative targets above are assessed against the baseline, and the lessons-learned review that closes the Quality Implementation Framework (Nilsen et al., 2023) records what should change before the next project.
+
+
+This draft has defined card-not-present fraud at a mid-sized online retailer as a problem that resists hand-written rules because fraud is rare, it changes, and the truth arrives late. The proposed solution is a tree-based classifier that scores every order, trained on both fast analyst feedback and slow dispute labels, with a graph layer to follow and generative AI used to speed the delivery team's own work. The plan runs 36 weeks in six phases, puts most of its effort before deployment, keeps the analysts at the center of the design, and treats the hold threshold as a business decision.
+
+The case for AI here is practical: the card industry's own data show fraud losses as a share of volume falling in 2024, and the Nilson Report attributes that to AI-based fraud models (The Nilson Report, 2026).
+
+Before the final report, the baseline numbers must be measured so that the targets can be fixed in absolute terms. The threshold policy needs a cost model that puts a dollar value on a false decline, since that figure is what the sponsor will be deciding on. And the graph layer needs a design of its own. Peer review comments on the feasibility of the 36-week timeline and on the staffing assumptions would be most useful.
+

@@ -1,0 +1,35 @@
+
+Before the pandemic, General Motors (GM) generally did not buy computer chips from chipmakers. Its parts suppliers did (Bloomberg News, 2021a). While chips were plentiful, nobody at GM had much reason to think about that. When supply broke, the company had almost no view into a component every one of its vehicles depends on. That is what makes GM a useful case for how a multinational rethinks "make or buy" under pressure.
+
+## The Disruption and Its Strategic Implications
+
+In February 2021, GM told investors the global chip shortage would cut that year's earnings by $1.5 billion to $2 billion, and CEO Mary Barra said production of full-size trucks and SUVs would be protected (Associated Press, 2021). GM expected the problem to be resolved within the year, which it was not. By the third quarter, GM's sales had fallen 33% and profit was close to half of the year before, with lost production the main cause (Bloomberg News, 2021b). Barra later said that GM "didn't estimate demand right at the beginning" (Bloomberg News, 2021a).
+
+GM's response shows how a routine purchase can become a dependency to be managed directly, though it stopped short of building its own chip factories. Bloomberg News (2021a, 2021b) reported that GM began building direct relationships with chipmakers and planned to co-develop chips with up to seven producers, Qualcomm and TSMC among them. It also set out to cut the chips it uses down to three families, which would reduce the variety it orders by 95% (Bloomberg News, 2021b). In 2023 it signed a long-term agreement with GlobalFoundries, under which the foundry reserves production capacity used only for GM's chip supply, an arrangement that sits between buying on the open market and owning the plant (General Motors, 2023).
+
+## Vertical Integration Versus Outsourcing
+
+Automotive chips used to be a standard part bought in a calm market. Vehicles are becoming technology platforms, and GM expects its chip requirements to more than double over the next several years (General Motors, 2023). That shift is what transaction cost reasoning is about. Buying from outside suppliers is cheap and flexible while the part is standard and the market is calm, and risky once the part is specialized and conditions are uncertain, because switching suppliers is hard.
+
+A part that sets the product apart also justifies closer control. Ownership has costs of its own, though. It lowers dependence and strengthens the firm's position with suppliers, but it ties up capital, requires skills the firm may not have, and removes the option to walk away. An automaker is not set up to run a chip fab, so a reserved-capacity partnership got GM most of the benefit without the commitment. Supplier power points the same direction, since a few producers control this input and the buyer carries the exposure.
+
+## Cultural, Political, and Economic Differences
+
+Ghemawat (2001) argued that distance between countries still matters for strategy and broke it into four kinds, cultural, administrative or political, geographic, and economic. All four appear in GM's case, the administrative one most visibly. GM's 2023 agreement will produce chips in upstate New York, and the announcement was tied to the U.S. CHIPS and Science Act, which encourages chip production at home, so government policy changed where supply gets built (General Motors, 2023). Geographic distance showed up in 2021, when a key part came from only a few places and COVID-19 outbreaks in Southeast Asia shut those places down, cutting GM's vehicle production (Bloomberg News, 2021a).
+
+The economic and cultural dimensions are harder to see in the news coverage. Economic distance covers costs, currencies, and wages, which differ by region, so moving supply closer to home lowers one kind of risk while raising the cost of the part. Cultural distance affects the partnerships themselves, and I read it as the reason GM cannot simply copy its New York arrangement everywhere. A direct, long-term relationship with a chipmaker depends on trust and open information sharing, and norms around contracts and negotiation vary across countries (Ghemawat, 2001).
+
+## Managerial Perceptions and Bias
+
+Within 2021, GM's forecasts moved a long way. In February the company expected the shortage to be temporary and over within the year (Associated Press, 2021). By November, its CEO expected it to last into the second half of 2022 (Bloomberg News, 2021b). Lovallo and Kahneman (2003) would call this optimism bias, the tendency of executives to overestimate the chance of success and underestimate delays, and the pattern fits. Barra's comment about demand suggests the forecasts also leaned on pre-crisis assumptions. I cannot know what GM's leaders were thinking, so this is an interpretation of public statements, not proof. Even so, a forecast that moved from temporary in February to late 2022 by November is the kind of error a planning process should be built to catch (Lovallo & Kahneman, 2003).
+
+## Recommended Frameworks
+
+Transaction cost logic is the first tool I would recommend, because it sorts the problem. Parts get ranked by how critical and how specialized they are, and the few that score high on both are partnered closely or brought in-house while simple parts stay outsourced. Scenario planning then tests that choice against several possible futures at once. For GM those might include a shortage that lasts years, a jump in electric vehicle demand, or new trade limits.
+
+Where to source or build is a separate question, and comparing regions on all four kinds of distance, as Ghemawat (2001) proposes, forces a team to look past unit cost. The last tool works on the people doing the planning. One exercise asks the team to imagine the plan has already failed and write down why. Lovallo and Kahneman (2003) go further and recommend an outside view, comparing GM's plan to how similar disruptions played out elsewhere.
+
+## Conclusion
+
+Make-or-buy decisions have to be revisited as the risks around them change, and GM's chip shortage changed those risks while its forecasts stood still. A company that already knows which parts it cannot afford to lose, and has planned for the futures it would rather not face, will come out of the next disruption in better shape. It will also need someone whose job is to doubt the forecast, because at GM the forecast was the weakest part of the plan.
+

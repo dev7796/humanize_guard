@@ -1,0 +1,514 @@
+{
+ "pair": "small",
+ "device": "mps",
+ "tokens": 2049,
+ "doc_score": 1.0178,
+ "doc_label": "human",
+ "thresholds": {
+  "ai": 0.85,
+  "human": 0.95
+ },
+ "mean_nll": 3.017,
+ "mean_xent": 2.9643,
+ "sentences": [
+  {
+   "score": 1.117,
+   "label": "human",
+   "nll": 2.954,
+   "words": 33,
+   "text": "Netflix began as a DVD-by-mail rental service and grew into the largest subscription streaming platform in the world, with artificial intelligence (AI) involved at every stage of that growth (Gomez-Uribe & Hunt, 2015)."
+  },
+  {
+   "score": 0.965,
+   "label": "human",
+   "nll": 2.211,
+   "words": 26,
+   "text": "The company built its personalization engine, its content strategy, and much of its technical infrastructure around learning continuously from what members watch (Gomez-Uribe & Hunt, 2015)."
+  },
+  {
+   "score": 1.127,
+   "label": "human",
+   "nll": 4.25,
+   "words": 11,
+   "text": "The market it operates in makes that choice easier to understand."
+  },
+  {
+   "score": 1.185,
+   "label": "human",
+   "nll": 2.769,
+   "words": 30,
+   "text": "Switching costs are low, competition is heavy, and retention depends to a large degree on whether the platform can keep each member engaged with content they find relevant (Hsiao, 2024)."
+  },
+  {
+   "score": 0.813,
+   "label": "ai",
+   "nll": 2.524,
+   "words": 13,
+   "text": "I chose Netflix for this analysis because it is an unusually well-documented case."
+  },
+  {
+   "score": 0.927,
+   "label": "uncertain",
+   "nll": 3.334,
+   "words": 31,
+   "text": "Its own engineers have published on the recommendation system, and several recent academic reviews cover its wider use of AI, so the case can be examined from more than one angle."
+  },
+  {
+   "score": 0.919,
+   "label": "uncertain",
+   "nll": 2.698,
+   "words": 12,
+   "text": "What makes Netflix interesting to me is how far the AI reaches."
+  },
+  {
+   "score": 0.898,
+   "label": "uncertain",
+   "nll": 3.26,
+   "words": 24,
+   "text": "It shaped the business model and the content pipeline as well as the product, and few companies have let one technology do that much."
+  },
+  {
+   "score": 0.997,
+   "label": "human",
+   "nll": 2.521,
+   "words": 27,
+   "text": "I start with the technology, then the strategy, then what it did for the company, what others can take from it, and where it could go next."
+  },
+  {
+   "score": 0.673,
+   "label": "ai",
+   "nll": 1.65,
+   "words": 14,
+   "text": "At the center of Netflix's AI is a recommendation system built on machine learning."
+  },
+  {
+   "score": 1.158,
+   "label": "human",
+   "nll": 2.422,
+   "words": 25,
+   "text": "It began as a ratings-prediction problem and grew into an engagement-optimization system that combines several ranking algorithms with continuous A/B testing (Gomez-Uribe & Hunt, 2015)."
+  },
+  {
+   "score": 1.438,
+   "label": "human",
+   "nll": 4.257,
+   "words": 8,
+   "text": "Netflix runs many specialized algorithms side by side."
+  },
+  {
+   "score": 1.094,
+   "label": "human",
+   "nll": 2.914,
+   "words": 31,
+   "text": "Each handles one part of the interface, such as row ordering, artwork selection, or search ranking, and their outputs are blended into the homepage a member sees (Khandelwal et al., 2023)."
+  },
+  {
+   "score": 1.021,
+   "label": "human",
+   "nll": 3.437,
+   "words": 24,
+   "text": "Computer vision is applied to the video itself, producing scene-level metadata and selecting the thumbnail artwork a given viewer is likely to respond to."
+  },
+  {
+   "score": 1.288,
+   "label": "human",
+   "nll": 2.784,
+   "words": 28,
+   "text": "Natural language processing (NLP) interprets search queries, draws sentiment and thematic tags out of reviews and subtitles, and supports dubbing and localization across markets (Macdonald et al., 2026)."
+  },
+  {
+   "score": 1.023,
+   "label": "human",
+   "nll": 2.621,
+   "words": 46,
+   "text": "Predictive analytics then reaches well past the viewing screen: it forecasts demand for content in specific regions, informs licensing and production budgets, and predicts which subscribers are likely to churn so that retention efforts can be aimed at them before they cancel (Macdonald et al., 2026)."
+  },
+  {
+   "score": 1.314,
+   "label": "human",
+   "nll": 3.678,
+   "words": 8,
+   "text": "Read together, these pieces form one data pipeline."
+  },
+  {
+   "score": 1.074,
+   "label": "human",
+   "nll": 2.9,
+   "words": 32,
+   "text": "Viewing behavior feeds the recommendation and churn models, computer vision and NLP enrich the metadata those models depend on, and the results feed back into decisions about what content to invest in."
+  },
+  {
+   "score": 0.765,
+   "label": "ai",
+   "nll": 2.314,
+   "words": 12,
+   "text": "Netflix has treated data as a strategic asset for a long time."
+  },
+  {
+   "score": 0.848,
+   "label": "ai",
+   "nll": 1.845,
+   "words": 34,
+   "text": "The clearest early signal was the Netflix Prize, an open competition launched in 2006 that invited outside researchers and data scientists to improve the accuracy of the company's recommendation algorithm (Macdonald et al., 2026)."
+  },
+  {
+   "score": 0.958,
+   "label": "human",
+   "nll": 3.466,
+   "words": 32,
+   "text": "Opening a core algorithm to outsiders was an unusual choice for a company whose advantage rested on that algorithm, and I read it as the first sign of a pattern that continued."
+  },
+  {
+   "score": 0.971,
+   "label": "human",
+   "nll": 3.21,
+   "words": 17,
+   "text": "As the company moved from DVD rental to streaming and then into original production, the goal widened."
+  },
+  {
+   "score": 1.04,
+   "label": "human",
+   "nll": 2.947,
+   "words": 30,
+   "text": "Prediction accuracy alone gave way to using data across the whole content lifecycle, from deciding what to produce through how it is marketed and presented to each subscriber (Liu, 2023)."
+  },
+  {
+   "score": 1.209,
+   "label": "human",
+   "nll": 3.709,
+   "words": 7,
+   "text": "The technical architecture moved with the goals."
+  },
+  {
+   "score": 1.22,
+   "label": "human",
+   "nll": 3.0,
+   "words": 33,
+   "text": "Netflix has periodically consolidated many narrow recommendation models into fewer, more general ones to cut redundancy and speed up development as the catalog and the subscriber base grew worldwide (Khandelwal et al., 2023)."
+  },
+  {
+   "score": 0.744,
+   "label": "ai",
+   "nll": 3.492,
+   "words": 8,
+   "text": "Global expansion has leaned on the same systems."
+  },
+  {
+   "score": 1.097,
+   "label": "human",
+   "nll": 2.908,
+   "words": 21,
+   "text": "AI-supported localization lets the company adapt content discovery and marketing to different cultural markets without rebuilding for each region (Zhang, 2024)."
+  },
+  {
+   "score": 1.087,
+   "label": "human",
+   "nll": 2.839,
+   "words": 35,
+   "text": "The promise all of this protects, that a member can always find something worth watching, would be impossible to keep by hand at the scale of Netflix's catalog and subscriber base (Khandelwal et al., 2023)."
+  },
+  {
+   "score": 0.952,
+   "label": "human",
+   "nll": 4.003,
+   "words": 13,
+   "text": "The company's own account of the AI investment starts with retention and engagement."
+  },
+  {
+   "score": 1.072,
+   "label": "human",
+   "nll": 4.008,
+   "words": 10,
+   "text": "Netflix has long estimated that the recommendation system cuts cancellations."
+  },
+  {
+   "score": 1.176,
+   "label": "human",
+   "nll": 1.803,
+   "words": 15,
+   "text": "Members find something to watch instead of leaving out of indecision (Gomez-Uribe & Hunt, 2015)."
+  },
+  {
+   "score": 0.972,
+   "label": "human",
+   "nll": 2.863,
+   "words": 22,
+   "text": "That was a company estimate, and Netflix researchers later tested it with an experimental analysis of viewership data (Zielnicki et al., 2025)."
+  },
+  {
+   "score": 1.023,
+   "label": "human",
+   "nll": 3.68,
+   "words": 43,
+   "text": "Because the subscription is a flat fee and the catalog holds more than anyone can watch in a session, the cost that matters to a member is the time spent choosing, and that is what the recommendation system reduces (Gomez-Uribe & Hunt, 2015)."
+  },
+  {
+   "score": 1.084,
+   "label": "human",
+   "nll": 3.01,
+   "words": 23,
+   "text": "On market position, personalization has become a differentiator in a streaming market that now includes Amazon Prime Video, Disney+, and Hulu (Hsiao, 2024)."
+  },
+  {
+   "score": 1.136,
+   "label": "human",
+   "nll": 3.756,
+   "words": 36,
+   "text": "Netflix competes on the quality of content discovery as much as on catalog size, and my reading is that discovery is harder for a rival to copy, because it depends on years of accumulated viewing data."
+  },
+  {
+   "score": 0.954,
+   "label": "human",
+   "nll": 3.059,
+   "words": 17,
+   "text": "Outside recommendation, predictive analytics has shaped which projects are greenlit and how they are marketed (Liu, 2023)."
+  },
+  {
+   "score": 0.943,
+   "label": "uncertain",
+   "nll": 2.84,
+   "words": 5,
+   "text": "Criticism has followed as well."
+  },
+  {
+   "score": 1.161,
+   "label": "human",
+   "nll": 3.217,
+   "words": 38,
+   "text": "Netflix has faced public objections over algorithmic bias and over the risk that heavy personalization narrows what members are exposed to, alongside wider industry concern about privacy in the collection of granular viewing data (Macdonald et al., 2026)."
+  },
+  {
+   "score": 0.86,
+   "label": "uncertain",
+   "nll": 2.289,
+   "words": 28,
+   "text": "Its use of generative AI in production, including AI-assisted visual effects in some original content, has drawn scrutiny from creative professionals worried about jobs (Macdonald et al., 2026)."
+  },
+  {
+   "score": 0.93,
+   "label": "uncertain",
+   "nll": 1.083,
+   "words": 3,
+   "text": "Macdonald et al."
+  },
+  {
+   "score": 0.857,
+   "label": "uncertain",
+   "nll": 2.619,
+   "words": 18,
+   "text": "(2026) treat these as open problems for the company, and I agree that none of them is settled."
+  },
+  {
+   "score": 1.311,
+   "label": "human",
+   "nll": 4.512,
+   "words": 12,
+   "text": "AI paid off for Netflix because it was built as core infrastructure."
+  },
+  {
+   "score": 1.081,
+   "label": "human",
+   "nll": 2.314,
+   "words": 21,
+   "text": "The recommendation system works because viewing data, content metadata, and business decisions sit in one feedback loop (Gomez-Uribe & Hunt, 2015)."
+  },
+  {
+   "score": 1.343,
+   "label": "human",
+   "nll": 4.254,
+   "words": 6,
+   "text": "Scale changes the right architecture, too."
+  },
+  {
+   "score": 1.149,
+   "label": "human",
+   "nll": 3.776,
+   "words": 40,
+   "text": "Netflix folding many narrow models into fewer general ones (Khandelwal et al., 2023) suggests that a system tuned for an earlier stage of growth turns into a liability, through redundancy and slower iteration, if nobody re-checks it as needs change."
+  },
+  {
+   "score": 0.996,
+   "label": "human",
+   "nll": 2.599,
+   "words": 23,
+   "text": "The Netflix Prize shows that outside contributors can accelerate technical progress at lower cost than doing every improvement in-house (Macdonald et al., 2026)."
+  },
+  {
+   "score": 0.716,
+   "label": "ai",
+   "nll": 3.078,
+   "words": 10,
+   "text": "Risk is where I would put the most weight, though."
+  },
+  {
+   "score": 1.012,
+   "label": "human",
+   "nll": 3.041,
+   "words": 14,
+   "text": "Personalization carries reputational exposure that has to be managed before it becomes a problem."
+  },
+  {
+   "score": 0.756,
+   "label": "ai",
+   "nll": 2.083,
+   "words": 27,
+   "text": "Unaddressed concerns about bias, privacy, or the effect of automation on creative labor can erode the goodwill a company's technical success has built (Macdonald et al., 2026)."
+  },
+  {
+   "score": 0.856,
+   "label": "uncertain",
+   "nll": 3.452,
+   "words": 24,
+   "text": "Organizations adopting AI should expect to invest in governance and in communication around these risks with the same seriousness they invest in the models."
+  },
+  {
+   "score": 1.083,
+   "label": "human",
+   "nll": 3.45,
+   "words": 8,
+   "text": "Generative AI could go further into production itself."
+  },
+  {
+   "score": 0.97,
+   "label": "human",
+   "nll": 2.537,
+   "words": 30,
+   "text": "Beyond visual effects, automated dubbing, localization, and the creation of marketing assets could reduce the cost and time of launching content across Netflix's many international markets (Macdonald et al., 2026)."
+  },
+  {
+   "score": 1.264,
+   "label": "human",
+   "nll": 4.786,
+   "words": 16,
+   "text": "The recommendation architecture could also be simplified again, toward unified, foundation-style models adapted across use cases."
+  },
+  {
+   "score": 1.124,
+   "label": "human",
+   "nll": 2.494,
+   "words": 19,
+   "text": "That direction mirrors a wider industry shift toward large general-purpose models that lower engineering overhead (Khandelwal et al., 2023)."
+  },
+  {
+   "score": 1.097,
+   "label": "human",
+   "nll": 2.609,
+   "words": 22,
+   "text": "Predictive analytics could move from reactive recommendation to proactive retention, intervening before a subscriber shows signs of disengaging (Zielnicki et al., 2025)."
+  },
+  {
+   "score": 0.952,
+   "label": "human",
+   "nll": 3.286,
+   "words": 12,
+   "text": "A different kind of opportunity may matter more in the long run."
+  },
+  {
+   "score": 0.822,
+   "label": "ai",
+   "nll": 1.714,
+   "words": 23,
+   "text": "Netflix has already absorbed public criticism over algorithmic bias and over the labor implications of generative AI in production (Macdonald et al., 2026)."
+  },
+  {
+   "score": 0.827,
+   "label": "ai",
+   "nll": 2.673,
+   "words": 28,
+   "text": "That puts it in a position to set standards for the entertainment industry on how AI-generated content is disclosed and how creative workers are involved in AI-assisted production."
+  },
+  {
+   "score": 1.255,
+   "label": "human",
+   "nll": 4.3,
+   "words": 16,
+   "text": "Whether that would turn a present vulnerability into an advantage I cannot say from the sources."
+  },
+  {
+   "score": 1.061,
+   "label": "human",
+   "nll": 1.993,
+   "words": 3,
+   "text": "Macdonald et al."
+  },
+  {
+   "score": 0.966,
+   "label": "human",
+   "nll": 2.958,
+   "words": 35,
+   "text": "(2026) do expect regulatory and public attention on AI in media to keep growing, and if they are right, early standards would at least give Netflix a say in the rules it ends up following."
+  },
+  {
+   "score": 0.783,
+   "label": "ai",
+   "nll": 1.798,
+   "words": 17,
+   "text": "Netflix got the most from AI by running it through its core operations (Gomez-Uribe & Hunt, 2015)."
+  },
+  {
+   "score": 0.755,
+   "label": "ai",
+   "nll": 2.976,
+   "words": 39,
+   "text": "The recommendation system, the content strategy, and the global expansion were all shaped by the same habits: treating viewing data as an asset, revisiting the technical architecture as the company scaled, and bringing in outside expertise when it helped."
+  },
+  {
+   "score": 1.025,
+   "label": "human",
+   "nll": 3.359,
+   "words": 27,
+   "text": "The setbacks over bias, privacy, and creative labor show the other half of the picture, which is that these benefits arrive with risks that need deliberate management."
+  },
+  {
+   "score": 1.142,
+   "label": "human",
+   "nll": 4.282,
+   "words": 42,
+   "text": "For an organization considering a similar path, the recommendation I draw is to tie AI investment to one well-defined business problem (for Netflix, keeping subscribers engaged in a market with near-zero switching costs) and to keep revisiting it as the problem changes."
+  },
+  {
+   "score": 1.591,
+   "label": "human",
+   "nll": 5.714,
+   "words": 8,
+   "text": "Some limits of the sources should be named."
+  },
+  {
+   "score": 1.053,
+   "label": "human",
+   "nll": 3.262,
+   "words": 12,
+   "text": "Two of the strongest, Gomez-Uribe and Hunt (2015) and Zielnicki et al."
+  },
+  {
+   "score": 1.323,
+   "label": "human",
+   "nll": 4.185,
+   "words": 12,
+   "text": "(2025), were written by Netflix employees, so the retention estimates are company-reported."
+  },
+  {
+   "score": 1.267,
+   "label": "human",
+   "nll": 3.082,
+   "words": 3,
+   "text": "Macdonald et al."
+  },
+  {
+   "score": 0.917,
+   "label": "uncertain",
+   "nll": 2.476,
+   "words": 30,
+   "text": "(2026) is a review article, and the Hsiao (2024), Liu (2023), and Zhang (2024) papers are short strategy analyses built on public reporting, with no new data of their own."
+  },
+  {
+   "score": 0.986,
+   "label": "human",
+   "nll": 3.529,
+   "words": 30,
+   "text": "The broad shape of the case holds across all of them, but the exact size of the gains is less certain than the confidence of some of the writing suggests."
+  }
+ ],
+ "ai_sentences": 11,
+ "n_sentences": 71
+}

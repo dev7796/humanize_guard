@@ -1,0 +1,28 @@
+{
+  "$schema": "https://aim.amazon.dev/schemas/agent-spec.json",
+  "name": "humanize-guard",
+  "description": "Detector-in-the-loop document guard. Scores finished documents with Binoculars and a register lint; on an AI verdict runs the humanize-guard skill (cut, add sourced evidence, re-score, stop on noise).",
+  "version": "0.1.0",
+  "agents": [
+    {
+      "name": "hg-detector",
+      "description": "Scores a document for AI authorship; read-only.",
+      "prompt_file": "detector-agent.md",
+      "tools": ["execute_bash", "read_file"],
+      "allowed_commands": ["uv run *", "python3 *"]
+    },
+    {
+      "name": "hg-humanizer",
+      "description": "Lowers the detector score by cutting and adding sourced evidence, with the detector in the loop.",
+      "prompt_file": "humanizer-agent.md",
+      "skills": ["../humanizer/SKILL.md"],
+      "tools": ["execute_bash", "read_file", "fs_write", "str_replace"],
+      "allowed_commands": ["uv run *", "python3 *", "pandoc *"]
+    }
+  ],
+  "hooks": ["../hooks/kiro/on-doc-save.kiro.hook"],
+  "env": {
+    "HG_HOME": "${workspaceFolder}",
+    "HG_PAIR": "small"
+  }
+}

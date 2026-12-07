@@ -1,0 +1,164 @@
+{
+ "pair": "medium",
+ "device": "mps",
+ "tokens": 464,
+ "doc_score": 1.0415,
+ "doc_label": "human",
+ "thresholds": {
+  "ai": 0.85,
+  "human": 0.92
+ },
+ "mean_nll": 2.2693,
+ "mean_xent": 2.1788,
+ "sentences": [
+  {
+   "score": 1.253,
+   "label": "human",
+   "nll": 2.566,
+   "words": 16,
+   "text": "The global semiconductor shortage that began in 2020 fundamentally reshaped how automakers approach supply chain management."
+  },
+  {
+   "score": 1.041,
+   "label": "human",
+   "nll": 2.601,
+   "words": 21,
+   "text": "For decades, companies like General Motors relied on a tiered supplier model in which chips were purchased indirectly through component manufacturers."
+  },
+  {
+   "score": 0.93,
+   "label": "human",
+   "nll": 2.426,
+   "words": 18,
+   "text": "This approach worked well under stable conditions, but it left automakers with limited visibility into a critical input."
+  },
+  {
+   "score": 1.013,
+   "label": "human",
+   "nll": 2.226,
+   "words": 25,
+   "text": "When demand for consumer electronics surged during the pandemic and chip foundries reallocated capacity, the automotive industry found itself at the back of the queue."
+  },
+  {
+   "score": 0.904,
+   "label": "uncertain",
+   "nll": 2.097,
+   "words": 4,
+   "text": "The consequences were significant."
+  },
+  {
+   "score": 0.905,
+   "label": "uncertain",
+   "nll": 1.435,
+   "words": 19,
+   "text": "GM warned investors in early 2021 that the shortage would reduce earnings by between $1.5 billion and $2 billion."
+  },
+  {
+   "score": 1.097,
+   "label": "human",
+   "nll": 1.872,
+   "words": 19,
+   "text": "By the third quarter of that year, sales had declined by roughly a third, and profits were nearly halved."
+  },
+  {
+   "score": 0.974,
+   "label": "human",
+   "nll": 2.868,
+   "words": 18,
+   "text": "These figures underscore the extent to which a seemingly routine procurement decision had evolved into a strategic vulnerability."
+  },
+  {
+   "score": 0.95,
+   "label": "human",
+   "nll": 1.823,
+   "words": 21,
+   "text": "It is important to note that GM was not alone in this predicament; virtually every major automaker faced similar production cuts."
+  },
+  {
+   "score": 0.857,
+   "label": "uncertain",
+   "nll": 1.855,
+   "words": 7,
+   "text": "In response, GM pursued a multifaceted strategy."
+  },
+  {
+   "score": 1.024,
+   "label": "human",
+   "nll": 1.453,
+   "words": 14,
+   "text": "First, it established direct relationships with chip manufacturers rather than relying solely on intermediaries."
+  },
+  {
+   "score": 1.212,
+   "label": "human",
+   "nll": 2.466,
+   "words": 26,
+   "text": "Second, it announced plans to co-develop semiconductors with several producers, including Qualcomm and TSMC, with the goal of consolidating its chip requirements into three core families."
+  },
+  {
+   "score": 1.135,
+   "label": "human",
+   "nll": 1.81,
+   "words": 19,
+   "text": "Third, in 2023, it signed a long-term agreement with GlobalFoundries to secure dedicated manufacturing capacity in upstate New York."
+  },
+  {
+   "score": 1.19,
+   "label": "human",
+   "nll": 2.76,
+   "words": 17,
+   "text": "Together, these moves represent a deliberate shift toward greater control without the full cost of vertical integration."
+  },
+  {
+   "score": 0.871,
+   "label": "uncertain",
+   "nll": 2.381,
+   "words": 8,
+   "text": "This case illustrates several key lessons for managers."
+  },
+  {
+   "score": 1.173,
+   "label": "human",
+   "nll": 2.266,
+   "words": 19,
+   "text": "The make-or-buy decision is not a one-time choice but an ongoing assessment that must adapt to changing risk profiles."
+  },
+  {
+   "score": 1.068,
+   "label": "human",
+   "nll": 2.601,
+   "words": 24,
+   "text": "Transaction cost economics provides a useful framework: when inputs are specialized and markets are uncertain, the costs of relying on external suppliers rise sharply."
+  },
+  {
+   "score": 1.167,
+   "label": "human",
+   "nll": 2.313,
+   "words": 24,
+   "text": "Moreover, cognitive biases such as optimism can lead executives to underestimate the duration and severity of disruptions, as GM's evolving forecasts throughout 2021 demonstrate."
+  },
+  {
+   "score": 0.737,
+   "label": "ai",
+   "nll": 1.453,
+   "words": 17,
+   "text": "Ultimately, GM's experience highlights the importance of resilience, flexibility, and proactive risk management in global supply chains."
+  },
+  {
+   "score": 1.206,
+   "label": "human",
+   "nll": 2.27,
+   "words": 20,
+   "text": "Companies that invest in supplier relationships, scenario planning, and bias-aware decision processes will be better positioned to navigate future disruptions."
+  },
+  {
+   "score": 1.123,
+   "label": "human",
+   "nll": 2.593,
+   "words": 15,
+   "text": "The lessons extend beyond the automotive sector to any industry dependent on concentrated, specialized inputs."
+  }
+ ],
+ "ai_sentences": 1,
+ "n_sentences": 21
+}

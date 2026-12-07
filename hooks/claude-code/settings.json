@@ -1,0 +1,17 @@
+{
+  "_comment": "Merge into ~/.claude/settings.json (or .claude/settings.json in a project). After Claude writes or edits a document, the detector runs and its verdict lands in the transcript. On AI verdict the hook tells Claude to invoke the humanize-guard skill. Set HG_HOME to this repo's path.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${HG_HOME:-$HOME/.kiro/crew/workspace/humanize-guard}/hooks/on_doc_written.py\"",
+            "timeout": 300
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+ "pair": "medium",
+ "device": "mps",
+ "tokens": 589,
+ "doc_score": 0.9411,
+ "doc_label": "human",
+ "thresholds": {
+  "ai": 0.85,
+  "human": 0.92
+ },
+ "mean_nll": 2.1842,
+ "mean_xent": 2.3209,
+ "sentences": [
+  {
+   "score": 1.352,
+   "label": "human",
+   "nll": 3.09,
+   "words": 23,
+   "text": "The global semiconductor shortage that began in 2020 exposed supply chain problems such as raw material choke points and regional concentration of manufacturing."
+  },
+  {
+   "score": 1.029,
+   "label": "human",
+   "nll": 2.83,
+   "words": 17,
+   "text": "We solicited experts' views on policy options to reduce semiconductor supply chain risks and mitigate future shortages."
+  },
+  {
+   "score": 0.978,
+   "label": "human",
+   "nll": 3.107,
+   "words": 13,
+   "text": "Experts recommended options ranging from developing the U.S. workforce to improving manufacturing capacity."
+  },
+  {
+   "score": 1.006,
+   "label": "human",
+   "nll": 3.036,
+   "words": 22,
+   "text": "They emphasized the need to take multiple actions as no single action would suffice, and to prioritize goals and collaborate across agencies."
+  },
+  {
+   "score": 0.789,
+   "label": "ai",
+   "nll": 2.563,
+   "words": 14,
+   "text": "For example, prioritizing national security goals might drive greater focus on supporting domestic production."
+  },
+  {
+   "score": 0.788,
+   "label": "ai",
+   "nll": 2.291,
+   "words": 22,
+   "text": "Experts interviewed by GAO shared their views on policy options in several areas that could reduce semiconductor supply chain risks (see figure)."
+  },
+  {
+   "score": 0.967,
+   "label": "human",
+   "nll": 2.243,
+   "words": 22,
+   "text": "Across these areas, workforce development was the one area where all 17 experts GAO interviewed agreed on the need to take action."
+  },
+  {
+   "score": 0.879,
+   "label": "uncertain",
+   "nll": 1.896,
+   "words": 28,
+   "text": "At the same time, the experts generally emphasized the value of implementing policies in each of these areas and said that no single policy option would be sufficient."
+  },
+  {
+   "score": 0.86,
+   "label": "uncertain",
+   "nll": 2.147,
+   "words": 20,
+   "text": "Instead, the experts recommended implementing a variety of policy options, such as addressing immigration reform and improving supply chain monitoring."
+  },
+  {
+   "score": 0.963,
+   "label": "human",
+   "nll": 2.248,
+   "words": 25,
+   "text": "The experts GAO spoke with discussed the need for identifying federal priorities and improving interagency collaboration in implementing policies to mitigate semiconductor supply chain risks."
+  },
+  {
+   "score": 0.844,
+   "label": "ai",
+   "nll": 1.979,
+   "words": 21,
+   "text": "Examples of policy priorities that experts discussed related to semiconductor supply chain risks include national security, economic competitiveness, and increased resilience."
+  },
+  {
+   "score": 1.05,
+   "label": "human",
+   "nll": 2.716,
+   "words": 14,
+   "text": "Experts stated that identifying the most appropriate policy option depends on the federal priority."
+  },
+  {
+   "score": 0.913,
+   "label": "uncertain",
+   "nll": 1.665,
+   "words": 26,
+   "text": "For example, one expert said the extent to which increasing semiconductor production in the U.S. is important depends on whether national security is the policy priority."
+  },
+  {
+   "score": 1.331,
+   "label": "human",
+   "nll": 2.508,
+   "words": 23,
+   "text": "Geographic diversity, including production outside the U.S., might be desirable if economic competitiveness of U.S.-headquartered companies or increased supply chain resilience are priorities."
+  },
+  {
+   "score": 1.002,
+   "label": "human",
+   "nll": 2.097,
+   "words": 31,
+   "text": "Additionally, experts noted that multiple federal agencies have activities related to semiconductor supply chains and described ways in which improved coordination among agencies would allow the U.S. to act more strategically."
+  },
+  {
+   "score": 0.841,
+   "label": "ai",
+   "nll": 2.242,
+   "words": 23,
+   "text": "For example, one expert said that agencies working on semiconductor issues should identify current activities as well as the need for additional action."
+  },
+  {
+   "score": 1.029,
+   "label": "human",
+   "nll": 1.533,
+   "words": 14,
+   "text": "A global semiconductor shortage that began in 2020 has since affected multiple U.S. industries."
+  },
+  {
+   "score": 0.943,
+   "label": "human",
+   "nll": 1.725,
+   "words": 17,
+   "text": "Beyond having an immediate economic impact, the shortage has exposed long-term risks in the semiconductor supply chain."
+  },
+  {
+   "score": 0.795,
+   "label": "ai",
+   "nll": 1.888,
+   "words": 14,
+   "text": "Further, U.S. policymakers have expressed concerns about the nation's declining share of global production."
+  },
+  {
+   "score": 0.873,
+   "label": "uncertain",
+   "nll": 1.81,
+   "words": 3,
+   "text": "Accordingly, the U.S."
+  },
+  {
+   "score": 0.853,
+   "label": "uncertain",
+   "nll": 1.436,
+   "words": 21,
+   "text": "Senate and House of Representatives have both passed bills aimed at incentivizing construction of new semiconductor manufacturing facilities in the U.S."
+  },
+  {
+   "score": 0.685,
+   "label": "ai",
+   "nll": 1.013,
+   "words": 25,
+   "text": "This report summarizes the views of selected experts on policy options to reduce semiconductor supply chain risks and help mitigate future shortages in the U.S."
+  },
+  {
+   "score": 0.845,
+   "label": "ai",
+   "nll": 1.862,
+   "words": 19,
+   "text": "GAO conducted a literature review and compiled a list of potential policy options across multiple areas of federal activity."
+  },
+  {
+   "score": 0.819,
+   "label": "ai",
+   "nll": 1.768,
+   "words": 19,
+   "text": "GAO then selected and interviewed 17 experts, including industry executives, government officials, and knowledgeable representatives from academia and nonprofits."
+  },
+  {
+   "score": 0.719,
+   "label": "ai",
+   "nll": 1.098,
+   "words": 25,
+   "text": "In the interviews, GAO asked the experts about their views on which of the policy options had the greatest potential to mitigate supply chain risks."
+  }
+ ],
+ "ai_sentences": 9,
+ "n_sentences": 25
+}

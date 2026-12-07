@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "humanize-guard: score saved documents",
+  "description": "When a document file is saved, run the Binoculars detector and, on an AI verdict, hand the file to the humanizer agent.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["**/*.docx", "**/*.md", "**/*.txt", "**/*.pdf"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A document was just saved. If it is one of this repo's own files (README.md, PLAN.md, SKILL.md, anything under humanize-guard/) do nothing. Otherwise run: uv run --quiet --with torch --with transformers --with accelerate --with pymupdf python3 $HG_HOME/detector/detect.py <file> and read the verdict. Exit 2 means AI: load the humanize-guard skill at $HG_HOME/humanizer/SKILL.md and follow its procedure on the file, using <file>.detect.json for the red sentences. Exit 1 means uncertain: report the red sentences and offer one cut-only pass. Exit 0: report the score in one line and stop."
+  }
+}

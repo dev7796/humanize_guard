@@ -1,0 +1,8 @@
+eval/results/*.err
+eval/run*.log
+eval/run*.pid
+hooks/watch.log
+hooks/watch.pid
+*.detect.json
+__pycache__/
+.venv/
