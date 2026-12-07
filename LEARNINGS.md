@@ -84,3 +84,11 @@ How to add an entry: date, what we did, what moved (numbers), what did not, the 
 **Run with gate (pass6):** 15 sentences rewritten, 26 kept, 46 candidates rejected on meaning (27 added a claim, 15 dropped one, 4 contradictions). 339 s. Body 750, Binoculars 1.062, Desklib 0.025, red sentences 4/42 (best of all passes), register shapes 0, every number, cite, quote and reference intact. Read-through: zero false claims.
 **Cost:** the base model's grammar. Four slips survive the gate because NLI does not grade grammar: "This look like optimistic bias", "Its parts supplier did", "Simple components remain out-sourcing", "My opinion based on publicly available information." Also one soft drift the gate allowed: "brought in-house" became "made at plants where they're already based".
 **Rule:** meaning gate is mandatory on any automated rewrite path. It does not replace a human read: the author fixes grammar by hand, which also puts her hand on the text. Fabrication rate went from 4/23 sentences to 0/15 with the gate on, at the price of 26 sentences left as they were.
+
+## 2026-12-06 · Base-model tokens move GPTZero 5.0b: 100% -> 35%
+
+**Did:** scanned v4 (pass6: pass3 text with 15 of 41 sentences rewritten by Qwen2.5-1.5B base, meaning-gated) on GPTZero 5.0b.
+**Result:** 35% AI. The same text before those 15 sentences (v2 / pass3) scored 100%. Nothing else differs between the two files. Four earlier passes of instruct-model rewriting (cuts, evidence, shapes, flagged phrases) had moved it 0 points.
+**Reading:** confirms arXiv 2605.19516 on our own paper with the real detector. The author of the tokens is what the classifier reads. 37% of sentences changed author and the score fell 65 points. The 26 sentences it kept are still mine, and GPTZero's red list on v4 includes several of them.
+**Rule:** the lever is who writes the tokens, not which words. Next: raise the rewrite rate (more samples, second round) with the gate on, and fix grammar by hand. Target: every sentence either base-model or author-written, none mine.
+**Caveat:** one scan, one paper, GPTZero noise band about 10-20 points. Repeat on Ethics before calling it a method.

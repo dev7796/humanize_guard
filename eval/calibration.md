@@ -56,3 +56,12 @@ python3 eval/summarize.py medium gm_humanized
 | **GPTZero 5.0b Advanced** | | **100% AI** |
 
 Conclusion for the plan: no local proxy predicts 5.0b. Rewriting by an instruction-tuned model, by any rule set, does not pass it. The two remaining paths are in PLAN.md section 7: the author drafts from a fact sheet in her own words, or a base-model (not instruct) paraphraser per arXiv 2605.19516. Both need GPTZero API scans to evaluate; the free quota is spent.
+
+## Update: GPTZero 5.0b vs local proxies across the GM passes
+
+| pass | Binoculars med | Desklib | GPTZero 5.0b |
+|---|---|---|---|
+| 3 (instruct rewrite, 4 passes) | 1.049 | 0.049 | 100% |
+| 6 (15 sentences by base model, gated) | 1.062 | 0.025 | 35% |
+
+Binoculars moved 0.013 for a 65-point GPTZero move; Desklib moved inside its noise. Neither proxy would have predicted this. Direction was right on both, magnitude on neither.
