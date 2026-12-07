@@ -8,3 +8,4 @@
 
 GPTZero (ground truth, read by Devarsh): pass0 = 67%, pass3 = 58.3%. GPTZero phrase flags on pass3: CHIPS and Science Act, optimism bias the tendency, on trust and open, and norms around, shifts in supply, and broke it into, and how specialized, also leaned on, and write down why, still matters for. All ten addressed in pass4.
 | pass5_base_r1 | 714 | 1.0729 | 6/43 | 0.079 | 2 | shapes: none |  numbers only in source : none numbers only in rewrite: ['10', '18'] citation keys missing from rewrite: none reference entries: 6 -> 6; identical: True  |
+| pass6_base_gated | 750 | 1.0621 | 4/42 | 0.025 | 4 | shapes: none |  numbers only in source : none numbers only in rewrite: ['10', '18'] citation keys missing from rewrite: none reference entries: 6 -> 6; identical: True  |

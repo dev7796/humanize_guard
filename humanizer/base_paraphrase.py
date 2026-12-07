@@ -27,6 +27,7 @@ own corpus with the real detector; it is not a submission tool. See
 LEARNINGS.md for what it found.
 """
 import argparse, json, os, re, sys, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -103,7 +104,7 @@ def sample(model, tok, prompt, max_new, temperature, top_p, rep):
             text = text[:i]
     return text.strip()
 
-def paraphrase_doc(text, model, tok, examples, samples, temperature, top_p, rep, log):
+def paraphrase_doc(text, model, tok, examples, samples, temperature, top_p, rep, log, gate=None):
     blocks = text.split("\n\n")
     out_blocks, report = [], []
     in_refs = False
@@ -125,6 +126,11 @@ def paraphrase_doc(text, model, tok, examples, samples, temperature, top_p, rep,
                 cand = cand.split("\n")[0].strip()
                 words = len(cand.split())
                 if placeholders_ok(sent, cand) and 0.5 * sw <= words <= sw and cand[-1:] in ".?!\"" and cand.lower() != sent.lower():
+                    if gate is not None:
+                        ok, d = gate.check(unmask(sent, mapping), unmask(cand, mapping))
+                        if not ok:
+                            log.write(f"  reject {k+1} [meaning: {d['why']} fwd={d['fwd']['entail']:.2f} bwd={d['bwd']['entail']:.2f}]: {cand[:80]}\n")
+                            continue
                     best = cand; break
                 log.write(f"  reject {k+1}: {words}/{sw}w  {cand[:80]}\n")
             if best is None:
@@ -148,11 +154,13 @@ def main():
     ap.add_argument("--model", default="Qwen/Qwen2.5-1.5B")
     ap.add_argument("--examples", required=True, help="JSON list of {formal, student} pairs")
     ap.add_argument("--rounds", type=int, default=1)
-    ap.add_argument("--samples", type=int, default=6)
-    ap.add_argument("--temperature", type=float, default=0.9)
+    ap.add_argument("--samples", type=int, default=10)
+    ap.add_argument("--temperature", type=float, default=0.7)
     ap.add_argument("--top-p", type=float, default=0.95)
     ap.add_argument("--repetition-penalty", type=float, default=1.15)
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--no-gate", action="store_true", help="skip the meaning gate (measurement only; output may contain false claims)")
+    ap.add_argument("--entail-min", type=float, default=0.6)
     a = ap.parse_args()
     torch.manual_seed(a.seed)
     if "instruct" in a.model.lower() or "chat" in a.model.lower():
@@ -161,16 +169,20 @@ def main():
     tok = AutoTokenizer.from_pretrained(a.model)
     model = AutoModelForCausalLM.from_pretrained(a.model, dtype=torch.float16 if dev != "cpu" else torch.float32).to(dev).eval()
     examples = json.load(open(a.examples))
+    gate = None
+    if not a.no_gate:
+        from meaning_gate import MeaningGate
+        gate = MeaningGate(entail_min=a.entail_min)
     text = open(a.infile, encoding="utf-8").read()
     log = open(a.outfile + ".log", "w")
     t0 = time.time()
     reports = []
     for r in range(a.rounds):
         log.write(f"=== round {r+1}/{a.rounds}\n"); log.flush()
-        text, rep = paraphrase_doc(text, model, tok, examples, a.samples, a.temperature, a.top_p, a.repetition_penalty, log)
+        text, rep = paraphrase_doc(text, model, tok, examples, a.samples, a.temperature, a.top_p, a.repetition_penalty, log, gate)
         reports.append(rep)
     open(a.outfile, "w", encoding="utf-8").write(text)
-    json.dump({"model": a.model, "rounds": a.rounds, "samples": a.samples, "temperature": a.temperature,
+    json.dump({"model": a.model, "meaning_gate": not a.no_gate, "rounds": a.rounds, "samples": a.samples, "temperature": a.temperature,
                "seconds": round(time.time() - t0), "rounds_report": reports}, open(a.outfile + ".report.json", "w"), indent=1)
     kept = sum(x["kept_original"] for x in reports[-1])
     print(f"wrote {a.outfile}  paragraphs kept original: {kept}/{len(reports[-1])}  {round(time.time()-t0)}s")
