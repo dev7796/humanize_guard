@@ -107,3 +107,8 @@ How to add an entry: date, what we did, what moved (numbers), what did not, the 
 **New failure:** the model emitted tag-like tokens ("<Ga>", "<Gb") that the placeholder check did not catch because it only looked for Q/C/N tags. Fixed: any "<" outside a known placeholder rejects the candidate. Two leaks removed by hand from pass8 before rendering.
 **Quality cost:** about six sentences a grader would mark: "Part making products special justifies more control over parts", "To lower risks and increase costs, moving supplies nearer home means making parts more expensive", "GM's 2023 contract produced chips" (tense; the deal is forward-looking), "Simple parts stay outsourced work". More base-model text means more of these. The gate holds facts; it does not hold grammar or tense.
 **Rule:** the base-model path produces a draft the AUTHOR must read line by line and repair. That repair is also the human layer the detector responds to. Budget it: 30 to 45 minutes per 750 words.
+
+## 2026-12-07 · Plateau at ~35%: the kept sentences are the residue
+
+**Evidence:** v4 (15 base-model sentences) 35%, v5 (33 base-model sentences) 34%. GPTZero's red list on v5 is dominated by sentences the gate kept unchanged (mine), e.g. "Comparing regions on all four kinds of distance" and "One exercise asks the team".
+**Rule:** more base-model rounds do not help once the easy sentences are done; the gate rejects every sample for the hard ones (long, cite-heavy, multi-clause). Those go to the author. Hand the author the kept-sentence list, not the whole paper.

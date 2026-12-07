@@ -11,3 +11,5 @@ GPTZero (ground truth, read by Devarsh): pass0 = 67%, pass3 = 58.3%. GPTZero phr
 | pass6_base_gated | 750 | 1.0621 | 4/42 | 0.025 | 4 | shapes: none |  numbers only in source : none numbers only in rewrite: ['10', '18'] citation keys missing from rewrite: none reference entries: 6 -> 6; identical: True  |
 | pass7_base_r2 | 723 | 1.1023 | 4/42 | 0.041 | 5 | shapes: none |  numbers only in source : none numbers only in rewrite: ['10', '18'] citation keys missing from rewrite: none reference entries: 6 -> 6; identical: True  |
 | pass8_base_anchored | 739 | 1.0958 | 5/45 | 0.098 | 5 | shapes: none |  numbers only in source : none numbers only in rewrite: ['10', '18'] citation keys missing from rewrite: none reference entries: 6 -> 6; identical: True  |
+
+GPTZero 5.0b on pass7 (v5): 34%. pass6 (v4) was 35%. 15 vs 33 base-model sentences, one point apart: plateau. The remaining score sits in the sentences the base model could not rewrite (gate rejected every sample), which are still the instruct model's.
