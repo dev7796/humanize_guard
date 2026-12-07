@@ -1,0 +1,18 @@
+21:09:54 start aib600_report
+21:11:41 done  aib600_report exit=0
+21:11:41 start ethics_humanized
+21:11:54 done  ethics_humanized exit=0
+21:11:54 start ethics_source
+21:12:07 done  ethics_source exit=0
+21:12:07 start gm_humanized
+21:12:15 done  gm_humanized exit=0
+21:12:15 start gm_source
+21:12:24 done  gm_source exit=0
+21:12:24 start known_ai_default
+21:12:29 done  known_ai_default exit=0
+21:12:29 start known_human_gao2022
+21:12:35 done  known_human_gao2022 exit=0
+21:12:35 start netflix_humanized
+21:12:47 done  netflix_humanized exit=0
+21:12:47 start netflix_source
+21:13:02 done  netflix_source exit=0

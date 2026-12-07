@@ -45,3 +45,14 @@ BINOCULARS_SEQUENTIAL=1 bash eval/run_corpus.sh medium
 bash eval/run_classifier.sh general  # Desklib
 python3 eval/summarize.py medium gm_humanized
 ```
+
+## Update 2026-12-06 late: GPTZero 5.0b on the GM pass3 text
+
+| detector | pass0 (67% file) | pass3 |
+|---|---|---|
+| Binoculars medium | 0.988 | 1.049 (toward human) |
+| Desklib | 0.024 | 0.049 (noise) |
+| GPTZero basic scan | 67% | 58.3% |
+| **GPTZero 5.0b Advanced** | | **100% AI** |
+
+Conclusion for the plan: no local proxy predicts 5.0b. Rewriting by an instruction-tuned model, by any rule set, does not pass it. The two remaining paths are in PLAN.md section 7: the author drafts from a fact sheet in her own words, or a base-model (not instruct) paraphraser per arXiv 2605.19516. Both need GPTZero API scans to evaluate; the free quota is spent.
