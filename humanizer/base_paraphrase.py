@@ -91,6 +91,20 @@ def placeholders_ok(masked_src, out):
         return False  # the model invented a tag-like token (seen: "<Ga>", "<Gb")
     return all(out.count(k) == 1 for k in keys) and not re.search(r"<[QCN][a-z]+>", re.sub("|".join(map(re.escape, keys)) or "$^", "", out)) and not NUM.search(re.sub(r"<[QCN][a-z]+>", "", out))
 
+SECOND = re.compile(r"\b(you|your|yours)\b", re.I)
+FIRST = re.compile(r"\b(I|my|me|mine|we|our|us)\b")
+
+def keeps_voice(src, out):
+    """Reject a candidate that drops the grammatical person of the source
+    ("Your rule leans..." -> "The author supports...") or adds quote marks or
+    currency signs the source did not have (an invented direct quote, "$<Na>$M").
+    NLI scores these 0.81-0.96, so they need their own check."""
+    if SECOND.search(src) and not SECOND.search(out): return False, "dropped second person"
+    if FIRST.search(src) and not FIRST.search(out): return False, "dropped first person"
+    for ch in ('"', "$"):
+        if out.count(ch) != src.count(ch): return False, f"changed count of {ch!r}"
+    return True, None
+
 def split_sents(p):
     return [x.strip() for x in re.split(r"(?<=[.!?])\s+(?=[A-Z\"'(<])", p.strip()) if x.strip()]
 
@@ -135,7 +149,14 @@ def paraphrase_doc(text, model, tok, examples, samples, temperature, top_p, rep,
         cur_sents = split_sents(masked)
         anc_sents = split_sents(anchor_blocks[blocks.index(b)].strip()) if aligned else []
         if len(anc_sents) != len(cur_sents):
-            anc_sents = [unmask(x, mapping) for x in cur_sents]
+            # an earlier round split or merged a sentence here; judging against that round's
+            # text is how drift stacked ("most members come in through the equipment" ->
+            # "The majority comes from the equipment business"). Leave the paragraph as it is.
+            out_blocks.append(b)
+            report.append({"kept_original": False, "skipped_misaligned": True, "words_in": src_words, "words_out": src_words,
+                           "sentences_kept": len(cur_sents), "sentences": len(cur_sents), "head": s[:70]})
+            log.write(f"para SKIPPED (sentence count {len(cur_sents)} != anchor {len(anc_sents)})\n"); log.flush()
+            continue
         new_sents, kept = [], 0
         for si, sent in enumerate(cur_sents):
             ref = anc_sents[si]  # the ORIGINAL sentence, so drift cannot stack across rounds
@@ -146,6 +167,9 @@ def paraphrase_doc(text, model, tok, examples, samples, temperature, top_p, rep,
                 cand = cand.split("\n")[0].strip()
                 words = len(cand.split())
                 if placeholders_ok(sent, cand) and 0.5 * sw <= words <= sw and cand[-1:] in ".?!\"" and cand.lower() != sent.lower():
+                    v_ok, v_why = keeps_voice(sent, cand)
+                    if not v_ok:
+                        log.write(f"  reject {k+1} [voice: {v_why}]: {cand[:80]}\n"); continue
                     tok_ok, miss = keeps_terms(ref, unmask(cand, mapping))
                     if not tok_ok:
                         log.write(f"  reject {k+1} [terms missing {miss}]: {cand[:80]}\n"); continue
@@ -183,7 +207,7 @@ def main():
     ap.add_argument("--repetition-penalty", type=float, default=1.15)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--no-gate", action="store_true", help="skip the meaning gate (measurement only; output may contain false claims)")
-    ap.add_argument("--entail-min", type=float, default=0.6)
+    ap.add_argument("--entail-min", type=float, default=0.9)
     ap.add_argument("--protect", default="", help="comma-separated technical terms that must survive verbatim")
     a = ap.parse_args()
     torch.manual_seed(a.seed)

@@ -26,7 +26,7 @@ def device():
     return "cpu"
 
 class MeaningGate:
-    def __init__(self, model=DEFAULT, entail_min=0.6, contra_max=0.1):
+    def __init__(self, model=DEFAULT, entail_min=0.9, contra_max=0.1):
         self.tok = AutoTokenizer.from_pretrained(model)
         self.m = AutoModelForSequenceClassification.from_pretrained(model).to(device()).eval()
         self.labels = {v.lower(): k for k, v in self.m.config.id2label.items()}
